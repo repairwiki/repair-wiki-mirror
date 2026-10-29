@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-10-21",
+ "snapshot": "2026-10-29",
  "generator": "MediaWiki 1.43.11",
  "licence": "CC BY-SA 3.0",
  "pages": [
@@ -38446,6 +38446,26 @@
    ],
    "first_seen": "2026-10-10",
    "captured": "2026-10-10",
+   "excluded": false
+  },
+  {
+   "title": "Electric Scooter Not Charging: Safe Troubleshooting and Diagnosis",
+   "pageid": 9861,
+   "revid": 14299,
+   "last_edited": "2026-10-27T21:19:31Z",
+   "size": 7505,
+   "sha1": "58d9a5a0eb6adb302ccf5600861b22e67c917cbc",
+   "file": "wikitext/Electric_Scooter_Not_Charging%3A_Safe_Troubleshooting_and_Diagnosis.wikitext",
+   "kind": "other",
+   "infobox": {},
+   "categories": [],
+   "contributors": [
+    "Dam"
+   ],
+   "anonymous_edits": 0,
+   "images": [],
+   "first_seen": "2026-10-29",
+   "captured": "2026-10-29",
    "excluded": false
   }
  ],
