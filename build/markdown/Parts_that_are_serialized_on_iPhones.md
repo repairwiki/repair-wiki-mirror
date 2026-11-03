@@ -1,15 +1,16 @@
 ---
 title: "Parts that are serialized on iPhones"
 pageid: 5704
-revid: 12330
+revid: 14300
 kind: explanatory_guide
 source: "https://repair.wiki/w/Parts_that_are_serialized_on_iPhones"
 history: "https://repair.wiki/index.php?title=Parts_that_are_serialized_on_iPhones&action=history"
-permalink: "https://repair.wiki/index.php?oldid=12330"
-last_edited: "2025-10-17T12:57:26Z"
+permalink: "https://repair.wiki/index.php?oldid=14300"
+last_edited: "2026-11-02T10:30:35Z"
 contributors:
   - "Francis"
   - "Tiago199988"
+  - "Precious"
 anonymous_edits: 0
 categories:
   - "Explanatory guide"
@@ -59,7 +60,7 @@ infobox:
   Device: "IPhone 5S, IPhone 5C, IPhone 6, IPhone 6 Plus, IPhone 6S, IPhone 6S Plus, IPhone SE (2016), IPhone 7, IPhone 7 Plus, IPhone 8, IPhone 8 Plus, IPhone X, IPhone XS, IPhone XS Max, IPhone XR, IPhone 11, IPhone 11 Pro, IPhone 11 Pro Max, IPhone SE 2020, IPhone 12, IPhone 12 Mini, IPhone 12 Pro, IPhone 12 Pro Max, IPhone 13, IPhone 13 Mini, IPhone 13 Pro, IPhone 13 Pro Max, IPhone SE (2022), IPhone 14, IPhone 14 Plus, IPhone 14 Pro, IPhone 14 Pro Max, IPhone 15, IPhone 15 Plus, IPhone 15 Pro, IPhone 15 Pro Max, IPhone 16, IPhone 16 Plus, IPhone 16 Pro, IPhone 16 Pro Max, IPhone 16e"
   Type: "Troubleshooting/Diagnostics"
 licence: "CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/"
-snapshot: "2026-09-23"
+snapshot: "2026-11-03"
 generated: true
 ---
 
@@ -103,7 +104,7 @@ Replacing some of these parts may lead to consequences like losing a function of
 | iPhone 11 Pro | Dot Projector IR Camera Screen Proximity Sensor/Flood iluminator Battery | The dot Projector can not be replaced but can be reparied The IR Camera cant be replaced, Face id will be lost By replacing the Screen Truetone will work but the phone will display the message: "Unable to verify this iPhone has a genuine Apple display" Replacing the Proximity Sensor/Flood iluminator, Face id will be come unavailable. Replacing the battery the iPhone will display the message:"Unable to determine if your iPhone battery is a genuine apple part". Battery health will display the percentage fine on IOS 18 |
 | iPhone 11 Pro Max | Dot Projector IR Camera Screen Proximity Sensor/Flood iluminator Battery | The dot Projector can not be replaced but can be reparied The IR Camera cant be replaced, Face id will be lost By replacing the Screen Truetone will work but the phone will display the message: "Unable to verify this iPhone has a genuine Apple display" Replacing the Proximity Sensor/Flood iluminator, Face id will be come unavailable. Replacing the battery the iPhone will display the message:"Unable to determine if your iPhone battery is a genuine apple part". Battery health will display the percentage fine on IOS 18 |
 
-## On the iPhone SE 2020 and iPhone SE 2020 only the battery is paired.
+## On the iPhone SE 2020 and iPhone SE 2022 only the battery is paired.
 |  | Serialized Parts | Notes |
 | --- | --- | --- |
 | iPhone SE 2020 | Battery | Replacing the battery the iPhone will display the message:"Unable to determine if your iPhone battery is a genuine apple part". Battery health will display the percentage fine on IOS 18 |

@@ -1,18 +1,18 @@
 <!--
 title:        How To Fix an iPhone 7 That Does Not Turn On
 pageid:       689
-revid:        1605
+revid:        14302
 source:       https://repair.wiki/w/How_To_Fix_an_iPhone_7_That_Does_Not_Turn_On
 history:      https://repair.wiki/index.php?title=How_To_Fix_an_iPhone_7_That_Does_Not_Turn_On&action=history
-permalink:    https://repair.wiki/index.php?oldid=1605
-last_edited:  2023-12-20T21:33:42Z
-contributors: ASRepairs, VCCBoardRepairs
+permalink:    https://repair.wiki/index.php?oldid=14302
+last_edited:  2026-11-02T12:33:47Z
+contributors: ASRepairs, VCCBoardRepairs, Vovan
 anonymous_edits: 0
 categories:   Repair guide, Repair guides for iPhone 7, Repair guides for iPhone 7 Plus, Stubs
-sha1:         f36e20ba619ff7f4b5a0a31e55e6398c87ea50c1
+sha1:         69e1666ff6175a67da1a70bc3b8e9cebb5a21faf
 licence:      CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 attribution:  Content from Repair Wiki (repair.wiki), by the contributors listed above,
-              licensed CC BY-SA 3.0. Mirrored unchanged; snapshot 2026-09-23.
+              licensed CC BY-SA 3.0. Mirrored unchanged; snapshot 2026-11-03.
 -->
 
 {{Repair Guide
@@ -45,11 +45,14 @@ If there is no water damage, is is most likely a shorted capacitor on any of the
 * '''PP_LCM_BL_ANODE''' or '''PP_LCM_BL34_ANODE''' — Sometimes the backlight circuit has a short and causes the same symptoms
 * '''PP_SPKR1_VBOOST''' — This is a bit rare but it does happen
 
-
 ===Repair Steps===
 You'll need to inject voltage (4 V / 2 A) directly into the line you measured as short and use freeze spray (see here <nowiki>https://youtu.be/3MtLSQJvQxI</nowiki>) or thermal camera (see here: <nowiki>https://youtu.be/fkd4iDjgfvc</nowiki>) to spot the capacitor that is shorted.
 
 In these cases, you can just remove the shorted capacitor and not replace it. The device will function normally with no negative effects.
+
+In these cases, removing the shorted capacitor can restore power to the device. Whether it needs replacing depends on its role in the circuit, as some capacitors are important for power stability.<ref>[https://pcbcool.com/technical-guides/what-causes-a-capacitor-to-fail/ What Causes a Capacitor to Fail] – PCBCool</ref>
+
+Replacing the capacitor also means applying more heat to the board, increasing the risk of damage during repair.
 
 Replacing it means you are adding more heat to the board to reinstall it, which increases the risk of something going wrong.
 
@@ -68,3 +71,6 @@ Common ICs and areas to have corrosion and cause a VDD MAIN short:
 You'll need to visually inspect these areas to see if they're liquid damaged
 
 '''Please Note:''' If you are using a DC power supply to inject voltage through the battery connector, like using an iPower Pro or DT880 (see here <nowiki>https://youtu.be/rawjB9yxe1A</nowiki>), be aware that the Tigris Mosfet Q2101 will heat up instantly. This is because the battery connector line PP_BATT_VCC connects to PP_VDD_MAIN through it, which creates lots of heat. Q2101 itself does not have a connection to ground, therefore, it's impossible for it to be shorted.
+
+==References==
+<references />

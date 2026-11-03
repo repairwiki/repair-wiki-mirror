@@ -1,15 +1,16 @@
 ---
 title: "How To Fix an iPhone 7 That Does Not Turn On"
 pageid: 689
-revid: 1605
+revid: 14302
 kind: repair_guide
 source: "https://repair.wiki/w/How_To_Fix_an_iPhone_7_That_Does_Not_Turn_On"
 history: "https://repair.wiki/index.php?title=How_To_Fix_an_iPhone_7_That_Does_Not_Turn_On&action=history"
-permalink: "https://repair.wiki/index.php?oldid=1605"
-last_edited: "2023-12-20T21:33:42Z"
+permalink: "https://repair.wiki/index.php?oldid=14302"
+last_edited: "2026-11-02T12:33:47Z"
 contributors:
   - "ASRepairs"
   - "VCCBoardRepairs"
+  - "Vovan"
 anonymous_edits: 0
 categories:
   - "Repair guide"
@@ -23,7 +24,7 @@ infobox:
   Type: "BGA, Soldering, Teardown, Part replacement"
   Difficulty: "3. Hard"
 licence: "CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/"
-snapshot: "2026-09-23"
+snapshot: "2026-11-03"
 generated: true
 ---
 
@@ -53,6 +54,10 @@ You'll need to inject voltage (4 V / 2 A) directly into the line you measured as
 
 In these cases, you can just remove the shorted capacitor and not replace it. The device will function normally with no negative effects.
 
+In these cases, removing the shorted capacitor can restore power to the device. Whether it needs replacing depends on its role in the circuit, as some capacitors are important for power stability.[^1]
+
+Replacing the capacitor also means applying more heat to the board, increasing the risk of damage during repair.
+
 Replacing it means you are adding more heat to the board to reinstall it, which increases the risk of something going wrong.
 
 If you have a case of water damage, then you'll have to pay attention to the spots on the board where there's signs of water damage.
@@ -70,3 +75,7 @@ Common ICs and areas to have corrosion and cause a VDD MAIN short:
 You'll need to visually inspect these areas to see if they're liquid damaged
 
   - Please Note:** If you are using a DC power supply to inject voltage through the battery connector, like using an iPower Pro or DT880 (see here https://youtu.be/rawjB9yxe1A), be aware that the Tigris Mosfet Q2101 will heat up instantly. This is because the battery connector line PP_BATT_VCC connects to PP_VDD_MAIN through it, which creates lots of heat. Q2101 itself does not have a connection to ground, therefore, it's impossible for it to be shorted.
+
+## References
+
+[^1]: [https://pcbcool.com/technical-guides/what-causes-a-capacitor-to-fail/ What Causes a Capacitor to Fail] – PCBCool

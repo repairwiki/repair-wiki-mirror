@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-10-29",
+ "snapshot": "2026-11-03",
  "generator": "MediaWiki 1.43.11",
  "licence": "CC BY-SA 3.0",
  "pages": [
@@ -9377,10 +9377,10 @@
   {
    "title": "How To Fix an iPhone 7 That Does Not Turn On",
    "pageid": 689,
-   "revid": 1605,
-   "last_edited": "2023-12-20T21:33:42Z",
-   "size": 2898,
-   "sha1": "f36e20ba619ff7f4b5a0a31e55e6398c87ea50c1",
+   "revid": 14302,
+   "last_edited": "2026-11-02T12:33:47Z",
+   "size": 3366,
+   "sha1": "69e1666ff6175a67da1a70bc3b8e9cebb5a21faf",
    "file": "wikitext/How_To_Fix_an_iPhone_7_That_Does_Not_Turn_On.wikitext",
    "kind": "repair_guide",
    "infobox": {
@@ -9398,14 +9398,15 @@
    ],
    "contributors": [
     "ASRepairs",
-    "VCCBoardRepairs"
+    "VCCBoardRepairs",
+    "Vovan"
    ],
    "anonymous_edits": 0,
    "images": [
     "Placeholder_image.jpg"
    ],
    "first_seen": "2026-09-23",
-   "captured": "2026-09-23",
+   "captured": "2026-11-03",
    "excluded": false
   },
   {
@@ -30680,10 +30681,10 @@
   {
    "title": "Parts that are serialized on iPhones",
    "pageid": 5704,
-   "revid": 12330,
-   "last_edited": "2025-10-17T12:57:26Z",
+   "revid": 14300,
+   "last_edited": "2026-11-02T10:30:35Z",
    "size": 22456,
-   "sha1": "9036e9d0be0667d0d7ea87e2474a319ba16ecc9e",
+   "sha1": "3134c03660d0c42797f0a4447c214d868bb605d5",
    "file": "wikitext/Parts_that_are_serialized_on_iPhones.wikitext",
    "kind": "explanatory_guide",
    "infobox": {
@@ -30737,12 +30738,13 @@
    ],
    "contributors": [
     "Francis",
-    "Tiago199988"
+    "Tiago199988",
+    "Precious"
    ],
    "anonymous_edits": 0,
    "images": [],
    "first_seen": "2026-09-23",
-   "captured": "2026-09-23",
+   "captured": "2026-11-03",
    "excluded": false
   },
   {
