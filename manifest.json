@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-03",
+ "snapshot": "2026-11-05",
  "generator": "MediaWiki 1.43.11",
  "licence": "CC BY-SA 3.0",
  "pages": [
@@ -38468,6 +38468,36 @@
    "images": [],
    "first_seen": "2026-10-29",
    "captured": "2026-10-29",
+   "excluded": false
+  },
+  {
+   "title": "MacBook Pro A2918",
+   "pageid": 9863,
+   "revid": 14303,
+   "last_edited": "2026-11-04T19:52:21Z",
+   "size": 637,
+   "sha1": "d04a9eed5e311bf1bd62c4a2ea51a162a358008a",
+   "file": "wikitext/MacBook_Pro_A2918.wikitext",
+   "kind": "other",
+   "infobox": {},
+   "categories": [
+    "Apple",
+    "Apple Laptops",
+    "Device",
+    "Laptops",
+    "Stubs"
+   ],
+   "contributors": [
+    "JCow"
+   ],
+   "anonymous_edits": 0,
+   "images": [
+    "Example_device_pictures.jpg",
+    "Example_pcb_pictures.jpg",
+    "Example_measurement_pictures.jpg"
+   ],
+   "first_seen": "2026-11-05",
+   "captured": "2026-11-05",
    "excluded": false
   }
  ],

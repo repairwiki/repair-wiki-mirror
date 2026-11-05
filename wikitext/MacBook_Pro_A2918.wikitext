@@ -1,0 +1,43 @@
+<!--
+title:        MacBook Pro A2918
+pageid:       9863
+revid:        14303
+source:       https://repair.wiki/w/MacBook_Pro_A2918
+history:      https://repair.wiki/index.php?title=MacBook_Pro_A2918&action=history
+permalink:    https://repair.wiki/index.php?oldid=14303
+last_edited:  2026-11-04T19:52:21Z
+contributors: JCow
+anonymous_edits: 0
+categories:   Apple, Apple Laptops, Device, Laptops, Stubs
+sha1:         d04a9eed5e311bf1bd62c4a2ea51a162a358008a
+licence:      CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+attribution:  Content from Repair Wiki (repair.wiki), by the contributors listed above,
+              licensed CC BY-SA 3.0. Mirrored unchanged; snapshot 2026-11-05.
+-->
+
+{{stub}}
+{{Device page
+|Manufacturer=Apple|Has code name=A2918|Device type=Laptop}}
+
+== Guides ==
+{{List Guides}}
+
+== Device pictures ==
+<gallery showthumbnails="1">
+File:Example device pictures.jpg
+</gallery>
+
+== PCB pictures ==
+<gallery showthumbnails="1">
+File:Example pcb pictures.jpg
+</gallery>
+
+== Reference measurements (also schematics if available) ==
+<gallery showthumbnails="1">
+File:Example measurement pictures.jpg
+</gallery>
+
+== More Information/External Sources ==
+<!--
+You can manually link to external sources for additional information that might not fit here but are useful such as BIOS image dumps, firmware, etc!
+-->
