@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-05",
+ "snapshot": "2026-11-08",
  "generator": "MediaWiki 1.43.11",
  "licence": "CC BY-SA 3.0",
  "pages": [
@@ -4391,10 +4391,10 @@
   {
    "title": "How to Troubleshoot And Fix iPhone Random Restarts Using Panic Logs",
    "pageid": 238,
-   "revid": 13741,
-   "last_edited": "2026-01-20T02:34:03Z",
-   "size": 4550,
-   "sha1": "36990959f94cf9825901fc61e6635525a9d38f72",
+   "revid": 14304,
+   "last_edited": "2026-11-07T21:10:35Z",
+   "size": 4702,
+   "sha1": "7c6c3c66f37481606a032ea94146c455f2b20791",
    "file": "wikitext/How_to_Troubleshoot_And_Fix_iPhone_Random_Restarts_Using_Panic_Logs.wikitext",
    "kind": "explanatory_guide",
    "infobox": {
@@ -4412,12 +4412,13 @@
     "ASRepairs",
     "VCCBoardRepairs",
     "PanicFull.com",
+    "Auto64",
     "GsmDave"
    ],
    "anonymous_edits": 0,
    "images": [],
    "first_seen": "2026-09-23",
-   "captured": "2026-09-23",
+   "captured": "2026-11-08",
    "excluded": false
   },
   {
@@ -29487,15 +29488,17 @@
   {
    "title": "IPhone Panic Bitmask (13 and up)",
    "pageid": 4697,
-   "revid": 7777,
-   "last_edited": "2025-06-17T21:01:30Z",
-   "size": 2396,
-   "sha1": "4fef82bc7a0bac70789849b6f351e5ef9e003686",
+   "revid": 14305,
+   "last_edited": "2026-11-07T21:13:29Z",
+   "size": 2497,
+   "sha1": "4df02beb4893cfdae86bbfdc22d64597362b6533",
    "file": "wikitext/IPhone_Panic_Bitmask_%2813_and_up%29.wikitext",
    "kind": "other",
    "infobox": {},
    "categories": [
-    "Explanatory guide"
+    "Explanatory guide",
+    "Explanatory guides for iPhone",
+    "Missing device page"
    ],
    "contributors": [
     "Auto64"
@@ -29503,7 +29506,7 @@
    "anonymous_edits": 0,
    "images": [],
    "first_seen": "2026-09-23",
-   "captured": "2026-09-23",
+   "captured": "2026-11-08",
    "excluded": false
   },
   {

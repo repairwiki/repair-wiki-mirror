@@ -1,18 +1,18 @@
 <!--
 title:        How to Troubleshoot And Fix iPhone Random Restarts Using Panic Logs
 pageid:       238
-revid:        13741
+revid:        14304
 source:       https://repair.wiki/w/How_to_Troubleshoot_And_Fix_iPhone_Random_Restarts_Using_Panic_Logs
 history:      https://repair.wiki/index.php?title=How_to_Troubleshoot_And_Fix_iPhone_Random_Restarts_Using_Panic_Logs&action=history
-permalink:    https://repair.wiki/index.php?oldid=13741
-last_edited:  2026-01-20T02:34:03Z
-contributors: ASRepairs, VCCBoardRepairs, PanicFull.com, GsmDave
+permalink:    https://repair.wiki/index.php?oldid=14304
+last_edited:  2026-11-07T21:10:35Z
+contributors: ASRepairs, VCCBoardRepairs, PanicFull.com, Auto64, GsmDave
 anonymous_edits: 0
 categories:   Apple Phones, Explanatory guide, Explanatory guides for Apple Phones, Missing device page
-sha1:         36990959f94cf9825901fc61e6635525a9d38f72
+sha1:         7c6c3c66f37481606a032ea94146c455f2b20791
 licence:      CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 attribution:  Content from Repair Wiki (repair.wiki), by the contributors listed above,
-              licensed CC BY-SA 3.0. Mirrored unchanged; snapshot 2026-09-23.
+              licensed CC BY-SA 3.0. Mirrored unchanged; snapshot 2026-11-08.
 -->
 
 {{Explanatory Guide
@@ -21,6 +21,8 @@ attribution:  Content from Repair Wiki (repair.wiki), by the contributors listed
 |Difficulty=2. Medium
 }}
 ==How to Solve Random Restarts==
+Compiled info into a tool at https://panic.dankmeme.trade
+Select iphone model up top first. Keep in mind Hex starts with "0x....." and DEC is decimal, 
 
 ===Summary===
 iPhones and iPads will restart randomly or every few minutes depending on various scenarios.

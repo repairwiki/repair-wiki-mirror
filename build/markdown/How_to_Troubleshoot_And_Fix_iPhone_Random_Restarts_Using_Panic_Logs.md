@@ -1,16 +1,17 @@
 ---
 title: "How to Troubleshoot And Fix iPhone Random Restarts Using Panic Logs"
 pageid: 238
-revid: 13741
+revid: 14304
 kind: explanatory_guide
 source: "https://repair.wiki/w/How_to_Troubleshoot_And_Fix_iPhone_Random_Restarts_Using_Panic_Logs"
 history: "https://repair.wiki/index.php?title=How_to_Troubleshoot_And_Fix_iPhone_Random_Restarts_Using_Panic_Logs&action=history"
-permalink: "https://repair.wiki/index.php?oldid=13741"
-last_edited: "2026-01-20T02:34:03Z"
+permalink: "https://repair.wiki/index.php?oldid=14304"
+last_edited: "2026-11-07T21:10:35Z"
 contributors:
   - "ASRepairs"
   - "VCCBoardRepairs"
   - "PanicFull.com"
+  - "Auto64"
   - "GsmDave"
 anonymous_edits: 0
 categories:
@@ -23,13 +24,16 @@ infobox:
   Type: "Troubleshooting/Diagnostics"
   Difficulty: "2. Medium"
 licence: "CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/"
-snapshot: "2026-09-23"
+snapshot: "2026-11-08"
 generated: true
 ---
 
 # How to Troubleshoot And Fix iPhone Random Restarts Using Panic Logs
 
 ## How to Solve Random Restarts
+Compiled info into a tool at https://panic.dankmeme.trade
+Select iphone model up top first. Keep in mind Hex starts with "0x....." and DEC is decimal,
+
 ### Summary
 iPhones and iPads will restart randomly or every few minutes depending on various scenarios.
 
