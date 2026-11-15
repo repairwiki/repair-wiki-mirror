@@ -1,5 +1,5 @@
 {
- "snapshot": "2026-11-08",
+ "snapshot": "2026-11-15",
  "generator": "MediaWiki 1.43.11",
  "licence": "CC BY-SA 3.0",
  "pages": [
@@ -38501,6 +38501,28 @@
    ],
    "first_seen": "2026-11-05",
    "captured": "2026-11-05",
+   "excluded": false
+  },
+  {
+   "title": "Boardview software",
+   "pageid": 9864,
+   "revid": 14306,
+   "last_edited": "2026-11-14T15:07:26Z",
+   "size": 2884,
+   "sha1": "5a65d9830ec7be2f7dff8cfb77be24af420cea1f",
+   "file": "wikitext/Boardview_software.wikitext",
+   "kind": "other",
+   "infobox": {},
+   "categories": [
+    "Software"
+   ],
+   "contributors": [
+    "NoPowerFix Bench"
+   ],
+   "anonymous_edits": 0,
+   "images": [],
+   "first_seen": "2026-11-15",
+   "captured": "2026-11-15",
    "excluded": false
   }
  ],

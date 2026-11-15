@@ -24,3 +24,4 @@ One line per snapshot, oldest first. Generated.
 - 2026-11-03: +0 pages, ~2 edited, -0 deleted, 0 renamed, +0 images; now 1,144 pages, 2,804 referenced images, 12 excluded. Edited: How To Fix an iPhone 7 That Does Not Turn On; Parts that are serialized on iPhones.
 - 2026-11-05: +1 pages, ~0 edited, -0 deleted, 0 renamed, +0 images; now 1,145 pages, 2,804 referenced images, 12 excluded. Added: MacBook Pro A2918.
 - 2026-11-08: +0 pages, ~2 edited, -0 deleted, 0 renamed, +0 images; now 1,145 pages, 2,804 referenced images, 12 excluded. Edited: How to Troubleshoot And Fix iPhone Random Restarts Using Panic Logs; IPhone Panic Bitmask (13 and up).
+- 2026-11-15: +1 pages, ~0 edited, -0 deleted, 0 renamed, +0 images; now 1,146 pages, 2,804 referenced images, 12 excluded. Added: Boardview software.
