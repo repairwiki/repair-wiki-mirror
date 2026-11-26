@@ -30,7 +30,7 @@ generated: true
 
 # 5V Rail on Polaris GPUs Explained
 
-    - 'In this guide, we will explore the 5V rail on Polaris cards, its functioning, utilization, potential issues, and how to resolve them.***
+***'In this guide, we will explore the 5V rail on Polaris cards, its functioning, utilization, potential issues, and how to resolve them.***
 
 ## The Controller Circuit
 Polaris cards typically use a straightforward Low Drop Out (LDO) regulator to generate 5V from the 12V_BUS supply. While various manufacturers may use different LDOs, the reference one is "[https://www.onsemi.com/pdf/datasheet/mc78m00-d.pdf MC78M05CDT]," featuring three pins: Vᵢₙ, Vₒᵤₜ, and GND.

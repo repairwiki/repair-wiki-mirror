@@ -66,7 +66,7 @@ Unlike conventional transformers with separate primary and secondary windings, a
 Designed specifically for audio applications, these transformers match impedance and isolate signals to ensure clarity and minimal distortion in audio circuits (not widely used anymore).
 
 ## Testing a Transformer
-  - Before performing any tests, always inspect the transformer for visible damage such as burn marks, insulation breakdown, or deformations.**
+**Before performing any tests, always inspect the transformer for visible damage such as burn marks, insulation breakdown, or deformations.**
 
 Common issues include shorted windings, open circuits, or degraded insulation. Mostly due to overcurrent, overheating and or age.
 

@@ -66,4 +66,4 @@ Assuming you fixed the root cause of the bootlooping issue, the above 2 options 
 
 If it still fails at 4013 or still bootloops, then you haven't solve the issue.
 
-- Migrated from old wiki*
+*Migrated from old wiki*

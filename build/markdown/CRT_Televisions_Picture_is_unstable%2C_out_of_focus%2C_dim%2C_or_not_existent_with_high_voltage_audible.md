@@ -23,7 +23,7 @@ generated: true
 
 # CRT Televisions Picture is unstable, out of focus, dim, or not existent with high voltage audible
 
-  - Note:** CRT TVs and monitors contain high voltage equipment that **MUST** be discharged properly before work is to be done inside the television, the tube can contain a lethal charge that can kill or severely injure you if you do not discharge it properly.
+**Note:** CRT TVs and monitors contain high voltage equipment that **MUST** be discharged properly before work is to be done inside the television, the tube can contain a lethal charge that can kill or severely injure you if you do not discharge it properly.
 ![CRT internal diagram](images/f/f1/517px-CRT_diagram.jpg)
 ![CRT Neck Board Diagram](images/0/03/Neck_Board_CRT_Diagram.jpg)
 
@@ -44,7 +44,7 @@ Especially if adjustments to focus / color / brightness knobs on the back of the
 - If the issue is out of focus or dim image, the issue may be fixable by adjusting the focus and brightness internally via knobs on the transformer. On most CRTs there are 2 knobs on the side of the flyback transformer labeled "Focus" and "Screen" (In some cases horizontal and vertical focus will be separate Pots).
 - "Focus" adjusts the focus (which will be the size of the "dot" on the screen that draws the image) "Screen" adjusts the brightness of the screen.
 
-  - Note:** for best results, these knobs need to be adjusted while the CRT is turned on. Use non-conductive screwdriver to turn knobs, stay isolated from ground and do not touch or get near any part of the tube, or circuits surrounding the flyback transformer. Put a good test image on the screen and slowly adjust the needed knob until you get a desired picture.
+**Note:** for best results, these knobs need to be adjusted while the CRT is turned on. Use non-conductive screwdriver to turn knobs, stay isolated from ground and do not touch or get near any part of the tube, or circuits surrounding the flyback transformer. Put a good test image on the screen and slowly adjust the needed knob until you get a desired picture.
 
 ## Additional Information
 [CRT General Repairs](CRT_General_Repairs.md)

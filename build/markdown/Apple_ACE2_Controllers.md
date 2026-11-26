@@ -158,7 +158,7 @@ If you have a donor board for the exact same device you are working on, then use
 It might be difficult to have donor boards for every device that one has to fix, be it only on the matter of price: donor boards for Pro / Max boards can cost in the 200USD ballpark, or even more if the device is recent. In this case, your replacement ACE2 should be a vanilla one. The procedure happens in two major steps.
 
 #### III.4.1 Configuring the I2C addresses
-  - First**: Determine the I2C addresses of the controller you are replacing. These can be found in the schematic, which will contain a map for all the I2C buses on the board.
+**First**: Determine the I2C addresses of the controller you are replacing. These can be found in the schematic, which will contain a map for all the I2C buses on the board.
 
 As an example, the following tables reproduce the maps for the AP I2C0 bus on page 56, and the SMC I2C1 bus on page 57, for the A2442 (due to licensing issues, the original table cannot be posted):
 
@@ -185,11 +185,11 @@ Using this table and the names of the ACE2s on the board, you can determine that
 | Port 1 | 0x38 111000b | 0x3F 111111b | 0x3B 111011b | 0x3A 111010b |
 | Port 2 | 0x38 111000b | 0x3F 111111b | 0x3B 111011b | 0x3A 111010b |
 
-  - Second:** Determine the addresses that your vanilla ACE2 will acquire once installed on the board, following the I2C Addresses Decoding paragraph above.
+**Second:** Determine the addresses that your vanilla ACE2 will acquire once installed on the board, following the I2C Addresses Decoding paragraph above.
 
 For example, on an A2442 board, after replacing U5500 by a vanilla CD3217, the computation has already been done above and the CD3217 will acquire addresses 0x3F and 0x2F.
 
-  - Third:** Determine if the acquired addresses are the ones on the I2C maps in the schematics.  If there are differences, change the `ADDR`, `CNTL1` and `CNTL2` configuration so that the acquired addresses match the ones on the I2C map.
+**Third:** Determine if the acquired addresses are the ones on the I2C maps in the schematics.  If there are differences, change the `ADDR`, `CNTL1` and `CNTL2` configuration so that the acquired addresses match the ones on the I2C map.
 
 For example, on our A2442 board, after replacing U5500 by a vanilla CD3217, it will acquire addresses 0x3F = 111111b and 0x2F = 101111b. The schematic demands 0x3A = 111010b and 0x3A = 111010b for ports 1 and 2. You should thus:
 
@@ -197,9 +197,9 @@ For example, on our A2442 board, after replacing U5500 by a vanilla CD3217, it w
 - Not touch `CNTL1`, which is already 1 since pulled to `PP3V3_UPC5_LDO`.
 - Pull `CNTL2` to `PP3V3_UPC5_LDO`. This can be achieved by simply moving `R5508` to the position `R5610` which is NOSTUFF.
 
-  - Fourth:** Connect the USB-C charger to a USB-C receptacle **different** from the one corresponding to the ACE2 you just worked on. If the board negotiates 20V, you did everything correctly. If it doesn't, then you either messed up the I2C configuration, or you damaged something in the process. In this case, start again.
+**Fourth:** Connect the USB-C charger to a USB-C receptacle **different** from the one corresponding to the ACE2 you just worked on. If the board negotiates 20V, you did everything correctly. If it doesn't, then you either messed up the I2C configuration, or you damaged something in the process. In this case, start again.
 
-  - Fifth:** Power up the board from the port corresponding to the controller you worked on. If the board negotiates 20V, you can put it back in the housing and test it in housing. If it doesn't, or if the test in-housing shows issues with charging the battery then you might have lingering issues, and you can move to the next section.
+**Fifth:** Power up the board from the port corresponding to the controller you worked on. If the board negotiates 20V, you can put it back in the housing and test it in housing. If it doesn't, or if the test in-housing shows issues with charging the battery then you might have lingering issues, and you can move to the next section.
 
 #### III.4.2 Fixing lingering issues.
 Lingering issues are impossible to predict, because they depend on the internal firmware of ACE2 you used. The ACE2 is a complex chip, that has internal programming, customized for each board it is used on. You might be lucky and have used an ACE2 that is directly compatible with your board. Or you might be unlucky, and have picked one that was configured for another device.

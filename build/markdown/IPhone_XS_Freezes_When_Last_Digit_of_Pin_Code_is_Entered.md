@@ -41,4 +41,4 @@ generated: true
 - This is basically the operating system rewriting the NFC chip, so it can unlock.
 - Then, the phone will work fine afterwards
 
-- Migrated from old Wiki*
+*Migrated from old Wiki*

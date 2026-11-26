@@ -27,7 +27,7 @@ generated: true
 # MacBook Pro A2159 Not turning on, 200 mA current draw from USBC, initial fan spin repair
 
 ## Problem description
-- 820-01598*  MacBook fan spinning initially but not posting, booting, or showing an image.
+*820-01598*  MacBook fan spinning initially but not posting, booting, or showing an image.
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms
 - Drawing 0.2A at 20V as measured with a USB-C meter
@@ -50,5 +50,5 @@ generated: true
 - If both enable signals are present, and PP0v95_S0_CPUVCCIO_REG_R is missing, replace **BOTH U7710 and U8110.**
 - Typically, when this fault occurs, you will have either no backlight or no camera function after the repair.
   - It is unknown why this happens, however it probably is related to either the backlight driver serial communication or camera serial communication somehow overloading parts of the CPU, causing it to draw more power than the chips are rated for causing this issue.
-      - If the device has no backlight after the repair:**- Replace U8400
-    - If the device has no camera function after the repair:**- Replace the display assembly
+  - **If the device has no backlight after the repair:**- Replace U8400
+- **If the device has no camera function after the repair:**- Replace the display assembly

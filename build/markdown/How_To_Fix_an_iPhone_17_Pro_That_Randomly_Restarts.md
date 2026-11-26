@@ -54,7 +54,7 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 
 If you see:
 [[File:IP-17PM-Charging-Flex-Code.png|thumb|iPhone 17 Pro/Pro Max Charge Port - Panic [Fig. 4]]]
-    - 8388608 [0x800000]** - it's the Wireless Charging Flex (Back Glass) [Fig 5]
+- **8388608 [0x800000]** - it's the Wireless Charging Flex (Back Glass) [Fig 5]
   - Make sure it's plugged in & the flex is not torn
   - Check that there's no liquid damaged, or that it's defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate

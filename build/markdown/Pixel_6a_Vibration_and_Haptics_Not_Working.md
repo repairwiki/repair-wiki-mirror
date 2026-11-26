@@ -27,7 +27,7 @@ generated: true
 
 # Pixel 6a Vibration and Haptics Not Working
 
-  - Pixel 6a Vibration/Haptics Not Working**
+**Pixel 6a Vibration/Haptics Not Working**
 
 The device's haptics do not register notifications, button presses, etc. This guide realigns the pins for a better contact between the motherboard and haptics component.
 
@@ -51,7 +51,7 @@ Check for similar kernel logs hinting that the vibration motor is not working
 
 The vibrator is not firmly attached to the motherboard like other "lego" style connectors. The motherboard has spring loaded pins that press against the vibrator module. After time, I believe the contacts lose their elasticity and make a poor connection, causing many kernel errors. After too many errors, I think the phone locks out the vibrator to prevent further damage to other components.
 
-  - ⚙️ Hardware Solution**
+**⚙️ Hardware Solution**
 ![Red circle is over vibrator contacts](images/3/34/Pixel6a-vibrator-overview.png)
 1. Take off the screen and midframe
 1. ![Very gently bend both contacts upwards so that they rest closer to the midframe](images/e/ee/Pixal6a-vibrator-bend.jpg)

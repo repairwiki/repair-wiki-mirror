@@ -40,7 +40,7 @@ Detail all measurable or observable symptoms in this section.
 - Cycling or consistent amp draw on affected port.
 
 ## Solution
-  - IMPORTANT:** If previous work was done on the board, an incompatible CD3217 might have been used. When replacing CD3217s, use a chip from an identical 820-01949 in the same format as it was on the donor board. New chips or chips from other models won't work, even if TBT ROMs are swapped.
+**IMPORTANT:** If previous work was done on the board, an incompatible CD3217 might have been used. When replacing CD3217s, use a chip from an identical 820-01949 in the same format as it was on the donor board. New chips or chips from other models won't work, even if TBT ROMs are swapped.
 
 ### Diagnostic Steps
 #### Check for DFU or Recovery Mode

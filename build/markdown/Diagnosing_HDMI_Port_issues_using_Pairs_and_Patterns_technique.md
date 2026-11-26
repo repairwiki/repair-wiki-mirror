@@ -39,11 +39,11 @@ generated: true
 ## 🔍 **The Basics**
 The image of the t824 mechanic reader breaks down the two sections of the HDMI circuit readings:
 
-  - Pairs (highlighted in green)**
+**Pairs (highlighted in green)**
 
-  - Patterns (the rhythm side)**
+**Patterns (the rhythm side)**
 
-  - Please note, *all* hdmi readings are the *same***
+**Please note, *all* hdmi readings are the *same***
 
 Meaning, that this method works for all game console hdmis.
 

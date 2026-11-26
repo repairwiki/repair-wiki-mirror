@@ -32,7 +32,7 @@ The **main microphone** and **earspeaker** are completely non-functional.
 
 This issue typically arises **after severe physical damage**, such as **heavy drops** or **bending near the shield area**.
 
-  - Note:** You may have already attempted replacing components like the **screen**, **dock**, or **earpiece**, but the issue persists.
+**Note:** You may have already attempted replacing components like the **screen**, **dock**, or **earpiece**, but the issue persists.
 
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms

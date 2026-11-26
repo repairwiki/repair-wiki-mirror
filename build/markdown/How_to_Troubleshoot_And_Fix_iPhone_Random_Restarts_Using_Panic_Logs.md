@@ -73,7 +73,7 @@ How To Fix an iPhone SE 2020 with No Touch and/or 3 Min Restart (Mic1 Problem) h
 ### Common Panic Log Messages
 Also, here are some common panic log faults, that may help you narrow down the issue:
 
-  - iPhone 12 series and older:**
+**iPhone 12 series and older:**
 
 mic1 - charging port flex (SE 2020 could be a board issue)|
 
@@ -85,7 +85,7 @@ tg0b - battery, battery connector or battery data line
 
 ans2 - NAND related
 
-  - iPhone 13 series:**
+**iPhone 13 series:**
 
 0x800 - charging port flex
 
@@ -95,7 +95,7 @@ ans2 - NAND related
 
 0x400 - sandwich separation
 
-  - iPhone 14 & iPhone 14 Plus:**
+**iPhone 14 & iPhone 14 Plus:**
 
 0x400000 - Wireless Charging Flex (Back Glass)
 
@@ -105,7 +105,7 @@ ans2 - NAND related
 
 0x200000 - Proximity Flex Cable
 
-  - iPhone 14 Pro & iPhone 14 Pro Max:**
+**iPhone 14 Pro & iPhone 14 Pro Max:**
 
 0x80000 - proximity flex
 
@@ -115,7 +115,7 @@ ans2 - NAND related
 
 0x20000 - sandwich separation
 
-  - iPhone 15 & iPhone 15 Plus:**
+**iPhone 15 & iPhone 15 Plus:**
 
 0x200000 - Wireless Charging Flex (Back Glass)
 
@@ -123,7 +123,7 @@ ans2 - NAND related
 
 0x100000 - Proximity Flex Cable
 
-  - iPhone 15 Pro & iPhone 15 Pro Max:**
+**iPhone 15 Pro & iPhone 15 Pro Max:**
 
 0xa1 - battery
 
@@ -133,7 +133,7 @@ ans2 - NAND related
 
 0x700000 - Charging Port + Wireless Charging Flex
 
-  - Universal Codes iPhone 13 up Hex + Decimal:**
+**Universal Codes iPhone 13 up Hex + Decimal:**
 
 0x20 (32) — Charging circuit
 

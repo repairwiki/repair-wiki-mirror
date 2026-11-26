@@ -46,7 +46,7 @@ How to fix iPhone 8 Plus with grayed out wifi. This is most common on iPhone 8 P
 - Once the jumpers are in place, use UV mask to cover them, to prevent any shorting/bridging/movement
 - Reball the original WiFi IC & place back.
 
-  - See full repair tutorial here: https://youtu.be/eVmKNJ7nsgI**
+**See full repair tutorial here: https://youtu.be/eVmKNJ7nsgI**
 
 If the WiFi chip ends up having torn pads, you must replace the WiFi IC.
 

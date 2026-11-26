@@ -58,7 +58,7 @@ The speaker button is grayed out.
 
 - Or sometimes the speaker icon can be enabled, but just turns off within seconds. You turn it back on and it turns off again.
 
-  - Please Note:** Bluetooth audio, including AirPods, will still work fine when an iPhone 7 or 7 Plus has Audio IC issue present.
+**Please Note:** Bluetooth audio, including AirPods, will still work fine when an iPhone 7 or 7 Plus has Audio IC issue present.
 
 ### 2. Voice Memo App
 ![iPhone 7 with Audio IC symptoms](images/5/51/IP7_Voice_Memo_App.png)
@@ -74,7 +74,7 @@ Voice Memo App Doesn't Record
 - If Audio IC issue is present, you'll hear the playback audio with distortions and abnormal sounds.
 
 ### Repair Steps
-  - Warning:** Attempting this repair without enough experience with microsoldering, may lead the a "Baseband" issue, where you have "No Service" or non-stop "Searching..." issue. Proceed with caution.
+**Warning:** Attempting this repair without enough experience with microsoldering, may lead the a "Baseband" issue, where you have "No Service" or non-stop "Searching..." issue. Proceed with caution.
 
 ### Reball Audio IC U3101 and add C12 and D12 Jumpers
 The reason why the Audio IC issue occurs is due to the C12 and sometimes the D12 pads under the IC will break. Both of these pads are critical for the audio function of the phone to work. If either of these pads are broken or loose, you'll get the symptoms mentioned above.
@@ -122,7 +122,7 @@ Audio IC C12 and D12 jumpers with UV Mask
 - J12 should run a jumper to R3104
 
 ### The Audio IC Chip - Reuse or Replace?
-  - Please note:** The root cause of the Audio IC issue is not caused by a bad Audio IC chip, so replacing it is not required. You can reuse the same IC by reballing the IC and placing it back once the jumpers are installed.
+**Please note:** The root cause of the Audio IC issue is not caused by a bad Audio IC chip, so replacing it is not required. You can reuse the same IC by reballing the IC and placing it back once the jumpers are installed.
 
 Sometimes, the IC gets damaged during removal and you will experience these issues:
 

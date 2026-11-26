@@ -52,4 +52,4 @@ Perform necessary repairs based on your diagnostic findings.
 - Replace trackpad / trackpad cable if your visual inspection reveals any corrosion or damaged/knocked off components.
 - Replace any corroded components on the system board per visual inspection.
 
-  - If you are unable to boot into Apple Diagnostics, or Apple Diagnostics displays no error, and your visual inspection is unremarkable, test with a KNOWN GOOD battery. Battery issues presenting with high fan speed/hanging on boot are very common on A1932 devices.**
+**If you are unable to boot into Apple Diagnostics, or Apple Diagnostics displays no error, and your visual inspection is unremarkable, test with a KNOWN GOOD battery. Battery issues presenting with high fan speed/hanging on boot are very common on A1932 devices.**

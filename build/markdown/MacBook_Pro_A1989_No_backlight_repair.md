@@ -34,7 +34,7 @@ Identifying and solving backlight issues on the A1989 MacBook, as well as simila
 - Occasionally, the backlight might flicker or flash briefly when the MacBook Pro is powered on or waking from sleep, but it remains dark after these brief instances.
 - Connecting the MacBook Pro to an external monitor or TV results in a functional display on the external screen, confirming that the computer itself is working correctly.
 ## Solution
-  - Make sure the issue is no backlight, and not no image!**
+**Make sure the issue is no backlight, and not no image!**
 - Blown backlight fuse rarely if ever happens. This board has a current sensing circuit in place that keeps the backlight fuse from blowing if there is a short to ground on the backlight line.
 - Short to ground on backlight output due to bad capacitor on output.
 - Bad screen - if backlight voltage is 49-55v, could be bad screen, but not 100% of the time. Could be data communication issues.

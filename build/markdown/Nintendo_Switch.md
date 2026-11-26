@@ -95,7 +95,7 @@ generated: true
 ![Nintendo Switch - Mechanic Tail Insertion - Pin Correlation Pin Out](images/6/69/Nintendo_Switch_Mechanic_Pin_Correlation_.jpg)
 
 ## More Information/External Sources
-- This page applies to the **HAC-001** and **HAC-001(-01)** models.*
+*This page applies to the **HAC-001** and **HAC-001(-01)** models.*
 
 Both of them mostly use the same ICs as each other. Please refer to the parts list below.
 

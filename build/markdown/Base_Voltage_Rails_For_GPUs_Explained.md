@@ -29,7 +29,7 @@ generated: true
 
 This page explains base voltages on [Desktop Graphics Cards](Desktop_Computers.md). While most cards work in the same principle, some might have different design. This page should be applicable on most consumer GPUs.
 
-  - Base Voltage Rails are the rails that get supplied to the card externally.**
+**Base Voltage Rails are the rails that get supplied to the card externally.**
 
 ## 12V_BUS and 12V_EXT
 On most Nvidia GPUs, the 12V_Bus is used to power the first 2 phases for the Vcore and every other minor rail such as 5V, meaning powering on the card without the external 8-pin connectors will put the card in a bootable state which shows a text saying "please power off the computer and connect the external 8-pin connectors". The 12V_Ext is used to feed the rest of the Vcore phases. On most AMD GPUs however, the card will not turn on at all if the 8-pin connector isn't inserted as it is used as a signal to power on some ICs.

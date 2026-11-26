@@ -30,7 +30,7 @@ generated: true
 ## Problem description
 No Power, 20v and ~0.03-0.06A current draw on the820-01521 logic board diagnosis and repair.
 
-  - NOTE: This is an evolving issue, seen on many T2 series boards, and there is no fix for many of these cases as of 12/2/21. This article will be updated if/when a fix becomes available. See below for possible causes.**
+**NOTE: This is an evolving issue, seen on many T2 series boards, and there is no fix for many of these cases as of 12/2/21. This article will be updated if/when a fix becomes available. See below for possible causes.**
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms
 - MacBook not turning on
@@ -74,4 +74,4 @@ If a short to ground is found, proceed to the "PP3v3_S5 or PP1v8_S5 short to gro
 - [https://support.apple.com/guide/apple-configurator-2/revive-or-restore-an-intel-based-mac-apdebea5be51/mac Follow the instructions on this Apple support article on how to revive or restore T2/BridgeOs firmware, including on how to force a Intel based MacBook into DFU mode by using a key combination.]
 If the device fails the firmware revive or restore, the T2 chip or one of the NANDs is likely dead or is receiving unstable power from the PMIC (U7800) causing it to crash. If the device fails the firmware revive, you can try empirically replacing U7800.
 
-  - Replacing U7800 should be seen as a last ditch effort, as it only works in a small amount of cases, and does not have a definitive diagnostic test to determine if it is bad.**
+**Replacing U7800 should be seen as a last ditch effort, as it only works in a small amount of cases, and does not have a definitive diagnostic test to determine if it is bad.**

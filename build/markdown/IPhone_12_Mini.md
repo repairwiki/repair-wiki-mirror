@@ -59,4 +59,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 12 Mini Self Repair Store
 
-  - Repair Manual ID: VXUZTC**
+**Repair Manual ID: VXUZTC**

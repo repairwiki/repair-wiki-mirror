@@ -34,7 +34,7 @@ Troubleshooting Alienware M18x R2 missing backlight. This machine mounts Compal 
 - No backlight on LCD
 
 ## Solution
-- Make sure the problem is no backlight and not no image!*
+*Make sure the problem is no backlight and not no image!*
 
 See Fig. 1.
 

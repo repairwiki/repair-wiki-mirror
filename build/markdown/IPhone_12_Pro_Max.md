@@ -65,6 +65,6 @@ You can manually link to external sources for additional information that might 
 
 iPhone 12 Pro Max Self Repair Store
 
-  - Repair Manual ID: TAGYWX**
+**Repair Manual ID: TAGYWX**
 
 Schematics for iPhone 12 Pro Max: https://www.sendspace.com/file/2dj4lk

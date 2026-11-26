@@ -51,19 +51,19 @@ Mainly this issue occurs after a heavy drop or if a customer drops his phone a l
 ### Repair Steps
 Warning: Attempting this repair without enough experience with microsoldering, may lead to a dead/ no dispay issue. Proceed with caution.
 
-  - Start Removing the shield and trace the damage**
+**Start Removing the shield and trace the damage**
 ![find the  problem](images/8/85/2025_05_13_11_44_IMG_7766.png)
 
 1. Start by removing or grinding the front baseband section and CPU shields.
 1. After you have carefully removed the shields try to trace the area where the problem has occured. (as shown in the picture)
 
-  - Start the repair process**
+**Start the repair process**
 ![prep the damaged area](images/3/3d/2025_05_13_12_27_IMG_7768.png)
 
 1. Start by removing the first layer of the motherboard(that is ground) on the area where your issue is located, it would be near the marked area. (to remove the 1st layer you can use a surgical blade #11 and be patient)
 1. After you have successfully removed the 1st layer you can try to find the second layer and in that layer you will find the problem that is caused by a hard drop. (you will finds something like this picture)
 
-  - Soldering process**
+**Soldering process**
 ![fixed damaged area](images/0/01/2025_05_13_14_14_IMG_7769.png)
 
 - I personally use a little bit of no halogen flux for this repair and use 183 C paste
@@ -71,7 +71,7 @@ Warning: Attempting this repair without enough experience with microsoldering, m
 - After you have made the traces with jumper wire try to turn on the device and see if touch works properly and you have a display.
 - If everything seems fine then now you are ready to apply a UV Solder Mask to finish the repair. (the end result should look like the picture.)
 
-  - More details about the pads**
+**More details about the pads**
 ![pads info on the back](images/9/96/Touch_and_display_pads.png)
 - here is some more information about these pads from where the actually go and where the lead.
 - ![pads info on the fpc](images/d/d7/2025_05_13_15_19_IMG_7778.png)

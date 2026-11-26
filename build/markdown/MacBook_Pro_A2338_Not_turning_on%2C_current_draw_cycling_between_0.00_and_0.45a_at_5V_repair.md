@@ -39,7 +39,7 @@ MacBook Pro A2338 not turning on, showing only 5V on the USB-C meter, and cyclin
 ### Diagnostic Steps
 ![(Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 #### Checking for short to ground on a rail powered by a PMIC. PP1v8_S2
-  - Missing information*
+- *Missing information*
 
 #### Checking for short to ground on a rail produced by U7700 or U8100
 - Check for shorts to ground on outputs of U8100 and U7701: [How to find short circuits](How_to_find_short_circuits.md)
@@ -53,8 +53,8 @@ MacBook Pro A2338 not turning on, showing only 5V on the USB-C meter, and cyclin
 - #L84E0 - (PP1v4_LDO_PREREG) - Normal diode mode to ground reading ~ 0.285 / >30kΩ (Resistance)
 
 ### Repair Steps
-- High Resolution thermal imaging is highly specific for the detection of short circuits on M1 boards and should be the first line diagnostic method when short circuits are suspected.*
+*High Resolution thermal imaging is highly specific for the detection of short circuits on M1 boards and should be the first line diagnostic method when short circuits are suspected.*
 
 #### short to ground on a rail produced by U7700 or U8100
 - Replace the shorted component
-    - Case Report from user: TCRS Circuit An 820-02020 presented with no power. Upon inspection, no diffuse signs of liquid damage were seen on the system board or enclosure components. Thermal imaging was performed which revealed abnormal pulsation and enhancement of U8100 and L8230 (PP1v8_S2). A short to ground was measured. 1v and 5 amps was injected to the line which revealed abnormal enhancement of UC820. (PP1v8_S2 to PP1v8_S2SW_VDD1 switch.) UC820 was replaced which restored 20v on the USB C amp meter, however amperage was still abnormal at 0.08 amps. Thermal imaging revealed some heating of the CPU when power was first connected. Further in depth visual inspection revealed C1105 to have signs of cracking and excessive heat. A short to ground was measured on PP1v8_S2SW_VDD1. C1105 was removed, with resolution of the short, however function was not fully restored, and PP1v8_S2SW_VDD1 was still seen to be missing despite normal VIN and EN lines to UC820. UC820 was replaced again which restored full function of the board. We can conclude that in this particular case, UC820 was likely damaged from overload due to a short on its output.*
+  - *Case Report from user: TCRS Circuit An 820-02020 presented with no power. Upon inspection, no diffuse signs of liquid damage were seen on the system board or enclosure components. Thermal imaging was performed which revealed abnormal pulsation and enhancement of U8100 and L8230 (PP1v8_S2). A short to ground was measured. 1v and 5 amps was injected to the line which revealed abnormal enhancement of UC820. (PP1v8_S2 to PP1v8_S2SW_VDD1 switch.) UC820 was replaced which restored 20v on the USB C amp meter, however amperage was still abnormal at 0.08 amps. Thermal imaging revealed some heating of the CPU when power was first connected. Further in depth visual inspection revealed C1105 to have signs of cracking and excessive heat. A short to ground was measured on PP1v8_S2SW_VDD1. C1105 was removed, with resolution of the short, however function was not fully restored, and PP1v8_S2SW_VDD1 was still seen to be missing despite normal VIN and EN lines to UC820. UC820 was replaced again which restored full function of the board. We can conclude that in this particular case, UC820 was likely damaged from overload due to a short on its output.*

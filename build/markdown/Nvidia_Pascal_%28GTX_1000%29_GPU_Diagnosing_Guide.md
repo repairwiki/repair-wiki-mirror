@@ -29,9 +29,9 @@ generated: true
 
 # Nvidia Pascal (GTX 1000) GPU Diagnosing Guide
 
-    - Note: This guide applies to most Pascal-based graphics cards, ranging from the GTX 1060 to the 1080 Ti. While some vendors may use different PCBs or components, the general operational principles remain the same unless specified. For the purpose of this guide, we will be using a reference GTX 1080 as an example.***
+***Note: This guide applies to most Pascal-based graphics cards, ranging from the GTX 1060 to the 1080 Ti. While some vendors may use different PCBs or components, the general operational principles remain the same unless specified. For the purpose of this guide, we will be using a reference GTX 1080 as an example.***
 
-- Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair/ /r/GPURepair]!*
+*Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair/ /r/GPURepair]!*
 
 ## The Card Layout
 [[File:GTX 1080.jpg|none|thumb|600x600px|GTX 1080 Reference board (Figure 1) **PCB Image courtesy of [https://www.techpowerup.com/review/nvidia-geforce-gtx-1080/ TechPowerUp]**]]

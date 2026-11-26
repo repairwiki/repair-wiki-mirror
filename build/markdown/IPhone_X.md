@@ -59,7 +59,7 @@ generated: true
 ![iPhone X - Intel - How to bypass DFU Mode when it's Top Board Only](images/0/06/IPhone_X_Intel_Top_Board_Only_Bypass_DFU.png)
 
 ## More Information/External Sources
-  - iPhone X Identification information Board Numbers**
+**iPhone X Identification information Board Numbers**
 
 820-00863 X Qualcomm upper layer
 

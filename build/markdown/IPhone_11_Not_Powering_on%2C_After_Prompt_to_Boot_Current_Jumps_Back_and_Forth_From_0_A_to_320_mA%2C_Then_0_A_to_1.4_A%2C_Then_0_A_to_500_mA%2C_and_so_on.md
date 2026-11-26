@@ -41,6 +41,6 @@ generated: true
 
 Here's a video tutorial of an iPhone 11 Pro with this same issue. It would be the same for iPhone 11: https://youtu.be/1sboZLnURIc
 
-  - Please note:** PMIC (U1801) will often show lots of heat if you're testing with the DCPS connected through the battery connector but it's not the cause of the short. The short is at the capacitor next to NAND, but since you're connected to the battery connector, the current has to flow through PMIC to get to the short cap, hence the PMIC heats up.
+**Please note:** PMIC (U1801) will often show lots of heat if you're testing with the DCPS connected through the battery connector but it's not the cause of the short. The short is at the capacitor next to NAND, but since you're connected to the battery connector, the current has to flow through PMIC to get to the short cap, hence the PMIC heats up.
 
-- Migrated from old wiki*
+*Migrated from old wiki*

@@ -44,9 +44,9 @@ _No guides for this device in this snapshot._
 
 ## More Information/External Sources
 ### **Specifications**
-  - Build Volume** ; 115mm x 65mm x 165mm
+**Build Volume** ; 115mm x 65mm x 165mm
 
-  - Printer Type**: SLA (resin printer 405nm wavelength)
+**Printer Type**: SLA (resin printer 405nm wavelength)
 
 XY Screen resolution : 47um, (2560 x 1440p)
 

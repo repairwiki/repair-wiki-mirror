@@ -52,7 +52,7 @@ Bellow are the location of the points where we need to solder our wires, the loc
 ![All Super Slim Models](images/6/69/All_SS_Models_(MSX-001,_MPX-001,_NPX-001,_PPX-001,_PQX-001,_RTX-001,_&_REX-001).jpg)
 Follow the image above solder your 3 wires to the test pads and connect them like the image above.
 
-  - Remember RX goes to TX and TX to RX.**
+**Remember RX goes to TX and TX to RX.**
 
 ### Connecting the console to the PC
 In order to pull the errors from the console we will need a program to communicate with the console, in this guide we will use SysconReader [https://github.com/db260179/ps3syscon/tree/master/Windows/SysconReader]

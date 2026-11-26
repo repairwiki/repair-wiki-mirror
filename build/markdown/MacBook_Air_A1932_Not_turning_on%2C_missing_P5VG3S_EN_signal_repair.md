@@ -60,7 +60,7 @@ If all SLP and AWAKE voltages are present at their normal voltages, the T2 may n
 - Ensure you're running the latest macOS version for consistent results.
 - [https://support.apple.com/guide/apple-configurator-mac/revive-or-restore-an-intel-based-mac-apdebea5be51/mac Follow the provided Apple support article for the procedure.]
 - You should see a big square icon pop up that says "DFU" or rarely, "RECOVERY". Click the icon, Navigate to the top menu bar click "Actions" then "Advanced". Select Revive device. You will see a progress bar appear. This process can take anywhere from 2 minutes to over 30 minutes in some cases. It is important to note, if the device is in Recovery mode, the end user may have brought the device to another repair shop or Apple first, who attempted a DFU revive which failed. You may have a secondary issue if the revive fails again.
-    - SELECTING RESTORE WILL WIPE ALL USER DATA!**
+- **SELECTING RESTORE WILL WIPE ALL USER DATA!**
 
 #### Missing SLP or AWAKE voltage without the presence of a short to ground
 REMEMBER, Many of the SLP and AWAKE lines will naturally have low resistance to ground !!
@@ -83,4 +83,4 @@ Follow the instructions on this [https://support.apple.com/guide/apple-configura
 
 If the device fails the firmware revive or restore, the T2 chip or U7800 may be the cause of the failure.
 
-  - If all SLP and AWAKE voltages are present, and a DFU revive fails, replace U7800 empirically. If the problem persists after replacing U7800, the T2 chip is the likely cause of the fault, and a diagnosis of a failed T2 chip can be made.**
+**If all SLP and AWAKE voltages are present, and a DFU revive fails, replace U7800 empirically. If the problem persists after replacing U7800, the T2 chip is the likely cause of the fault, and a diagnosis of a failed T2 chip can be made.**

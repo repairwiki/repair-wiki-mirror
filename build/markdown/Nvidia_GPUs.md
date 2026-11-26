@@ -26,7 +26,7 @@ generated: true
 
 # Nvidia GPUs
 
-- Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair/ /r/GPURepair]!*
+*Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair/ /r/GPURepair]!*
 
 ### Explanatory Guides
 ### Repair Guides

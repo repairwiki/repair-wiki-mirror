@@ -91,4 +91,4 @@ When the 820-01958 board is not turning on while drawing only 0.00-0.02A from th
   - The ISL9240 commonly fails in a way that prevents CHGR_EN_MVR from being produced. If the enable signal above is missing, replace the ISL9240 (U7000.)
 - PP3v3_G3H_RTC can also be pulled low by PP3v3_UPC_T_LDO or PP3v3_UPC_X_LDO, so if you have no measurable short to ground, and your enable/VIN is present, check both the above rails for a short or low resistance to ground. Low resistance to ground/short on the above LDO lines will usually be caused by a bad CD3217.
 
-  - If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6979. This resistor can blow in response to a short circuit.**
+**If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6979. This resistor can blow in response to a short circuit.**

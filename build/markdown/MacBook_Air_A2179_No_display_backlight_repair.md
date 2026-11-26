@@ -69,4 +69,4 @@ Identifying and solving backlight issues on the *820-01958* logic board, as well
 #### Backlight fuse (F8400) blown in the absence of a short to ground
 - Replace the backlight fuse with a fuse from a donor board or a compatible replacement.
   - 0603 package size, 3 amp, 32v fuse. Brand does not matter.
-- Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.
+*Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.

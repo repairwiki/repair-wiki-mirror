@@ -32,7 +32,7 @@ HERE is a quick Guide to Re-Calibrate
 
 - Pixel will Power on itself ones done please do a **Manual Restart** To Complete the Procedure
 
-  - Visual Guide**
+**Visual Guide**
 ![FastBoot Guide](images/4/4a/1.png)
 ![FastBoot Screen Do Not Click any Key on Phone](images/f/fb/2.png)
 ![New Page Guide](images/1/10/3.png)

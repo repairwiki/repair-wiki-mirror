@@ -45,9 +45,9 @@ Descriptions and service manuals for Commodore monitors can be found here: [http
 ![An extreme example of misconvergence; all colors are fully separated.](images/7/75/Severe_misconvergence.jpg)
 
 ## Picture adjustment:
-  - NOTE**: Most picture adjustments should only be done after it has been confirmed that there are no faulty components on the board and those that are faulty have been replaced.
+**NOTE**: Most picture adjustments should only be done after it has been confirmed that there are no faulty components on the board and those that are faulty have been replaced.
 
-  - WARNING:** For most of these adjustments to be effective, they must be performed while the CRT is turned on, make sure that you are isolated from ground and are using a nonconductive screwdriver to make adjustments. Stay clear of the neck board, anode cap, and exposed flyback circuitry whenever possible!
+**WARNING:** For most of these adjustments to be effective, they must be performed while the CRT is turned on, make sure that you are isolated from ground and are using a nonconductive screwdriver to make adjustments. Stay clear of the neck board, anode cap, and exposed flyback circuitry whenever possible!
 
 Over time, CRTs can go out of focus, misconverge, dim, or develop geometry issues; here is a very basic guide to troubleshooting and fixing such issues:
 

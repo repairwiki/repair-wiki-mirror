@@ -36,7 +36,7 @@ Symptom 2 : True Tone not working
 
 Symptom 3 : keyboard backlight not working
 ## Solution
-  - Replace the original display cable with one from A1707 as suggested in logi.wiki.**
+**Replace the original display cable with one from A1707 as suggested in logi.wiki.**
 
 ### Diagnostic Steps
 Test the original non working display on known good A2141 : display not working

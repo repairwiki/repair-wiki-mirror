@@ -30,7 +30,7 @@ generated: true
 
 # VMem Rail on Polaris GPUs Explained
 
-    - In this page, we'll delve into the VMem Rail on Polaris series graphics cards, exploring how it operates, its usage, and common problems.***
+***In this page, we'll delve into the VMem Rail on Polaris series graphics cards, exploring how it operates, its usage, and common problems.***
 
 ## The Controller Circuit
 VMem refers to the voltage supplied to the memory chips on the graphics card. The controller for VMem is often the [http://www.gstekic.com/pdf/GS7256.pdf GS7256]. In some cases, the [https://pdf1.alldatasheet.pl/datasheet-pdf/view/1113871/UPI/UP1666Q.html UP1666Q] is used (found in certain Gigabyte models). This page will focus on the GS7256, which is the most common variant.

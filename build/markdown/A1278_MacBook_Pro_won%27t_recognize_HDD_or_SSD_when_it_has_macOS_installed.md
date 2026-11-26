@@ -55,19 +55,19 @@ The best option here is number 3, take an EPROM off a donor board, this time it 
 
 So we will assume you are going with option 3 here.
 
-  - Step 1. Remove donor EPROM and place it in or solder it into your EPROM Programmer**
+**Step 1. Remove donor EPROM and place it in or solder it into your EPROM Programmer**
 
 U6100 is the EPPROM location, right at the top of the board by the fan. Apply flux and tin the legs with leaded solder, using hot air remove the IC (I keep my 861DW at 60 airspeed at 350°c when removing EPROM's), Now either solder it onto the breakout board of your EPROM programmer or place it in your EPROM programmers SOIC8 attachment.
 
-  - Step 2. Obtain your new EFI dump and change the serial number**
+**Step 2. Obtain your new EFI dump and change the serial number**
 
 Find a dump of an exact match EFI or dump an exact models EFI if you have one, so Late 2011, you need a Late 2011 dump and so on and so fourth, You can skip this and just dump the EFI on the EPROM if it matches the board it's going to, grab the dump and put it in a hex editor such as HxD and search for the serial number, If it's a 08 - 10 dump it's probably going to start with W8, if it's a 2011 dump, it's going to start with C02 and if it's a 2012 dump it's going to start with C1M on A1278 boards. All you need to do is edit it by typing over it with the correct serial number and save it as a bin file with a new name.
 
-  - Step 3. Flash the new EFI**
+**Step 3. Flash the new EFI**
 
 I can't give you exact instructions here as it changes depending on the software your programmer uses, in most cases it's going to be, read, erase and program (select the new EFI you just saved) and verify. Once everything checks out done!
 
-  - Step 4. Solder the EPROM to your logic board**
+**Step 4. Solder the EPROM to your logic board**
 
 Follow the same instructions of removing the EPROM from a donor board on your main board, once removed, wick the pads clean and apply flux and tin the pads and using hot air, flow the new EPROM down to the board, remember pin 1 (the pin that has the circle indent on top of the IC) faces to the top left of the board.
 

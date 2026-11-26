@@ -26,7 +26,7 @@ generated: true
 
 # How to repair iPhone 11 Dead Not Charging
 
-  - Note**: This repair should only be performed for data recovery purposes. The procedure is extremely delicate and not recommended for long-term use. Once the CPU is reballed and reinstalled, the factory underfill (glue) beneath the CPU will no longer be present, making the device far more vulnerable to damage. Even a minor drop or flex on the board can result in further failures or a complete loss of functionality. Proceed with caution and do not guarantee reliability beyond successful data extraction.
+**Note**: This repair should only be performed for data recovery purposes. The procedure is extremely delicate and not recommended for long-term use. Once the CPU is reballed and reinstalled, the factory underfill (glue) beneath the CPU will no longer be present, making the device far more vulnerable to damage. Even a minor drop or flex on the board can result in further failures or a complete loss of functionality. Proceed with caution and do not guarantee reliability beyond successful data extraction.
 
 ## Problem description
 ![iPhone 11 behavior after prompt to boot on DCPS](images/b/ba/Iphone11_cpu_issue.gif)

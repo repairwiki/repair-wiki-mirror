@@ -39,9 +39,9 @@ If certain parts are unplugged, you may also face restarting problems.
 
 The most common for iPhone 14 series are:
 
-    - Back Glass/Wireless Charging Flex**- This is the flex that is attached to the Back Glass. It can damaged during a drop or screen replacement
-    - Proximity Flex** -This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Back Glass/Wireless Charging Flex**- This is the flex that is attached to the Back Glass. It can damaged during a drop or screen replacement
+- **Proximity Flex** -This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -61,7 +61,7 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 
 If you see:
 
-    - 0x400000 (or 4194304)** - it's the Wireless Charging Flex (Back Glass)
+- **0x400000 (or 4194304)** - it's the Wireless Charging Flex (Back Glass)
   - ![iPhone 14 With Back Glass unplugged. This causes 3 min restart. Panic Log Code 0x400000](images/d/d0/IPhone_14_panic_log_Example_0x400000.png)Make sure it's plugged in & the flex is not torn
   - Check that there's no liquid damaged, or that it's defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate

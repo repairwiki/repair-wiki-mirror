@@ -34,8 +34,8 @@ For the iPhone 15 series, there are some sensors within the parts of the phone t
 The most common for iPhone 15 series are:
 
 - **Back Glass/Wireless Charging Flex**- This is the flex that is attached to the Back Glass. It can damaged during a drop or screen replacement
-    - Proximity Flex** -This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Proximity Flex** -This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -54,14 +54,14 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 
 If you see:
 
-    - 0x200000 (or 2097152)** - it's the Wireless Charging Flex (Back Glass)
+- **0x200000 (or 2097152)** - it's the Wireless Charging Flex (Back Glass)
   - Make sure it's plugged in & the flex is not torn
   - Check that there's no liquid damaged, or that it's defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
   - Could be a sandwich issue
 
-    - 0x80000 (or 524288)** - it's the Charging Port Flex and/or Air Pressure Sensor
+- **0x80000 (or 524288)** - it's the Charging Port Flex and/or Air Pressure Sensor
   - ![iPhone 15 - Charging Port Flex](images/e/ec/IPhone_15_-_Charging_Port_Flex.png)Make sure this flex is plugged in
   - Make sure the Air Pressure Sensor is plugged in
   - Check that no flex is torn, liquid damaged, defective
@@ -70,12 +70,12 @@ If you see:
   - Could be a sandwich issue
   - ![iPhone 15 Air Pressure Sensor](images/a/aa/IPhone_15_Air_Pressure_Sensor.png)
 
-    - 0x100000 (or 1048576)** - it's the Proximity Flex Cable
+- **0x100000 (or 1048576)** - it's the Proximity Flex Cable
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x280000 (or 2621440)** - it's the Wireless Charging Flex + Charging Port Flex
+- **0x280000 (or 2621440)** - it's the Wireless Charging Flex + Charging Port Flex
   - Make sure both flexes are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
@@ -88,7 +88,7 @@ If you see:
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
   - Could be a sandwich issue
-    - 0xa1 (or 161)** - It's a battery data issue.
+- **0xa1 (or 161)** - It's a battery data issue.
   - Sometimes you'll see the battery percentage fluctuate or you'll randomly get a "non-genuine" message.
   - Check the battery connector pins. Sometimes they can bend out & battery won't make good contact.
   - Diode mode the battery connector pins & compare them to known good board

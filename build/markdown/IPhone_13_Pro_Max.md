@@ -63,4 +63,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 13 Pro Max Self Repair Store
 
-  - Repair Manual ID: EGKCZN**
+**Repair Manual ID: EGKCZN**

@@ -30,14 +30,14 @@ generated: true
 
 # AMD Polaris (RX 400/500) GPU Diagnosing Guide
 
-    - This guide is applicable to most Polaris cards ranging from the 460 to the 590 series. While some vendors may produce different PCBs or utilize distinct components, the general operational principles for these cards are typically consistent unless otherwise specified. This guide uses a reference RX 480 as an example.***
+***This guide is applicable to most Polaris cards ranging from the 460 to the 590 series. While some vendors may produce different PCBs or utilize distinct components, the general operational principles for these cards are typically consistent unless otherwise specified. This guide uses a reference RX 480 as an example.***
 
 Have any questions or need assistance with a specific GPU problem? Feel free to post on [https://www.reddit.com/r/GPURepair /r/GPURepair]!
 
 ## The Card Layout
 ![RX480 reference board front view (Figure 1)](images/c/c8/480_pcb_labeled_front.jpg)
 ![RX480 reference board back view (Figure 2)](images/d/d7/480_pcb_labeled_back.jpg)
-- PCB Image courtesy of [https://www.techpowerup.com/review/amd-rx-480/ TechPowerUp]*
+*PCB Image courtesy of [https://www.techpowerup.com/review/amd-rx-480/ TechPowerUp]*
 
 Before proceeding, it's advisable to inspect the card for physical damage, especially in the case of cards without a backplate. They can easily lose some components on the back due to poor handling.
 
@@ -64,7 +64,7 @@ If you measure less than 50Ω on one or multiple base rails, you likely have a c
 
 Solution: Check out this page dedicated to [Base Voltage Rail Short on Polaris GPUs](Short_on_base_voltage_rail_on_Polaris_GPUs_Repair.md).
 
-    - On MSI RX cards, the 3.3V pin typically has a resistance to ground of about 200 ohms.*
+***On MSI RX cards, the 3.3V pin typically has a resistance to ground of about 200 ohms.*
 
 If there is no short, you can continue with the troubleshooting.
 
@@ -87,7 +87,7 @@ Minor rails activate in series, so if one doesn't start, the subsequent ones in 
 ### Power Sequence
 In most Polaris GPUs, they typically activate in the following order:
 
-  - 5V → 1.8V → Display Rail → VMem/VDDCI → VCore** (In some cases, VDDCI may activate after VMem, while in other cases, VDDCI and VCore are controlled by the same controller and activate simultaneously.)
+**5V → 1.8V → Display Rail → VMem/VDDCI → VCore** (In some cases, VDDCI may activate after VMem, while in other cases, VDDCI and VCore are controlled by the same controller and activate simultaneously.)
 
 For example, if the 5V rail doesn't activate, nothing else in the chain will activate either, which means no fan spin if there's an issue with 5V or 1.8V.
 

@@ -49,7 +49,7 @@ If no previous repairs attempts were made on the phone but these symptoms are pr
 - Replacing U_PMIC_E (aka BBPMU) should solve it
   - Part# PMD 9655
 
-  - Please note:** If you attempt the above repairs but the phone is still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
+**Please note:** If you attempt the above repairs but the phone is still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
 
 If a phone with a baseband problem is restored, then the iOS software will "erase" the IMEI (baseband info) in the phone and will require the board issue to be fixed, then restored again, so the software will bring back the IMEI.
 

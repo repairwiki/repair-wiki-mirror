@@ -60,4 +60,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 13 Self Repair Store
 
-  - Repair Manual ID: WLBXAK**
+**Repair Manual ID: WLBXAK**

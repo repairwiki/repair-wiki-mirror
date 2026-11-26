@@ -23,13 +23,13 @@ generated: true
 
 Here are the 4 IC's you need to CPU Swap on Samsung S23 Ultra
 ![These are the 4 critical chips for a Samsung S23 Ultra CPU Swap to retain user data](images/9/90/S23_Ultra_CPU_Swap_Chips.png)
-  - CPU** - This is the central processing unit. It has the hardware keys
+**CPU** - This is the central processing unit. It has the hardware keys
 
-  - UFS** - This is the storage chip. It has all the user data, but it's encrypted
+**UFS** - This is the storage chip. It has all the user data, but it's encrypted
 
-  - RAM** - This is not a paired IC. You can replace it. But it is installed on top of the CPU, so you might as well transfer it over, unless you damage it or it's shorted
+**RAM** - This is not a paired IC. You can replace it. But it is installed on top of the CPU, so you might as well transfer it over, unless you damage it or it's shorted
 
-  - EEPROM** - This is the "Pin Code IC". I honestly don't know the name of this chip, but you need to transplant it as well. Otherwise the phone will not accept the correct pin code & data is not recoverable without it.
+**EEPROM** - This is the "Pin Code IC". I honestly don't know the name of this chip, but you need to transplant it as well. Otherwise the phone will not accept the correct pin code & data is not recoverable without it.
 
 During the boot up process, the UFS and CPU talk to each other, so it can boot up the lock screen. If the original CPU and UFS are not booting together, the user's data is not recoverable at all.
 

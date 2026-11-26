@@ -56,7 +56,7 @@ I will explain the way to fully diagonose a dead samsung galaxy A32 5G (SM-A326)
   - Check power ic pad value if necessary:
     - ![Pmic diode value](images/e/e5/Pmic_diode_value.png)
 
-  - NOTE:** Presence of 1.8v on SYSTEM RESET_B means POWER_IC section is OK. Presence of 1.8v on WATCHDOG means CPU is is being powered and communicating.
+**NOTE:** Presence of 1.8v on SYSTEM RESET_B means POWER_IC section is OK. Presence of 1.8v on WATCHDOG means CPU is is being powered and communicating.
 
 - IF autoport:
 - # You could have cold solder in CPU or UFS side or Broken traces(recommended to reball both)

@@ -38,4 +38,4 @@ When the touchbar flashes after shutdown or login, this will be related to corru
 - **SELECTING RESTORE WILL WIPE ALL USER DATA!**
 - **If a DFU Revive or Restore does not resolve the issue, try placing the board in a known good top case or replace the touchbar/top case.**
 
-  - If the issue still is not resolved after touchbar replacement, the issue is likely related to the T2 chip's internal GPU and cannot be repaired without replacing the system board, or replacing the T2 chip. (Not recommended.)**
+**If the issue still is not resolved after touchbar replacement, the issue is likely related to the T2 chip's internal GPU and cannot be repaired without replacing the system board, or replacing the T2 chip. (Not recommended.)**

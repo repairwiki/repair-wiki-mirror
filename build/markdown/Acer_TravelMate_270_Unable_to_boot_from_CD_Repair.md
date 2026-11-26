@@ -35,7 +35,7 @@ generated: true
 
 ## Solution
 #### Software-based issues
-    - Must eliminate before attempting hardware solutions, unless something is incredibly obvious - these software problems are incredibly common, especially on pre-owned machines with modified settings***
+***Must eliminate before attempting hardware solutions, unless something is incredibly obvious - these software problems are incredibly common, especially on pre-owned machines with modified settings***
 
 - Open BIOS setup (F2) and check to ensure that the CD-ROM drive (Samsung SN-124 CD-ROM) is detected and listed in the boot menu properties.
 - Windows installations - Windows XP may cause some issues booting depending on the problem. Try to use a Windows 2000 boot CD instead.

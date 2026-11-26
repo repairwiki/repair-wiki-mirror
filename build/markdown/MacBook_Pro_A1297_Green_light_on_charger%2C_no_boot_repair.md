@@ -46,11 +46,11 @@ Before we start there is something important to take note of. In the case of C77
 
 As with replacing any big cap this is pretty standard.
 
-  - 1) Remove the cap**
+**1) Remove the cap**
 
 Apply some flux to the area, tin both sides of the cap with leaded solder to make it easier to remove, Apply hot air and remove the component, I use around 350-370c at 97 airspeed on my Quick 861DW for these kind of caps.
 
-  - 2) Solder the new cap**
+**2) Solder the new cap**
 
 As I mentioned this part is going to depend on how big the cap you are replacing it with is. Drop it in the location to size it up. If it doesn't fit or is touching L7770, Apply some flux and using hot air and your tweezers move L7770 up so that it's still connected to it's pads but less in your way.
 

@@ -48,7 +48,7 @@ Always use the exact same IC model from a donor board of the same type.
 
 Wi-Fi and Cellular iPads differ in the Wi-Fi/BT combo chip, RF routing, and antenna matching network, even when the logic board layout looks identical.
 
-  - NOTE**: When replacing the WiFi IC, ensure the new IC has the exact same part number as the original. Mismatched WiFi IC numbers are not cross-compatible and will result in no WiFi functionality.
+**NOTE**: When replacing the WiFi IC, ensure the new IC has the exact same part number as the original. Mismatched WiFi IC numbers are not cross-compatible and will result in no WiFi functionality.
 
 | iPad Model | Board Type | Wi-Fi IC Chip ID | Notes |
 | --- | --- | --- | --- |

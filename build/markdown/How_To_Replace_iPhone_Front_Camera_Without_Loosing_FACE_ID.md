@@ -71,7 +71,7 @@ To replace only the front camera module within the TrueDepth assembly:
 
 When done properly, Face ID will continue to function normally, and the new camera will work for photo/video.
 
-  - NOTE**: Sometimes when the Front Camera doesn't work after replacement, It usually requires an update to be flashed for the camera to work.
+**NOTE**: Sometimes when the Front Camera doesn't work after replacement, It usually requires an update to be flashed for the camera to work.
 ![Example (Figure 2) -- iPhone 11 Pro Camera After Removing From TrueDepth Camera Assembly](images/2/21/Front-cam-only.png)
 
 ### Diagnostic Steps

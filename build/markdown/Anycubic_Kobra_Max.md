@@ -44,21 +44,21 @@ _No guides for this device in this snapshot._
 
 ## More Information/External Sources
 ### **Specifications :**
-  - Build Volume** :          400mm x 400mm x 450mm
+**Build Volume** :          400mm x 400mm x 450mm
 
-  - Layer height** :             50-300 microns
+**Layer height** :             50-300 microns
 
-  - Max Nozzle Temp** :   260c
+**Max Nozzle Temp** :   260c
 
-  - Max  Bed Temp** :        90c
+**Max  Bed Temp** :        90c
 
-  - Nozzle Size** :               0.4mm
+**Nozzle Size** :               0.4mm
 
-  - Filament Size** :           1.75mm
+**Filament Size** :           1.75mm
 
-  - Connection** :               USB and MicroSD
+**Connection** :               USB and MicroSD
 
-  - Extras** :
+**Extras** :
 
 Anycubic LeviQ Automatic Bed Leveling sensor
 

@@ -152,7 +152,7 @@ An unusual device which uses the effect of Quantum Tunneling to produce a diode 
 Large surpluses of ex-soviet tunnel diodes are available however, mostly from vendors in eastern Europe.![Measuring a Diode (Figure 4)](images/8/87/Diode_measurement.jpg)
 
 ## Testing a Diode
-  - Make sure the diode does not have any physical damage such as liquid damage/corrosion first! That's the quickest way of identifying a faulty diode.**
+**Make sure the diode does not have any physical damage such as liquid damage/corrosion first! That's the quickest way of identifying a faulty diode.**
 
 Testing a diode can help determine if it is functioning correctly. Most diodes can be tested using a digital multimeter in diode test mode. It's best to test the diode **outside the circuit**.
 

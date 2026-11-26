@@ -27,9 +27,9 @@ generated: true
 
 # Nvidia Turing (RTX 2000) GPU Diagnosing Guide
 
-    - This guide is relevant for most Turing-based cards ranging from 2060 to the 2080Ti. While some vendors might utilize distinct PCBs or components, the fundamental operational principles remain consistent unless explicitly stated otherwise. This guide uses a reference RTX 2080 as an example.***
+***This guide is relevant for most Turing-based cards ranging from 2060 to the 2080Ti. While some vendors might utilize distinct PCBs or components, the fundamental operational principles remain consistent unless explicitly stated otherwise. This guide uses a reference RTX 2080 as an example.***
 
-- Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair /r/GPURepair]!*
+*Have any questions? Need help with a specific GPU problem? Post to [https://www.reddit.com/r/GPURepair /r/GPURepair]!*
 ## The Card Layout
 [[File:Turing voltage rails.jpg|none|thumb|600x600px|RTX 2080 Reference board layout. (Figure 1) **PCB Image courtesy of [https://www.techpowerup.com/review/nvidia-geforce-rtx-2080-founders-edition TechPowerUp]**]]
 Prior to any actions, it's advisable to visually examine the card for any signs of physical damage. This is particularly important for cards without backplates, as mishandling could potentially result in the loss of components from the underside.

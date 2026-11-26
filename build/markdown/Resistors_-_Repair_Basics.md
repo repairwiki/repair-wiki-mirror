@@ -62,7 +62,7 @@ It is generally used to create a lower voltage that is proportional to a higher 
 
 The output voltage of a resistive divider is determined by the ratio of the resistance values in the circuit like so:
 ![Voltage divider circuit (Figure 2)](images/2/2c/Resistor_divider.png)
-  - Voltage Divider formula (assuming NO LOAD on Vₒᵤₜ):**
+**Voltage Divider formula (assuming NO LOAD on Vₒᵤₜ):**
 
 <math>V_\mathrm{out} = \frac{R_2}{R_1+R_2} \cdot V_\mathrm{in}</math>
 
@@ -184,11 +184,11 @@ Historical varistors were made by connecting two copper oxide or selenium rectif
 Also known as Light Dependent Resistors (LDRs), these exhibit changes in resistance based on the intensity of light falling on them. They are used in light-sensitive applications. They are usually small, though large ones are used in applications such as light-sensing streetlight switches, where they drive a thermal relay dirctly.![Measuring a Resistor (Figure 4)](images/1/1d/Resistor_measurement_mm.png)
 
 ## Testing a Resistor
-  - Make sure the resistor does not have any physical damage such as liquid damage/corrosion first! That's the quickest way of identifying a faulty resistor.**
+**Make sure the resistor does not have any physical damage such as liquid damage/corrosion first! That's the quickest way of identifying a faulty resistor.**
 
 Once you have identified the resistor and its specified resistance, you can accurately measure its resistance using a multimeter, as depicted in Figure 4.
 
-  - It's important to note that when measuring a resistor, polarity is not a concern.**
+**It's important to note that when measuring a resistor, polarity is not a concern.**
 
 Ideally, you should measure the resistor outside of the circuit.
 - When measuring a resistor within a circuit, the measured value will always be either equal to the ideal resistance or lower. If you happen to measure a resistance higher than the ideal value, this indicates a faulty resistor.

@@ -24,7 +24,7 @@ generated: true
 # Bad Sectors in WD CMR and SMR Drives
 
 ## Problem description
-  - Bad Sectors in WD CMR and SMR Drives**
+**Bad Sectors in WD CMR and SMR Drives**
 
 One of the most common causes of data inaccessibility on hard drives is the presence of bad sectors. As we know, a hard drive stores data as binary (zeros and ones) on a magnetic surface, and a sector is the smallest physical unit of data storage. Think of it as a tiny square on the disk platter where information is stored.
 
@@ -39,11 +39,11 @@ In WD drives, there are two different approaches depending on the drive type.
 First part of this article focuses on CMR drives.
 
 ## Solution
-  - !!! IMPORTANT !!!**
+**!!! IMPORTANT !!!**
 
-  - DO NOT ATTEMPT THIS PROCEDURE ON SMR DRIVES!**
+**DO NOT ATTEMPT THIS PROCEDURE ON SMR DRIVES!**
 
-  - The solution for SMR drives is on the end of this article**
+**The solution for SMR drives is on the end of this article**
 
 1.)    Separation of the head stack assembly from the PCB to gain access to Kernel mode.
 
@@ -82,9 +82,9 @@ Here the backup of the SA modules begins
 ![860x860px](images/1/1e/16.png)
 Now you have access to the encrypted data
 ![760x760px](images/c/c9/17.png)
-  - Solution for SMR drives**
+**Solution for SMR drives**
 
-  - Why can’t we apply the same methods used for CMR drives to SMR drives?**
+**Why can’t we apply the same methods used for CMR drives to SMR drives?**
 
 Because SMR drives react very poorly to changes in settings and clearing the relocation list. One of the main reasons for this behavior is the Second Level Translator (T2), which is specific to SMR drives. Changing even a single byte requires significant effort from the drive and results in extensive modifications within the T2 translator.
 

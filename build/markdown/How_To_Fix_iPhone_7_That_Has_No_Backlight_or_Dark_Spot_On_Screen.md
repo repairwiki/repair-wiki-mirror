@@ -51,11 +51,11 @@ In most cases, no backlight is caused by blown filters on the backlight circuit.
 
 Most commonly it's due to these Filters
 
-  - iPhone 7**
+**iPhone 7**
 - FL3903
 - FL3901
 - FL3902
-  - iPhone 7 Plus**
+**iPhone 7 Plus**
 - FL3901
 - FL4601
 - FL3903
@@ -79,7 +79,7 @@ Also, sometimes, you can get lucky and visually spot the blown filter, but it's 
 - A blown filter will **not** have continuity across it. In diode mode, you'll find one side has a diode mode reading and the other side will have either OL or a reading that is a larger value than what it should be.
 The replacement filter should be the same value of the original. You can see the values in the schematic or boardview software like ZXW.
 
-  - Please Note:** Never use a jumper wire as a replacement for a filter. This can permanently damage the phone if a surge in current occurs and there's no filter to protect the circuit.
+**Please Note:** Never use a jumper wire as a replacement for a filter. This can permanently damage the phone if a surge in current occurs and there's no filter to protect the circuit.
 
 Once you replace the filter, check that you be able to diode mode the connector again and find that the pin that was reading OL, is now giving you a proper reading.
 

@@ -76,4 +76,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 14 Pro Self Repair Store
 
-  - Repair Manual ID:  CBLXRW**
+**Repair Manual ID:  CBLXRW**

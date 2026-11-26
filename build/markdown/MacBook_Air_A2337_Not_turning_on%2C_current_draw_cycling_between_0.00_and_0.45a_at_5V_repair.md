@@ -40,7 +40,7 @@ Detail all measurable or observable symptoms in this section.
 
 ## Solution
 ### Diagnostic Steps
-- NOTE: High Resolution thermal imaging is highly specific for the detection of short circuits on M1 boards and should be the first line diagnostic method when short circuits are suspected.*
+*NOTE: High Resolution thermal imaging is highly specific for the detection of short circuits on M1 boards and should be the first line diagnostic method when short circuits are suspected.*
 
 #### Checking for short to ground on a rail produced by U7701 or U8100
 - Check for shorts to ground on outputs of U8100 and U7701: [How to find short circuits](How_to_find_short_circuits.md)

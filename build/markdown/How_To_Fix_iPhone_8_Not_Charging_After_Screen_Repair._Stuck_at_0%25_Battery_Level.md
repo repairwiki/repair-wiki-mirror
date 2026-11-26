@@ -43,7 +43,7 @@ How To Fix iPhone 8 Not Charging After Screen Repair. When you boot up the phone
 
 ## Solution
 ### Diagnostic Steps
-  - You'll want to check these first to confirm you have a board issue:**
+**You'll want to check these first to confirm you have a board issue:**
 
 - Get a known good screen, charging port and battery — Helps validate if you have a board issue.
 - Get a known good OEM iPhone charging cable and brick.
@@ -60,14 +60,14 @@ These 2 lines are responsible for transmitting data from the battery to Tigris t
   - Can be purchased from Digikey, Mouser, etc.
 
 ### Possible Solutions:
-  - Battery connector:**
+**Battery connector:**
 
 - In some cases, the battery connector is warped or damaged
   - You can visually inspect the small center pins of the battery connector. If they look like they're "pushed out" and hidden under the plastic of the connector, you can try pushing them back out with a tool
   - If the connector looks smashed or missing plastic, then replace the connector
   - Or you can replace the battery connector itself.
 
-  - Pry Damage after screen repair:**
+**Pry Damage after screen repair:**
 
 - If it happened after a screen repair, then most likely one or both battery mosfets (Q3200/Q3201) got damaged.
   - Diode Mode the battery connector. The 2 small pins are the data lines that connect to the mosfets.
@@ -81,7 +81,7 @@ These 2 lines are responsible for transmitting data from the battery to Tigris t
   - Video Example:
     - At about 20 minutes in, I go over this process in detail on an iPhone 8 Plus: https://youtu.be/etO1x3IyU90
 
-  - Something Else:**
+**Something Else:**
 
 - If the above doesn't solve it, then try replacing Tigris.
   - **Please Note**: On older iPhones, it is known that Tristar will cause charging issues & replacing it will solve it. For iPhone 8/8P and newer, that chip is now Tigris that fails & requires a replacement

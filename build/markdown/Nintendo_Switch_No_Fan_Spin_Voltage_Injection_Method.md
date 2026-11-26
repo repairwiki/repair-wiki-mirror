@@ -34,4 +34,4 @@ Once you've removed the back cover and metal plate from the console, confirm the
 Locate the VCC line on the fan. The image below will show you which pin you need to concentrate on. Once located, and with the console turned on inject 2.5-3.5v into the VCC line for 1-2 seconds. Continue tapping the pin with 2.5-3.5v a few more times. If the fan spins continuously stop immediately, the job is done! If the fan doesn't continue spinning you can test by connecting the joycons and see if they charge, or by using the console for a while and see if the fan starts to work. If it doesn't, you may be left with no other option but to replace the mosfet.
 ![Nintendo Switch Fan Pinout courtesy of [[GBATemp.net\]\]](images/1/13/450px-Nintendo_Switch_Fan_Pinout.jpg)
 
-- Original article credit:* TheCod3r
+*Original article credit:* TheCod3r

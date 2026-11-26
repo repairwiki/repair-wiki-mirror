@@ -36,7 +36,7 @@ Identifying and solving backlight issues on the A1592 MacBook. A MacBook Pro wit
 - Connecting the MacBook Pro to an external monitor or TV results in a functional display on the external screen, confirming that the computer itself is working correctly.
 
 ## Solution
-  - Make sure the issue is no backlight, and not no image!**
+**Make sure the issue is no backlight, and not no image!**
 
 - Blown backlight fuse rarely if ever happens. This board has a current sensing circuit in place that keeps the backlight fuse from blowing if there is a short to ground on the backlight line.
 - Short to ground on backlight output(if backlight fuse blown, check this).
@@ -45,4 +45,4 @@ Identifying and solving backlight issues on the A1592 MacBook. A MacBook Pro wit
 - Data line between LCD and U7701 backlight driver is bad. Usually this should be 4.5 V–5 V. If it is lower, either the screen/screen cable is shorting it to ground(bad screen/screen cable), or a cap on the board or something is shorting it to ground, or the pullup resistor for it is bad. **The screen NEEDS to talk to the LED backlight driver for it to turn on the backlight!**
 - If the screen is shorting the backlight to ground, you can fix the screen if the cap/connector on the screen is bad, it just sucks to do. But it is the only option since this screen is no longer available.
 
-  - You can fix the screen if the cap/connector on the screen is bad, it just sucks to do. But it is the only option since this screen is no longer available.**
+**You can fix the screen if the cap/connector on the screen is bad, it just sucks to do. But it is the only option since this screen is no longer available.**

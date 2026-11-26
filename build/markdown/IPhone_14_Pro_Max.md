@@ -63,4 +63,4 @@ You can manually link to external sources for additional information that might 
 
 Apple Self Repair Store
 
-  - Repair Manual ID: XGTPKL**
+**Repair Manual ID: XGTPKL**

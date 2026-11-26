@@ -44,7 +44,7 @@ generated: true
 ![Example measurement pictures.jpg](images/d/dd/Example_measurement_pictures.jpg)
 
 ## More Information/External Sources
-  - Notice for all iPhone 5 models:** Be careful when disconnecting the battery, if you dig in between the connector and shield behind it you can knock off a VERY VERY small resistor, there's many of them and depending on which ones you knock off you can get strange issues like battery percentage misreporting or the phone only working when plugged in.
+**Notice for all iPhone 5 models:** Be careful when disconnecting the battery, if you dig in between the connector and shield behind it you can knock off a VERY VERY small resistor, there's many of them and depending on which ones you knock off you can get strange issues like battery percentage misreporting or the phone only working when plugged in.
 
 | Models |
 | --- |

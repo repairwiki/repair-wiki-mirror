@@ -41,4 +41,4 @@ Cause:
 - Corrosion on keyboard backlight connector
 - Short to ground via keyboard backlight connector
 
-  - [https://www.youtube.com/watch?v=r2HyzGwH7Z0 Fixed by removing keyboard backlight connector. Replace with new keyboard backlight connector.]**
+**[https://www.youtube.com/watch?v=r2HyzGwH7Z0 Fixed by removing keyboard backlight connector. Replace with new keyboard backlight connector.]**

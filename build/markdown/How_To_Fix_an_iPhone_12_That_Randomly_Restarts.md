@@ -34,9 +34,9 @@ generated: true
 There are many reasons that could cause an iPhone 12 Mini, iPhone 12, iPhone 12 Pro and iPhone 12 Pro Max to randomly restart every few minutes. For the iPhone 12 series, there are some sensors within the parts of the phone that are required to be plugged in & detected. Otherwise, the phone restarts on its own.
 
 The most common for iPhone 12 series are:
-    - Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart.
+- **Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart.
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair .
+- **Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair .
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
 - After a battery replacement, the iPhone will bootloop every 3 minutes
@@ -54,18 +54,18 @@ Then you'll want to scan through the text for keywords that may point you to the
 For this model, look for where it says "Missing Sensors:.."
 
 If you see:
-    - TG0B or TG0V** - It's battery related:
+- **TG0B or TG0V** - It's battery related:
   - The battery is defective or has failed
   - The battery connector itself is damaged, warped or broken
   - The battery connector data lines are missing.
     - Check the battery data pins (**I2C2_SMC_SDA_1V8** and **I2C2_SMC_SCL_1V8**) for a diode mode reading.  If it's OL, then there's a disconnected line & it'll need to be investigated.
     - Check for missing missing resistors around the battery connector, like R2473, R2472, R2475.
-    - Prs0 or Mic1** - It's the charging port flex.
+- **Prs0 or Mic1** - It's the charging port flex.
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any fault
-    - Eiger** - It's also the charging port
+- **Eiger** - It's also the charging port
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate

@@ -76,6 +76,6 @@ Identifying and solving backlight issues on the 820-01598 logic board, as well a
 - Replace the backlight fuse with a fuse from a donor board or a compatible replacement.
   - 0603 package size, 3 amp, 32v fuse. Brand does not matter.
 
-- Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.
+*Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.
 
-  - Occasionally, with 820-01598 boards with failed U7710/U8110 (GAY/GAV marked ICs) backlight failure will proceed the no power fault. In these cases, U8400 is almost always the cause of the problem.**
+**Occasionally, with 820-01598 boards with failed U7710/U8110 (GAY/GAV marked ICs) backlight failure will proceed the no power fault. In these cases, U8400 is almost always the cause of the problem.**

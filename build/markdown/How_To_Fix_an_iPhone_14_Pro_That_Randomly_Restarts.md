@@ -34,10 +34,10 @@ For the iPhone 14 Pro series, there are some sensors within the parts of the pho
 
 The most common for iPhone 14 Pro series are:
 
-    - Proximity Flex** - This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
-    - Power Button Flex** - This is the flex that wraps around the logic board & controls the power button.
-    - 2 Layer Sandwich** - Requires the bottom layer of the 2 layer motherboard. If the Gyro U7300 is not detected, it will restart. It could have ripped pads on the top board for the Gyro lines.
+- **Proximity Flex** - This is the flex that is attached to the screen. It can easily be liquid damaged or torn during a screen replacement.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Power Button Flex** - This is the flex that wraps around the logic board & controls the power button.
+- **2 Layer Sandwich** - Requires the bottom layer of the 2 layer motherboard. If the Gyro U7300 is not detected, it will restart. It could have ripped pads on the top board for the Gyro lines.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -55,50 +55,50 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 
 If you see:
 
-    - 0x80000 (or 524288)** - it's the Proximity Flex Cable
+- **0x80000 (or 524288)** - it's the Proximity Flex Cable
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
 
-    - 0x40000 (or 262144)** - It's the Charging Port Flex
+- **0x40000 (or 262144)** - It's the Charging Port Flex
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x100000 (or 1048576)** - It's the Power Button Flex
+- **0x100000 (or 1048576)** - It's the Power Button Flex
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0xc0000 (or 786432)** - It's the Prox Flex and Charging Port Flex
+- **0xc0000 (or 786432)** - It's the Prox Flex and Charging Port Flex
   - Make sure both flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x180000 (or 1572864)** - It's the Prox Flex and Power Button Flex
+- **0x180000 (or 1572864)** - It's the Prox Flex and Power Button Flex
   - Make sure both flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x140000 (or 1310720)** - It's the Power Button and Charging Port Flex
+- **0x140000 (or 1310720)** - It's the Power Button and Charging Port Flex
   - Make sure both flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x1c0000 (or 1835008)**  - It's the Charging Port and Power Button Flex and Prox Flex
+- **0x1c0000 (or 1835008)**  - It's the Charging Port and Power Button Flex and Prox Flex
   - Make sure all 3 flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - ![iPhone 14 Pro Max will restart when the Gyro is not detected on the top board, giving 0x20000 panic log](images/2/2b/14PM-Gyro2.png)Diode mode the FPC connectors for any faults
-    - 0x20000 (or 131072)** - It's a sandwich board issue.
+- **0x20000 (or 131072)** - It's a sandwich board issue.
   - This means the sandwich board has separated. It could require a sandwich reball or a bottom board swap.
   - Check Gyro U7300
   - Check the pads for the Gyro U7300: 542, 543, 544, 545, 546, 6, 248
-    - 0xa0000 (or 655360)** - It's a sandwich issue and Proximity Flex Cable
+- **0xa0000 (or 655360)** - It's a sandwich issue and Proximity Flex Cable
   - Check the prox flex & FPC are good. Reference the above 0x80000 solution above
   - Check the sandwich pads related to the Gyro U7300. Reference the 0x20000 solution above
-    - 0x41 (or 65)** - It's a battery data issue.
+- **0x41 (or 65)** - It's a battery data issue.
   - Sometimes you'll see the battery percentage fluctuate or you'll randomly get a "non-genuine" message.
   - Check the battery connector pins. Sometimes they can bend out & battery won't make good contact.
   - Diode mode the battery connector pins & compare them to known good board

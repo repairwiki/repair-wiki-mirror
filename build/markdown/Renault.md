@@ -57,7 +57,7 @@ Before use, it will be necessary to download the ECU Information (see Github Rea
 
 A Python based program which is aims to offer an alternative to the official DDT2000 dealer software which requires a additional Renault CAN Clip Dongle.
 Instead of the costly dongle, this program can work with a
-  - wireless dongle** (Bluetooth or Wifi: ELM327,ELS27) or **wired dongle** (USB:ELM327, ObdLink SX) which are cheaper, more accessible and could be used by other diagnostic software.
+**wireless dongle** (Bluetooth or Wifi: ELM327,ELS27) or **wired dongle** (USB:ELM327, ObdLink SX) which are cheaper, more accessible and could be used by other diagnostic software.
 
 - *If considering the **ELM327**; Please make sure it has the Original IC-Chip PIC1825K80* otherwise there will be connection errors
 

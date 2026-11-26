@@ -68,7 +68,7 @@ Otherwise, you'll find one these lines shorted to ground:
 
 If shorted, you'll need to inject voltage to find the shorted capacitor.
 
-  - Please note:** Inject no more than 5.7 V but it is recommended to inject like 2 V or 3 V and see if that's enough to find the short. Injecting 5.7 V will inject too much power too quickly and cause the heat to spread really fast and hard to pinpoint the shorted capacitor.
+**Please note:** Inject no more than 5.7 V but it is recommended to inject like 2 V or 3 V and see if that's enough to find the short. Injecting 5.7 V will inject too much power too quickly and cause the heat to spread really fast and hard to pinpoint the shorted capacitor.
 
 Sometimes, you'll find an OL reading at PP1V8_LCM_CONN. If so, find FL3906 and check for pry damage or blown filter. Replace if you get a diode mode reading on one side of the filter, but OL on the other. Both sides of the filter should give you the same diode mode reading.
 

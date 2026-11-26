@@ -33,7 +33,7 @@ This device is rated for quick flash recycling times (among 0.4 to 2.5 seconds),
 
 It may be a design flaw; I've seen two of these devices already with the exact same of its electrolytic capacitors damaged. Said capacitors are rated '''400V 220µF''' and '''105°C'''.
 
-  - If attempting any repair be extra sure ''the device is disconnected from mains power and make use of appropriate safety gear when disassembling the device", be careful with charged high voltage capacitors.**
+**If attempting any repair be extra sure ''the device is disconnected from mains power and make use of appropriate safety gear when disassembling the device", be careful with charged high voltage capacitors.**
 
 The disassembling process would require a **hex 2.5mm screwdriver** for the 4 outer screws, and the rest are **phillip screws**.
 

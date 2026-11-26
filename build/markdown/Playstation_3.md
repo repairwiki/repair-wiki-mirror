@@ -94,7 +94,7 @@ The table below gives a brief overview of every retail PS3 that has ever release
 | `CECH-43xxA` | No | 16 GB eMMC | RTX-001, REX-001 | 45 nm | 28 nm | These models started to use thermal pads for the CELL's power delivery. |
 | `CECH-43xxB` | No | 250 GB | RTX-001, REX-001 | 45 nm | 28 nm |  |
 | `CECH-43xxC` | No | 500 GB | RTX-001, REX-001 | 45 nm | 28 nm |  |
-  - Note:** The NPX-001, PPX-001, PQX-001, RTX-001 and REX-001 motherboard revisions all feature a 28 nm die shrunk RSX packaged on a smaller substrate layer, which uses half the number of RAM chips of the previous 40 nm design.  In addition, the CELL's substrate layer was reduced in size on the PPX-001, PQX-001, RTX-001 and REX-001 revisions; however, the die size appears to have remained unchanged at 45 nm.  See: [https://www.psdevwiki.com/ps3/File:PS3_SuperSlim_Die_Comparison.png PS3 Super Slim Die Comparison]
+**Note:** The NPX-001, PPX-001, PQX-001, RTX-001 and REX-001 motherboard revisions all feature a 28 nm die shrunk RSX packaged on a smaller substrate layer, which uses half the number of RAM chips of the previous 40 nm design.  In addition, the CELL's substrate layer was reduced in size on the PPX-001, PQX-001, RTX-001 and REX-001 revisions; however, the die size appears to have remained unchanged at 45 nm.  See: [https://www.psdevwiki.com/ps3/File:PS3_SuperSlim_Die_Comparison.png PS3 Super Slim Die Comparison]
 #### Region / Suffix list [^2]
 | Region | Suffix | Example |
 | --- | --- | --- |

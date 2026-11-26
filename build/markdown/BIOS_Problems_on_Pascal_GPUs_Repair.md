@@ -35,7 +35,7 @@ If all hardware components on the card are verified to be in good condition and 
 
 The BIOS circuit operates as follows: During the initialization process, the GPU core pulls pin 1 (CS) low, which activates the BIOS chip. Subsequently, it reads the information stored in the BIOS, including details such as the card's name and clock settings, by communicating through pin 2 (directly connected to the core) and pin 5 (linked through a 33Ω resistor), as illustrated in figure 2. Once these readings are obtained, they are then transmitted to the computer for identification.
 
-- Different board manufacturers might use different bios chips, however, they have have the same pinout and work in the same principle.*
+*Different board manufacturers might use different bios chips, however, they have have the same pinout and work in the same principle.*
 
 Markings on the schematic and board could differ from GPU model to another but the circuit is almost always the same. [https://eu.mouser.com/datasheet/2/949/w25q40ew_revj_07182018_sfdp-1489916.pdf Here is a reference BIOS chip datasheet.]
 ![(Figure 1) Location of the BIOS chip on the board (U3).](images/9/9e/Pascal_Bios_board.jpg)
@@ -54,4 +54,4 @@ The resistors for pins 1, 2, 5, and 6 are sometimes on the back of the card clos
   - If there is communication, the issue might lie with the BIOS chip being faulty, the BIOS data being corrupted or modded, or an incompatible BIOS being flashed.
     - To fix this, re-flash the original BIOS (available from the TPU BIOS Library or the manufacturer's website) using an SPI/USB adapter.
 
-  - If communication is established and the BIOS chip is operational, containing the original BIOS content, but there is still no display output, then there may be an underlying issue, possibly a malfunctioning core.**
+**If communication is established and the BIOS chip is operational, containing the original BIOS content, but there is still no display output, then there may be an underlying issue, possibly a malfunctioning core.**

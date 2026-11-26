@@ -25,13 +25,13 @@ generated: true
 
 # AMD Navi (RX 5000 series) GPU Diagnosing Guide
 
-    - This guide is applicable to most Navi cards RX 5000 series. While some vendors may produce different PCBs or utilize distinct components, the general operational principles for these cards are typically consistent unless otherwise specified. This guide uses a reference RX 5700XT as an example.***
+***This guide is applicable to most Navi cards RX 5000 series. While some vendors may produce different PCBs or utilize distinct components, the general operational principles for these cards are typically consistent unless otherwise specified. This guide uses a reference RX 5700XT as an example.***
 
 Have any questions or need assistance with a specific GPU problem? Feel free to post on [https://www.reddit.com/r/GPURepair /r/GPURepair]!
 
 ## The Card Layout
 ![RX 5700 XT reference board front view (Figure 1)](images/6/6e/Navi_Measurement.png)
-- PCB Image by [https://www.techpowerup.com/review/amd-radeon-rx-5700-xt/5.html TechPowerUp]*
+*PCB Image by [https://www.techpowerup.com/review/amd-radeon-rx-5700-xt/5.html TechPowerUp]*
 
 Before proceeding, it's advisable to inspect the card for physical damage, especially in the case of cards without a backplate. They can easily lose some components on the back due to poor handling.
 
@@ -77,7 +77,7 @@ Minor rails activate in series, so if one doesn't start, the subsequent ones in 
 ### Power Sequence
 In most Navi GPUs, they typically activate in the following order:
 
-  - 5V/1.8V → 0.75V → VCore/SOC → VPP → Vmem/VDDCI**
+**5V/1.8V → 0.75V → VCore/SOC → VPP → Vmem/VDDCI**
 
 For example, if the 0.75V rail doesn't activate, nothing else in the chain will activate either.
 

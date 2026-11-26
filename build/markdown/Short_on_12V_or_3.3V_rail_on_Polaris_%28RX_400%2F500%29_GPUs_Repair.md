@@ -42,11 +42,11 @@ When the card is not turning on at all, causes the entire computer not to turn o
 ### Diagnostic Steps
 [How to find short circuits](How_to_find_short_circuits.md)
 
-  - 12V_BUS is used to power the first phase of VCore, VMem and VDDCI controllers and mosfets/powerstages, Display Rail, and the 5V rail regulator in addition to their input capacitors.**
+**12V_BUS is used to power the first phase of VCore, VMem and VDDCI controllers and mosfets/powerstages, Display Rail, and the 5V rail regulator in addition to their input capacitors.**
 
-  - The 12V_EXT rail is mostly used to power the mosfets/powerstages for the Vcore rail. Sometimes, vendors use the 12V_EXT to power 5V regulator instead of the 12V_BUS.**
+**The 12V_EXT rail is mostly used to power the mosfets/powerstages for the Vcore rail. Sometimes, vendors use the 12V_EXT to power 5V regulator instead of the 12V_BUS.**
 
-  - 3.3 V isn't used to feed power-hungry components and therefore is very unlikely to short, but if it does, it's either the Display Rail regulator, 1.8V rail regulator, or the BIOS. it's worth noting that 3.3 goes straight to the GPU core so if it's non of those then it's highly likely the GPU itself is shorted.**
+**3.3 V isn't used to feed power-hungry components and therefore is very unlikely to short, but if it does, it's either the Display Rail regulator, 1.8V rail regulator, or the BIOS. it's worth noting that 3.3 goes straight to the GPU core so if it's non of those then it's highly likely the GPU itself is shorted.**
 - Identify which rail is shorted by measuring the resistance of each. [Polaris GPU Diagnosing Guide](AMD_Polaris_GPU_Diagnosing_Guide.md) here you can find points to measure from
 - Inject 1V 10A to the shorted rail
 - Check with thermal camera or isopropyl alcohol for hotspots, all possible shorts are in the attached photos.

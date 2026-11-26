@@ -59,6 +59,6 @@ You can manually link to external sources for additional information that might 
 
 iPhone 14 Self Repair Store
 
-  - Repair Manual ID: LBWDCA**
+**Repair Manual ID: LBWDCA**
 
 https://support.apple.com/en-us/100308

@@ -39,7 +39,7 @@ How to fix an iPhone 7 or 7 Plus that is bootlooping. When flashing an update or
 - Stuck in Recovery Mode
 
 ## Solution
-  - You'll want to check these first to confirm you have a board issue:**
+**You'll want to check these first to confirm you have a board issue:**
 - Get a known good screen, charging port and battery -- Helps validate that you have a board issue.
 - Get a known good OEM iPhone cable
 - Flash with 3uTools using Easy Flash
@@ -59,23 +59,23 @@ For iPhone 7 and 7 Plus, you can use the NAND of any of the following devices in
 - iPad 6th Gen
 - iPad 7th Gen
 ### NAND Programming Process
-  - Requirements**
+**Requirements**
 
 In order to successfully replace the NAND, you'll need the following from the original device or NAND and write it to the replacement NAND, otherwise it won't activate.
-    - SN (Serial Number)**
-    - WiFi Mac Address**
-    - BT (Bluetooth) Mac Address**
+- **SN (Serial Number)**
+- **WiFi Mac Address**
+- **BT (Bluetooth) Mac Address**
 It's also recommended you set these to the correct values, but technically will function fine if you put different values
-    - Region** (USA, China, Japan, UK, etc.)
+- **Region** (USA, China, Japan, UK, etc.)
   - LL/A is for USA
-    - Color** (Black, White, Rose Gold, Red, etc.)
+- **Color** (Black, White, Rose Gold, Red, etc.)
   - This sets the boot up color of the screen. iPhones with a white screen will boot with a white background and black Apple Logo and vice versa for black screen devices.
 ### Tools
 You can use any NAND programmer that supports iPhone 7/7P.
 
-  - JC P7** seems to be the most popular.
+**JC P7** seems to be the most popular.
 
-  - iRepair P10** is another option, that does NAND programming via the lightning port and uses the available "Purple Mode" exploit.
+**iRepair P10** is another option, that does NAND programming via the lightning port and uses the available "Purple Mode" exploit.
 ### What if I don't have the original NAND data?
 You can get the required NAND info from above, by reading the original NAND from the device.
 
@@ -88,7 +88,7 @@ If it can't, you'll need to find it elsewhere
 
 Sometimes, the GSX report service is not available.
 
-  - Using MagicCFG Recovery**
+**Using MagicCFG Recovery**
 
 First, you'll need to install the replacement NAND, with any generic data filled in for SN, WiFi, BT, etc..
 
@@ -104,7 +104,7 @@ Then restore one more time
 
 Now you should be able to activate the device.
 
-  - Use JCID Drawing + JC P7**
+**Use JCID Drawing + JC P7**
 
 Install a new NAND on the phone with a generic SYSCFG data. The exact values don't matter.
 

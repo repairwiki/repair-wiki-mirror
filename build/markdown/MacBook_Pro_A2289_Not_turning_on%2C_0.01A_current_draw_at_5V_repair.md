@@ -109,4 +109,4 @@ The most likely cause for a 820-01987 to be stuck on 5 V and low current draw (~
   - Low resistance to ground/short on the above LDO lines will usually be caused by a bad CD3217.
 - Occasionally, U6903 may PPBUS_G3H to ground and may blow it's VIN current limiting resistor U6900. Be sure to check voltage on both sides of U6900 if you suspect your VIN may be missing to U6903.
 
-  - If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**
+**If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**

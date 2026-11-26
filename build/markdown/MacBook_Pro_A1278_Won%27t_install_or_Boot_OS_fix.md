@@ -74,23 +74,23 @@ Tools required for the repair
 
 -  Replacement cable
 
-  - 1) With the device turned off, flip the device so you can remove the 10 Phillips PH000 screws to remove the back cover**
+**1) With the device turned off, flip the device so you can remove the 10 Phillips PH000 screws to remove the back cover**
 
 Please keep note that the top 3 right screws on the top of the bottom case are much larger than the rest. (The top starts short screw, long screw, long screw, long screw)
 
-  - 2) Disconnect the battery**
+**2) Disconnect the battery**
 
 ![A1278 MacBook Pro Battery Cable.jpg](images/3/3f/A1278_MacBook_Pro_Battery_Cable.jpg)
 Please note while removing the battery connector avoid using a prying tool as there are small components off to the right of the connector that can easily be ripped off if you slip. Ideally use your fingernail and lever the connector up towards you.
 
-  - 3) Remove the HDD**
+**3) Remove the HDD**
 
 ![MacBook Pro A1278 hdd bracket.jpg](images/b/bd/MacBook_Pro_A1278_hdd_bracket.jpg)
 Using a PH000 Phillips screw driver loosen the 2 screws circled in the picture. These screws are captive and do not come all the way out. Once the screws are loose you should be able to lift the bracket out.
 
 Once you have removed the bracket, you can carefully lift the HDD or SSD out of the laptop enough to disconnect the flex cable and then you can fully remove the HDD or SSD. A good thing to note is that if you are upgrading your MacBook Pro's SSD or HDD during this process you will need to retain the 4 T6 screws that are screwed into the side of your original drive so that you can move them over to the replacement.
 
-  - 4) Remove the cable**
+**4) Remove the cable**
 ![A1278 HDD cable screws.jpg](images/6/6a/A1278_HDD_cable_screws.jpg)
 
 Using a PH000 Phillips screw driver remove the bottom bracket screws (circled in blue). Keep in mind unlike the top bracket these screws are not captive and they do come all the way out.
@@ -103,7 +103,7 @@ Either push the bracket up and use the leverage you have on the bottom bracket t
 
 You can clean the old adhesive off with some isopropyl alcohol once removed however in most cases unless the old adhesive is dirty, you really don't need to.
 
-  - 5) Install the new cable!**
+**5) Install the new cable!**
 
 ![MacBook Pro A1278 HDD bracket PCB.jpg](images/7/77/MacBook_Pro_A1278_HDD_bracket_PCB.jpg)
 The final part! If you are using a new cable with a bottom bracket preinstalled this part is just the reverse of removing it. Remove the adhesive protective backing and place the bottom bracket in first (The small portion of the cable should face down so it rests against the housing) screw it in and and rub your finger along the small portion of the cable to ensure it adheres to the housing. Make sure to follow the same path as it was originally installed to avoid bending and damaging the new cable then screw the cable into the housing, connect the cable to the logic board, reconnect your HDD or SSD, screw the bracket back in, reconnect the battery and replace the bottom case and screw it back in and done! Your machine should not face any more errors either booting or installing the OS! :)

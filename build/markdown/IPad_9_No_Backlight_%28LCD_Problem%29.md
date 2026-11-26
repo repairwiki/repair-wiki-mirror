@@ -26,8 +26,10 @@ generated: true
 The LCD of iPad Produces no backlight.
 - == Solution ==
 
-  - This Guide is only made to repair the LCD screen.
-  - The LCD of this iPad has a defect on the Backlight cable that can be repaired without swapping the backlight module.
+**This Guide is only made to repair the LCD screen.
+**
+
+The LCD of this iPad has a defect on the Backlight cable that can be repaired without swapping the backlight module.
 
 First remove this sticker.
 ![Sticker to remove.png](images/7/71/Sticker_to_remove.png)
@@ -45,7 +47,7 @@ Scrape the cable very gently until it looks like this.
 ![Cable.png](images/4/49/Cable.png)
 After scraping we need to do a few jumpers like the image bellow.
 
-  - Avoid using to much flux because if you do it will infiltrate the LCD and you will have stains on LCD**
+**Avoid using to much flux because if you do it will infiltrate the LCD and you will have stains on LCD**
 ![Jumpers.png](images/0/07/Jumpers.png)
 After doing the jumps you can place a small piece of kapton tape over it.
 

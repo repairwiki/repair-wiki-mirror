@@ -27,7 +27,7 @@ generated: true
 # Samsung Galaxy Tab S3 Screen shows flickering horizontal lines on screen repair
 
 ## Problem description
-  - SM-P5210 model**
+**SM-P5210 model**
 Screen shows flickering horizontal lines on screen or other similar display problem. Everything else normal.
 ![Insides of the Tab S3 (Figure 1)](images/5/54/Tabletinsides.jpg)
 

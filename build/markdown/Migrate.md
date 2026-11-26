@@ -23,7 +23,7 @@ generated: true
 ## Introduction
 We appreciate your dedication and hard work in contributing to our knowledge base! Repair.wiki is changing and we need your help to make this transition faster and smoother.  Your help comes in the form of migrating existing content on the old wiki to the new style of the new wiki. This involves reuploading images, organizing the content, and a bit of rewriting.
 
-  - We want you to know that we are making those changes with you in mind and we ask for your feedback as this is a continuous work in progress and effort together with the contributors. So please, if you have any feedback, let us know on [https://discord.gg/NWuBUxC Discord].**
+**We want you to know that we are making those changes with you in mind and we ask for your feedback as this is a continuous work in progress and effort together with the contributors. So please, if you have any feedback, let us know on [https://discord.gg/NWuBUxC Discord].**
 
 Below you'll find reasons for this change and how you can help in more detail.
 

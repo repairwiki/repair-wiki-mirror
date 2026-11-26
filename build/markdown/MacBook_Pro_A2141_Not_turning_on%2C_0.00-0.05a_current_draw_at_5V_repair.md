@@ -108,7 +108,7 @@ Facing an issue with the MacBook Pro A2141 (820-01700) displaying 5V and a very 
   - If none is found, remove the corresponding CD3217 and remeasure to see if the short is resolved. If the short is measured to be resolved, replace the CD3217. You must source the replacement chip from another 820-01700.
 - Occasionally, U6960 may PPBUS_G3H to ground and may blow it's VIN current limiting resistor R6900. Be sure to check voltage on both sides of R6900 if you suspect your VIN may be missing to U6960.
 
-  - If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**
+**If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**
 
 #### PP3v3_G3H_SOCPMU Short or absent
 - If U7650 is not visibly corroded, it is very unlikely that it is the cause of the failure.

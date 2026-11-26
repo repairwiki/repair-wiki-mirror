@@ -77,7 +77,7 @@ Fourth model controller (Model 1914) released with the Xbox Series X/S.
 1. Use a USB cable to connect the controller to a USB port on the computer.
 1. The controller will automatically be recognized by the supported OS and install generic driver for it.
 
-  - Notes**
+**Notes**
 
 > The type of USB port on the controller end varies depending on the controller model.
 
@@ -91,7 +91,7 @@ Fourth model controller (Model 1914) released with the Xbox Series X/S.
 1. Press and hold the controller bind button between shoulder buttons for 3 seconds until Xbox button starts to blink.
 1. On Windows 10, access Bluetooth settings (Settings → Devices → Bluetooth), select **Xbox Wireless Controller** from the list and click **Pair**.
 
-  - Notes**
+**Notes**
 
 > To shut down the controller, hold the Xbox button for five seconds.
 

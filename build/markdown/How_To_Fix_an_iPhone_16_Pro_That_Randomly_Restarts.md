@@ -36,8 +36,8 @@ For the iPhone 16 Pro series, there are some sensors within the parts of the pho
 
 The most common for iPhone 16 Pro series are:
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
-    - Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -59,7 +59,7 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 
 If you see:
 
-    - 3145728 and 2097152 (0x300000 and 0x200000 when translated to HEX)**  - It's related to the Charging Port Flex
+- **3145728 and 2097152 (0x300000 and 0x200000 when translated to HEX)**  - It's related to the Charging Port Flex
   - Make sure this flex is plugged in
   - ![iPhone 16 Pro Max Air Pressure Sensor. If not connected or damaged, it will cause panic log 3145728](images/f/fc/IPhone_16_Pro_Max_Air_Pressure_Sensor.png)Check the bottom mic/air pressure sensor module is connected
   - Check that no flex is torn, liquid damaged, defective

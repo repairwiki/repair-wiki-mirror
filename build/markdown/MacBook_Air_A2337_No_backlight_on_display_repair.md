@@ -70,7 +70,7 @@ Detail all measurable or observable symptoms in this section.
   - Although rare on this board, it is worth checking to see if the backlight feedback trace is blown. Without feedback, the backlight driver will not produce its output.
 - Check the 5v input to UP800 (PP5v_BKLT_A and PP5v_BKLT_D).
   - RP845 or RP844 may blow if UP800 fails. Ensure you have 5v on both of the above listed lines. If low, replace the blown resistor(s) and UP800.
-    - If you have VIN (PPVIN_LCDBKLT_F), Enable (BKLT_EN), and both 5v lines (PP5v_BKLT_A and PP5v_BKLT_D), and no backlight output with the absence of a short to ground, replace the backlight driver (UP800).**
+- **If you have VIN (PPVIN_LCDBKLT_F), Enable (BKLT_EN), and both 5v lines (PP5v_BKLT_A and PP5v_BKLT_D), and no backlight output with the absence of a short to ground, replace the backlight driver (UP800).**
 
 ### Repair Steps
 #### Backlight output shorted to ground

@@ -75,7 +75,7 @@ Common ICs and areas to have corrosion and cause a VDD MAIN short:
 
 You'll need to visually inspect these areas to see if they're liquid damaged
 
-  - Please Note:** If you are using a DC power supply to inject voltage through the battery connector, like using an iPower Pro or DT880 (see here https://youtu.be/rawjB9yxe1A), be aware that the Tigris Mosfet Q3350 will heat up instantly. This is because the battery connector line PP_BATT_VCC connects to PP_VDD_MAIN through it, which creates lots of heat. Q3350 itself does not have a connection to ground, therefore, it's impossible for it to be shorted.
+**Please Note:** If you are using a DC power supply to inject voltage through the battery connector, like using an iPower Pro or DT880 (see here https://youtu.be/rawjB9yxe1A), be aware that the Tigris Mosfet Q3350 will heat up instantly. This is because the battery connector line PP_BATT_VCC connects to PP_VDD_MAIN through it, which creates lots of heat. Q3350 itself does not have a connection to ground, therefore, it's impossible for it to be shorted.
 
 ### Short After Prompt To Boot
 - Check for shorts around NAND

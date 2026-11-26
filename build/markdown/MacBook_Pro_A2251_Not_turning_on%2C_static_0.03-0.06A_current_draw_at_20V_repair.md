@@ -58,7 +58,7 @@ Addressing issues with MacBook (820-01949) exhibiting no power, and an amp draw 
 - Ensure you're running the latest macOS version for consistent results.
 - Follow the provided [https://support.apple.com/guide/apple-configurator-mac/revive-or-restore-an-intel-based-mac-apdebea5be51/mac Apple support article] for the procedure.
 - You should see a big square icon pop up that says "DFU" or rarely, "RECOVERY". Click the icon, Navigate to the top menu bar click "Actions" then "Advanced". Select Revive device. You will see a progress bar appear. This process can take anywhere from 2 minutes to over 30 minutes in some cases. It is important to note, if the device is in Recovery mode, the end user may have brought the device to another repair shop or Apple first, who attempted a DFU revive which failed. You may have a secondary issue if the revive fails again.
-    - SELECTING RESTORE WILL WIPE ALL USER DATA!**
+- **SELECTING RESTORE WILL WIPE ALL USER DATA!**
 - Possible causes for a device to fail a DFU revive:
 - #Short to ground on PP2v5_NAND_SSD_0
 - #Absent U9000 voltages. (PP0v9_SSD_0, PPVCCQ_ANI_SSD0 (1.8v) )

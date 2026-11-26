@@ -20,7 +20,7 @@ generated: true
 # 820-3662 NO NUMERIC KEYS / CAPS LOCK INVERTED / INPUT DELAY - TOUCHPAD ISSUES
 
 ![534x534px](images/c/c9/7bf703f1-22ae-4e3b-acce-5593cb357289.png)
-  - 820-3662 NO NUMERIC KEYS / CAPS LOCK INVERTED / INPUT DELAY - TOUCHPAD ISSUES**
+**820-3662 NO NUMERIC KEYS / CAPS LOCK INVERTED / INPUT DELAY - TOUCHPAD ISSUES**
 
 The device arrived with the numeric keys on the internal keyboard non‐functional, despite a complete keyboard replacement. Visible moisture and sulfation were detected near the keyboard’s SPI controller (U4801).
 
@@ -30,26 +30,28 @@ Visual inspection: Corrosion was found near the keyboard/trackpad controller are
 
 Voltage drop across R4814 (relevant resistor in the SPI circuit) was checked and confirmed expected values.
 
-  - ''Chip replacement attempts:
-  -   - First attempt:**
+**''Chip replacement attempts:
+**
+
+**First attempt:**
 
 Replaced U4801 with a donor chip from board 820-3476 (MacBook A1502).
 
 🟡 Result: Keyboard worked, but Caps Lock LED was reversed (lit when lowercase, off when uppercase).
 
-  - Second attempt:**
+**Second attempt:**
 
 Used a chip from MacBook A1278 (Unibody).
 
 🔴 Result: Severe input delay, no trackpad and overall poor keyboard behavior.
 
-  - Final solution:**
+**Final solution:**
 
 Replaced with U5701 from donor board 820-3332.
 
 ✅ Result: Keyboard fully functional, Caps Lock LED working properly, no delay, trackpad also fully operational.
 
-  - ⚙️ Technical Conclusion**
+**⚙️ Technical Conclusion**
 
 The U4801/U5701 keyboard SPI controller contains firmware/configuration specific to each board model. These chips are not freely interchangeable between different MacBook series (A1278, A1502, A1398, etc.).
 

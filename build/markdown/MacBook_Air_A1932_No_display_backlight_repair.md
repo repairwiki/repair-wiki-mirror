@@ -63,8 +63,8 @@ It is also common for current sensing pins (pins 9 and 10) of U8400 to be very c
   - PP5v_S0_LCDBKLT_D can be measured on R8444.
   - Be sure to check voltage on both sides of the resistor. If voltage is lower on one side of the resistor, R8444 or R8445 is likely blown, probably due to a short within U8400.
   - If PP5v_S0_LCDBKLT_D is low (Substantially lower than 5v), replace U8400 AND R8444 as R8444 acts as a current limiting resistor to protect PP5v_G3S, and likely blew as a result of an internal short within U8400.
-      - If you have low voltage on pin 2 of R8442 with normal voltage on pin 1 of R8842, replace U8400.**
-      - If VIN, EN, and PP5v_S0_LCDBKLT_D are all present at normal levels, and you do not have backlight, replace U8400.**
+  - **If you have low voltage on pin 2 of R8442 with normal voltage on pin 1 of R8842, replace U8400.**
+  - **If VIN, EN, and PP5v_S0_LCDBKLT_D are all present at normal levels, and you do not have backlight, replace U8400.**
 - If EDP_BKLT_EN is missing, U8400 is **NOT** the cause of the issue.
 ### Repair Steps
 #### Backlight Output Shorted to Ground
@@ -77,4 +77,4 @@ It is also common for current sensing pins (pins 9 and 10) of U8400 to be very c
 #### Backlight fuse (F8400) blown in the absence of a short to ground
 - Replace the backlight fuse with a fuse from a donor board or a compatible replacement.
   - 0603 package size, 3 amp, 32v fuse. Brand does not matter.
-- Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.
+*Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.

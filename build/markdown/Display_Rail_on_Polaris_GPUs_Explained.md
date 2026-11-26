@@ -30,7 +30,7 @@ generated: true
 
 # Display Rail on Polaris GPUs Explained
 
-    - In this section, we will discuss the Display Rail on Polaris GPUs, including its controller circuit, usage, and common issues.***
+***In this section, we will discuss the Display Rail on Polaris GPUs, including its controller circuit, usage, and common issues.***
 
 ## The Controller Circuit
 Often referred to as the 0.8V rail, the Display Rail is typically controlled by either the [https://datasheet.lcsc.com/szlcsc/2005191033_GSTEK-Green-Solution-Technology-GS9238-ATQ-R_C532950.pdf GS9238] or the [https://www.icware.ru/pdf/0004112.pdf APW8713] step-down voltage converters. These controllers take 3.3V (or in some cases 12V_BUS) and convert it to 0.8V. Sapphire cards, on the other hand, may use an MPS NB671 for the Display Rail buck converter, which has a slightly different pinout.

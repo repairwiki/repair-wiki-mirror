@@ -54,7 +54,7 @@ There's a few more steps you can do, if you think the issue isn't U7000 follow t
 ### Repair Steps
 While this repair is pretty mundane and easy to most logic board tech's, there is a reason this has a 4 difficulty. If you do not have soldering experience and especially experience working with a hot air rework station on logic boards, attempting to replace a QFN as your first go probably won't be a fun time. This repair is more suited to people with experience as you can seriously destroy your logic board attempting this!
 
-  - Equipment & Parts Needed**
+**Equipment & Parts Needed**
 
 Soldering station - Ideally with a small knife tip for the smaller pads
 
@@ -76,19 +76,19 @@ A replacement ISL6259HRTZ is very easy to find across many online retailers such
 
 Honestly if you have all this equipment you probably don't even need a guide haha but I will assume you have the logic board out the case and under your microscope at this point.
 
-  - Step 1) Apply Flux and Tin the visible sides of the pads with leaded solder**
+**Step 1) Apply Flux and Tin the visible sides of the pads with leaded solder**
 
 Makes the IC a tad bit easier to remove, preheats it a tiny bit and also starts to mix leaded solder into the unleaded to make it easier to wick!
 
-  - Step 2) Remove the IC**
+**Step 2) Remove the IC**
 
 With a generous amount of flux applied, using your hot air rework station, heat the IC until the solder beneath it becomes molten. I like to run my Quick 861DW at around 350°C at 97 airspeed while doing this. You can check that the solder is molten by pushing the IC very lightly with your tweezers to check if it moves (As you would when you are replacing a CPU haha) once molten, carefully lift the IC from the board be careful to not knock the surrounding components.
 
-  - Step 3) Wick the pad's & Apply fresh solder!**
+**Step 3) Wick the pad's & Apply fresh solder!**
 
 More flux! and apply some fresh leaded solder to the pad's and wick them clean! Once cleaned tin the small surrounding pads and put a very small blob of solder on the ground pad. You want just enough where the IC will solder down and have a good connection but not to much as it will squeeze out of the sides and short the smaller pads together
 
-  - Step 4) Solder the new IC on!**
+**Step 4) Solder the new IC on!**
 ![ISL6259 on a 820-2936.jpg](images/7/73/ISL6259_on_a_820-2936.jpg)
 
 Incase you forget which way the Intersil logo points on U7000 once you have removed it and you have no other A1278's to compare with, I included a picture! :) (Don't bully me I actually had a complete brain fart and did this once years ago, fun times!) the i faces towards the RAM slots!
@@ -97,7 +97,7 @@ It's as simple as place the chip over the pads. align it so that you can see a v
 
 Clean up any blobs that may squeeze out the sides of the IC with your soldering iron and some more fresh flux! (If you have a micro pencil like a FM-2032 and a knife tip it's amazing for this).
 
-  - Step 5) Clean up**
+**Step 5) Clean up**
 
 Can't tell you how many boards I've seen with prior repairs that have flux left all over them! It's unprofessional and can cause issues later down the line! Use some 99% IPA and a cotton tip to clean the area up. I like to chuck these kind of boards in the ultra-sonic when done because they tend to be crusty from all the years of people eating over them! (Obviously a bit overkill)
 

@@ -44,10 +44,10 @@ The TBT (Thunderbolt) ROM (read-only memory) is a chip which stores important in
 #### Check PP3v3_G3H_RTC Voltage
 - Measure PP3v3_G3H_RTC on a capacitor or resistor near CD3215 (C3100 or C3200 are both good places to measure this line.).
 - Compare measured values to normal range (~3.3V).
-  - Values below the above spec should be considered abnormal. Proceed "PP3v3_G3H_RTC low or absent" in the repair steps below.*
+- *Values below the above spec should be considered abnormal. Proceed "PP3v3_G3H_RTC low or absent" in the repair steps below.*
 
 #### Check PP3v3_UPC_XA_LDO and PP3v3_UPC_XB_LDO voltage and for shorts to ground.
-- Normal voltage is ≈3.3 V. Normal resistance to ground is in excess of 1 kΩ*
+*Normal voltage is ≈3.3 V. Normal resistance to ground is in excess of 1 kΩ*
 
 - Both lines listed above are low dropout (LDO) lines created from the CD3215 USB-C controllers. Occasionally, the CD3215 USB-C controllers will fail in a way that shorts one or both of these lines to ground.
 - If voltage is low, or if resistance to ground is abnormally low, proceed to repair steps below.
@@ -58,7 +58,7 @@ The TBT (Thunderbolt) ROM (read-only memory) is a chip which stores important in
 - Ensure you're running the latest macOS version for consistent results.
 - [https://support.apple.com/guide/apple-configurator-mac/revive-or-restore-an-intel-based-mac-apdebea5be51/mac Follow the provided Apple support article for the procedure.]
 - You should see a big square icon pop up that says "DFU" or rarely, "RECOVERY". Click the icon, Navigate to the top menu bar click "Actions" then "Advanced". Select Revive device. You will see a progress bar appear. This process can take anywhere from 2 minutes to over 30 minutes in some cases. It is important to note, if the device is in Recovery mode, the end user may have brought the device to another repair shop or Apple first, who attempted a DFU revive which failed. You may have a secondary issue if the revive fails again.
-    - SELECTING RESTORE WILL WIPE ALL USER DATA!**
+- **SELECTING RESTORE WILL WIPE ALL USER DATA!**
 #### PP3v3_G3H_RTC Low or Absent
 PP3v3_G3H_RTC powers the "brain" functionality of the CD3215 USB-C controllers which allows negotiation with the USB-C charger to allow 20 V. When PP3v3_G3H_RTC is shorted, low, or absent, this communication cannot take place, and the device will be stuck at 5 V. On the 820-01521, U6960 generates PP3v3_G3H_RTC. U6960 is a buck converter which lowers the voltage from PPBUS_G3H (≈12 V) to 3.3 V. Since PPBUS_G3H is the VIN (voltage input), we must get PPBUS_G3H before we get PP3v3_G3H_RTC.
 - Diagnose possible shorted capacitor around CD3215 or from CD3215 itself.
@@ -82,4 +82,4 @@ PP3v3_G3H_RTC powers the "brain" functionality of the CD3215 USB-C controllers w
     - *Possible shorted components on PP3v3_UPC_XA_LDO:*
       - *U3100 or C3108.*
 
-  - If the above findings are negative and there are no visual abnormalities on the system board, one or both of the CD3215s is likely bad. With the USB-C amp meter, determine if one port has a different behavior than the other. One port that cycles, or has a lower or fixed amp draw compared to the other is *highly* suggestive of the CD3215 that corresponds to that port being bad.**
+**If the above findings are negative and there are no visual abnormalities on the system board, one or both of the CD3215s is likely bad. With the USB-C amp meter, determine if one port has a different behavior than the other. One port that cycles, or has a lower or fixed amp draw compared to the other is *highly* suggestive of the CD3215 that corresponds to that port being bad.**

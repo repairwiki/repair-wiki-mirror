@@ -59,4 +59,4 @@ Understand that this fault occurred because of a catastrophic short within the T
 1. Using conformal coating on the jumper wire is strongly recommended.
 1. Use a 120 Ohm ferrite filter rated for 1.5 amps in a 402 package size only, preferably from a donor board. Do not substitute a resistor, wire, or fuse.
 1. After LP670 is replaced, and jumper wires are run as needed, replace the display assembly or replace the camera connectors on both the cable side and TCON board side on the display. If any internal layer damage is noted to the TCON board or camera cable, replace the display assembly.
-  - Only a display for an A2337 MacBook Pro should be used. An older display for an Intel-based MacBook Air will not work and may cause further damage.**
+**Only a display for an A2337 MacBook Pro should be used. An older display for an Intel-based MacBook Air will not work and may cause further damage.**

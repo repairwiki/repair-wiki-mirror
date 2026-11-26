@@ -73,38 +73,38 @@ Apply a small amount of solder to the cleaned motherboard pads.
 Align the new choke and apply heat (use a low air speed to avoid dislodging the choke). When the solder beneath the choke melts, surface tension will pull the component into place.
 
 ### Replacing the HDMI encoder (MN864739)
-  - Desoldering the Old Chip:**
+**Desoldering the Old Chip:**
 
 - Set up a board preheater (if available) to warm the PS5 motherboard, as it requires significant heat.
 - Apply heat to the MN864739 chip from above using a hot air station or soldering iron. Heat for several seconds until the factory solder begins to melt.
 - Gently nudge the chip with tweezers. If it moves, it’s ready to be lifted off.
 - While the board is still hot, use solder wick and a soldering iron to clean old solder from the motherboard pads.
-  - Preparing the Motherboard and New Chip:**
+**Preparing the Motherboard and New Chip:**
 - Apply a thin layer of new solder to the cleaned motherboard pads. Avoid excess solder, especially in the center square.
 - Pre-tin the pads of the new MN864739 chip with a small amount of solder to ensure good contact.
 
-  - Soldering the New Chip:**
+**Soldering the New Chip:**
 
 - Align the new chip on the motherboard. Match the dot on the chip to the small triangle marker on the motherboard for correct orientation.
 - Heat the chip from above using a hot air station. Watch for the solder to melt, indicated by slight chip movement.
 - Gently touch the chip with tweezers to let surface tension settle it into place. Avoid excessive force.
-  - Inspection and Cleanup:**
+**Inspection and Cleanup:**
 - Inspect all connections under a microscope . Ensure there are no solder bridges between pins.
 - If any connections look faulty, gently touch the affected pad with a soldering iron to reflow and correct.
 
 ### Final Testing
-  - Basic Display and Sound Test:**
+**Basic Display and Sound Test:**
 - Connect the PS5 to a TV or monitor using a high-quality HDMI cable.
 - Power on the console and verify that both image and sound are output correctly.
 - Check for clear visuals without artifacts, flickering, or distortion, and confirm audio is transmitted without issues.
 
-  - Auto-Detect Resolution Function:**
+**Auto-Detect Resolution Function:**
 
 - Navigate to the PS5 settings: **Settings > Screen and Video > Video Output**.
 - Ensure the console automatically detects and sets the appropriate resolution for the connected display.
 - Test switching between different resolution settings (e.g., 1080p, 4K) to confirm the HDMI encoder handles them correctly.
 
-  - 4K Display Test:**
+**4K Display Test:**
 
 - Connect the PS5 to a 4K-capable TV or monitor that supports 4K resolution at 60Hz (or 120Hz if applicable).
 - In the PS5 settings, set the resolution to 4K (**Settings > Screen and Video > Video Output > Resolution**).

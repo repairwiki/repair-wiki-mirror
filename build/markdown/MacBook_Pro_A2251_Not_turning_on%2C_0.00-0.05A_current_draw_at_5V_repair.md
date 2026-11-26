@@ -83,7 +83,7 @@ Diagnosing and resolving issues where a MacBook (820-01949) remains stuck on 5V 
 - Replace the identified shorted component.
 
 #### PPBUS_G3H Absent or Low with No Short
-- PPBUS_G3H is created by the Intersil/Renesas ISL9240 (U7000) which is a buck or boost converter depending on its input voltage. If USB-C voltage is 5 V, the ISL9240 will boost the 5 V input to ≈12 V. If USB-C voltage is 20 V, the ISL9240 will buck (lower) the 20 V input to ≈12 V.*
+*PPBUS_G3H is created by the Intersil/Renesas ISL9240 (U7000) which is a buck or boost converter depending on its input voltage. If USB-C voltage is 5 V, the ISL9240 will boost the 5 V input to ≈12 V. If USB-C voltage is 20 V, the ISL9240 will buck (lower) the 20 V input to ≈12 V.*
 - Check if PPDCIN_G3H is reaching ISL9240 (U7000).
 - If not, proceed to "CD3217 troubleshooting" if no short is found.
 

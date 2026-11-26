@@ -31,10 +31,10 @@ There are many reasons that could cause an iPhone SE 2020 (2nd Gen) randomly res
 
 The most common for iPhone SE 2020 is:
 
-    - Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart. So if you see your iPhone SE 2020 says it's charging at 0%, that could be why it's restarting.
+- **Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart. So if you see your iPhone SE 2020 says it's charging at 0%, that could be why it's restarting.
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair.
-    - Motherboard Issue** - There is a common fault on these logic boards, causing the 3 min restart issue. It's due to a defect in the logic board.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair.
+- **Motherboard Issue** - There is a common fault on these logic boards, causing the 3 min restart issue. It's due to a defect in the logic board.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -51,20 +51,20 @@ Then you'll want to scan through the text for keywords that may point you to the
 
 For this model, look for where it says "Missing Sensors:.." ![An example panic log, showing "Missing sensors: Prs0", which means it has a bad charging port flex.](images/e/e0/Panic_Log_Prs0.png)If you see:
 
-    - TG0B or TG0V** - It's battery related:
+- **TG0B or TG0V** - It's battery related:
   - The battery is defective or has failed
   - The battery connector itself is damaged, warped or broken
   - The battery connector data lines are missing.
     - Check the mosfets Q3201 or Q3200 to see if broken or damaged
     - Check the battery data pins (**I2C3_SMC_TO_GG_SCL_CONN** and **I2C3_SMC_BI_GG_SDA_CONN**) for a diode mode reading.  If it's OL, then there's a disconnected line & it'll need to be investigated
 
-    - Mic1** - When it's related to the charging port flex
+- **Mic1** - When it's related to the charging port flex
   - Test with known good charging port flex. Replacement flex cables can be defective & very common, especially if it's an iPhone 8 charging port flex, it may cause restart issues on iPhone SE 2020
-    - Mic1** - When it's a broken trace within the motherboard
+- **Mic1** - When it's a broken trace within the motherboard
   - Refer to this guide for more details: [IPhone SE 2020 3 Long Jumper Solution To Fix No Touch and 3 Min Restart](How_To_Fix_an_iPhone_SE_2020_with_No_Touch_and%2For_3_Min_Restart%2C_Mic1_Problem.md)
     - Diode Mode the charging port FPC & check these 2 pins (**I2C1_AP_SDA** & **I2C1_AP_SCL**), as they're the Mic1 data lines. If you see one or both as OL, then you have the common logic board defect. There is a break somewhere underneath the SIM Tray. So the solution would be to run a jumper around it to bypass it. Here's how:
-          - I2C1_AP_SCL** - Run a long jumper from R6610 to pin 13 on the charging port FPC.  If done correctly, you should have a Diode Mode value of .329V at the charging port FPC
-          - I2C1_AP_SDA** - Run a long jumper from R6611 to pin 15 on the charging port FPC.  If done correctly, you should have a Diode Mode value of .329V at the charging port FPC
+      - **I2C1_AP_SCL** - Run a long jumper from R6610 to pin 13 on the charging port FPC.  If done correctly, you should have a Diode Mode value of .329V at the charging port FPC
+      - **I2C1_AP_SDA** - Run a long jumper from R6611 to pin 15 on the charging port FPC.  If done correctly, you should have a Diode Mode value of .329V at the charging port FPC
 
 Alternatively, you can use a tool like the [https://github.com/waynebonc/iDeviceLogAnalyzer-public iDevice Panic Log Analyzer], which will download the panic logs from the device & display them on the PC & give you suggestions to possible solutions. It makes it easier to browse the panic log file.
 

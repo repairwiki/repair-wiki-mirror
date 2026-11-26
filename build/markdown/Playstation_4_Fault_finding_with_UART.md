@@ -38,8 +38,8 @@ You can use UART which is a debugging system to get more information about what 
   - Voltage level is important, if your converter has jumpers make sure they are set to 3.3V
 - NOR programmer (CH341A based programmer for instance)
 - Adapter for the programmer
-      - PS4 CUH-12XX/Pro/Slim**: adapter for a WSON8 chip
-      - PS4 CUH-10XX/CUH-11XX**: adapter for a 16-PIN SOP chip
+  - **PS4 CUH-12XX/Pro/Slim**: adapter for a WSON8 chip
+  - **PS4 CUH-10XX/CUH-11XX**: adapter for a 16-PIN SOP chip
   - Both are often included with CH341A programmers as a PCB that you can plug into the programmer and solder the chips to
 - Soldering iron/Hot air station
 - 3.3V power supply/bench power supply *if not removing the NOR chip
@@ -54,7 +54,7 @@ Remove the NOR chip and put it in your programmer using a **WSON8 (CUH-12XX/Pro/
 
 If you don't want to remove the NOR chip from the board you can use wires and solder corresponding pins from the NOR chip to the adapter board. In this case you don't connect the **VCC** pin of the NOR chip to the programmer. You need to supply voltage from a separate source by using a 3.3V power supply or a bench power supply.
 
-  - It might be better not to remove the NOR chip as in some cases you will need to make further modifications to the NOR chip to fault find/fix your console. This will require to desolder the NOR chip multiple times which may cause damage to the board and the IC itself.**
+**It might be better not to remove the NOR chip as in some cases you will need to make further modifications to the NOR chip to fault find/fix your console. This will require to desolder the NOR chip multiple times which may cause damage to the board and the IC itself.**
 
 | ![Location of the **NOR chip** on **Playstation 4 Pro**.](images/6/61/Playstation4ProNORLocation.jpg) | ![Reading **Playstation 4 Pro** NOR chip without removing it from the board.](images/6/6f/ReadingPS4ProNORChipWithWires.jpg) |
 | --- | --- |
@@ -73,7 +73,7 @@ This will verify whether both files are matching each other, if so you're good t
 Be sure to name the dumps in a way where you will know which console they came from and what they have inside - for instance "2ndPS4-dump1-og.bin". As all the changes inside PS4 Wee Tools will apply immediately to the file it's good to keep a copy of the original dumps in a different place just in case.
 
 ![**Playstation 4 Pro** NOR validated with PS4 Wee Tools.](images/2/25/PS4WeeToolsValidatedNOR.png)
-  - It's also a good practice to verify the integrity of the NOR before going further, this can uncover issues with the console without getting into UART reading.**
+**It's also a good practice to verify the integrity of the NOR before going further, this can uncover issues with the console without getting into UART reading.**
 
 You can do that inside **PS4 Wee Tools** by following these steps:
 
@@ -101,12 +101,12 @@ Now we will patch the dump of the NOR chip to enable the UART flag.
 ### Write patched dump to the NOR chip
 This is the part where you will erase the original contents of the NOR chip.
 
-  - Make sure you have secured original dumps before flashing the patched dump to the chip!**
+**Make sure you have secured original dumps before flashing the patched dump to the chip!**
 
 ### Solder the NOR chip back to the board*
 *This step only applies if you remove the NOR chip from the board.
 
-  - It's recommended to replace the solder with leaded solder so it's easier to remove the NOR chip again if further flashing is needed.**
+**It's recommended to replace the solder with leaded solder so it's easier to remove the NOR chip again if further flashing is needed.**
 
 ## Connect to UART
 You need to solder three wires to the board for the **TX/RX** signals and **GND** connection.
@@ -154,7 +154,7 @@ Below are first few lines you will see in UART on a working console upon powerin
 ### **ERROR: DCT[#/#] is disabled**
 This error indicates a failure of a RAM chip block - a block consists of two RAM modules.
 
-  - This error will appear if one or both of the RAM chips in a block have issues. DCT error is a communication error between the APU and the RAM modules, so replacing the RAM chips might not solve the issue if there's a connection problem under the APU.**
+**This error will appear if one or both of the RAM chips in a block have issues. DCT error is a communication error between the APU and the RAM modules, so replacing the RAM chips might not solve the issue if there's a connection problem under the APU.**
 
 There are 4 RAM blocks: **0/1**, **2/3**, **4/5**, **6/7**.
 
@@ -164,17 +164,17 @@ There are 4 RAM blocks: **0/1**, **2/3**, **4/5**, **6/7**.
 ### ERROR: main(####) loadBios -8
 This error will show up with the following one:
 
-  - ERROR: loadBios(####) sceSblSlLoadSelf -8, ####**
+**ERROR: loadBios(####) sceSblSlLoadSelf -8, ####**
 
 This means your [https://www.psdevwiki.com/ps4/Syscon_Hardware SYSCON] chip is not decrypting the CoreOS, which can be caused by the following issues:
 
-    - Faulty RAM chips**
+- **Faulty RAM chips**
   - It's recommended to run a memory test by enabling the **memory test flag** in **PS4 Wee Tools**, if there are errors replace all RAM chips. This flag should be disabled when the console is fixed to prevent issues.
 
 | ![**Memory Test flag** activated in **PS4 Wee Tools**.](images/2/2d/PS4WeeToolsMemoryTestFlag.jpg) | ![Example of a **failed memory test** on a **Playstation 4 Pro**. Replacing all of the RAM chips fixed the issue.](images/8/84/PS4WeeToolsFailedMemoryTest.png) |
 | --- | --- |
 
-    - Corrupted CoreOS**
+- **Corrupted CoreOS**
   - Can be solved by swapping the active CoreOS slot for the inactive one, which means downgrading the console's firmware. You will need a SYSCON Flasher as well as the other tools required for this guide to perform this.
     - See [https://www.youtube.com/watch?v=JxeSP1PJtEs MODDED WARFARE's video tutorial] ([https://github.com/AbkarinoMHM/PS4SysconTools DIY SYSCON Flasher by Abkarino & EgyCnq] , this specific tutorial is for a working console, but the process remains the same)
     - See [https://youtu.be/hcmMSYmwSUQ BWE's Tutorial/Walk-through for CoreOS swap] ([https://betterwayelectronics.com.au/sce_syscon.html Paid SYSCON Flasher by BWE] , video contains a lot of useful information on the issue)

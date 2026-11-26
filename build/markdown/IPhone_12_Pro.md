@@ -62,6 +62,6 @@ You can manually link to external sources for additional information that might 
 
 iPhone 12 Pro Self Repair Store
 
-  - Repair Manual ID: FWRUJK**
+**Repair Manual ID: FWRUJK**
 
 Schematics for iPhone 12 Pro: https://www.sendspace.com/file/zaxilx

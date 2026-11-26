@@ -42,7 +42,7 @@ When dealing with an iPhone X with No Touch, first step is to rule out a parts i
 - Only leave the screen, charging port and battery, then test again
 - If still not charging, test with a known good charging port, battery and screen.
 
-  - Please note,** there are 2 version of the iPhone X.
+**Please note,** there are 2 version of the iPhone X.
 
 - Qualcomm (CDMA) A1865
 - Intel (GSM) A1901, A1902

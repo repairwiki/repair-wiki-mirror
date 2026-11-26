@@ -56,12 +56,12 @@ The replacement process is similar for both chips. Use your hot air station to d
 The chokes are easy to replace. Use your hot air station to desolder them, apply new solder to the board, and solder the new chokes. Be careful not to use excessive air, or you risk the choke flying off.
 
 ## Final Testing
-  - Basic Display and Audio Test**:
+**Basic Display and Audio Test**:
 
 - Connect Switch to a known good dock with a quality HDMI cable and official AC adapter.
 - Power on, dock, and check for clear video (no artifacts/flickering) and audio (no static/dropouts) on TV/monitor.
 - Test with a game to confirm stability.
-  - Auto-Detect Resolution Test**:
+**Auto-Detect Resolution Test**:
 
 - Go to **System Settings > TV Output > TV Resolution**, select **Automatic**.
 - Confirm auto-detected resolution (typically 1080p) and test switching (1080p, 720p, 480p).

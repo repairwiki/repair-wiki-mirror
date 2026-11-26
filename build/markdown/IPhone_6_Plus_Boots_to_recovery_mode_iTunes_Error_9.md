@@ -45,7 +45,7 @@ The next step is to measure the two resistors in diode mode, they both must have
 ![iPhone 6 plus EEPROM Resistors](images/f/f6/IPhone_6_plus_EEPROM_resistors.png)
 
 ### Repair Steps
-  - This repair is really difficult and is not advised for people without experience please practice on a scrap board  first.**
+**This repair is really difficult and is not advised for people without experience please practice on a scrap board  first.**
 
 These two lines go to the CPU and "easiest" way to fix it is by making a small hole in the CPU.
 

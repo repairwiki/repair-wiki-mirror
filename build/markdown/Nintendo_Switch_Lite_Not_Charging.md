@@ -85,7 +85,7 @@ Inspection and Cleanup:
 - Inspect all connections under a microscope . Ensure there are no solder bridges between pins.
 - If any connections look faulty, gently touch the affected pad with a soldering iron to reflow and correct.
 
-  - Note: There are a lot of sellers selling fake/faulty M92T36 chips, it is recomend to buy from a seller with good reputation**
+**Note: There are a lot of sellers selling fake/faulty M92T36 chips, it is recomend to buy from a seller with good reputation**
 
 ## To Replace the BQ24193
 Follow the same steps for the M92T36

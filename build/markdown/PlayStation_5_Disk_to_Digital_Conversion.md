@@ -38,7 +38,7 @@ Just like the PlayStation 4, the disc drive in a PlayStation 5 is paired to the 
 ## Solution
 As of May 18, 2025, there is no way to pair a new disc drive to the console. The only solution is to convert the motherboard to a Digital Version.
 
-    - Note: This guide is only valid for the standard version of the PS5 (FAT).***
+***Note: This guide is only valid for the standard version of the PS5 (FAT).***
 
 ### Special Equiment Needed
 To convert the console from Disc to Digital, you will need an EEPROM Reader/Writer. The most popular model is the CH341A, which is affordable, reliable, and widely available on websites like AliExpress, eBay, Amazon, etc.
@@ -80,8 +80,8 @@ Solder the BIOS chip back to the motherboard, ensuring it is in the same orienta
 Reinstall the PS5 system firmware. Follow the official guide on the PlayStation website for detailed instructions: PlayStation Support. [https://www.playstation.com/en-us/support/hardware/ps5/system-software/]
 
 ## Final Testing
-  - Online Connectivity**: Connect the PS5 to the internet via Wi-Fi or Ethernet. Go to **Settings > Network > Test Internet Connection** to verify a successful connection.
+**Online Connectivity**: Connect the PS5 to the internet via Wi-Fi or Ethernet. Go to **Settings > Network > Test Internet Connection** to verify a successful connection.
 
-  - PlayStation Store Access**: Open the PlayStation Store, sign in with your PlayStation Network account, and confirm you can browse and download digital games or apps.
+**PlayStation Store Access**: Open the PlayStation Store, sign in with your PlayStation Network account, and confirm you can browse and download digital games or apps.
 
-  - Game Launch**: Download a small free-to-play game or demo from the PlayStation Store, install it, and verify it launches correctly.
+**Game Launch**: Download a small free-to-play game or demo from the PlayStation Store, install it, and verify it launches correctly.

@@ -38,15 +38,15 @@ Both problems are due to the same board design defect. There are 3 lines that ru
 ## Symptoms
 You will either see one or both of these symptoms. Sometimes you will see one happen first then after some time, the 2nd one starts happening.
 
-    - No Touch** - You will experience either completely No Touch whatsoever. Or sometimes you will get intermittent touch, where it will work fine then out of nowhere, no touch at all, then back to working. Even with a new screen, it will have the same issues of the Touch Screen not working
+- **No Touch** - You will experience either completely No Touch whatsoever. Or sometimes you will get intermittent touch, where it will work fine then out of nowhere, no touch at all, then back to working. Even with a new screen, it will have the same issues of the Touch Screen not working
 
-    - 3 Min Restart** - You will experience that the phone is restarting on its own, every 3 minutes. It will sometimes feel like it's randomly restarting on its own.
+- **3 Min Restart** - You will experience that the phone is restarting on its own, every 3 minutes. It will sometimes feel like it's randomly restarting on its own.
 
 ## Solution
 ### Diagnostic Steps
 First, you have to determine what is causing the issue.
 
-  - No Touch**
+**No Touch**
 
 - Make sure to test with known good screen
 - Diode Mode the LCD connector line: SPI_AP_TO_TOUCH_CS_CONN_L
@@ -54,7 +54,9 @@ First, you have to determine what is causing the issue.
   - If you get a reading of 0.366 in Diode Mode, try putting pressure on the SIM Tray area to see if the value fluctuates.
     - If it does, then you have a board issue
 
-  - 3 Min Restart**
+**
+
+3 Min Restart**
 
 - Check the panic log to see what is causing the restarting issue. You can read more about that here: [How To Fix an iPhone SE 2020 That Randomly Restarts](How_To_Fix_an_iPhone_SE_2020_That_Randomly_Restarts.md)
 - If you get "Missing Sensors: mic1", then you need to first test with a known good charging port flex.
@@ -74,18 +76,18 @@ It is recommended you run all 3 jumpers for every case. Regardless if you're exh
 
 This can be tricky, but follow these instructions in this order for the easiest & most practical way to fix it
 
-    - Jumper 1: SPI_AP_TO_TOUCH_CS_CONN_L**
+- **Jumper 1: SPI_AP_TO_TOUCH_CS_CONN_L**
 
 You'll need to run the jumper from the LCD connector at C5770 and run it to a trace within the layers of the PCB. You can find a good spot between the SIM tray and U3600. You'll need to dig 1 layer deep to find it. Use your boardview software to see where the trace is located.
 ![iPhone SE 2020 - Location of iPhone SE 2020 No Touch and where it needs to be dug out from](images/a/ad/IPhone_SE_2020_No_Touch.png)
 ![iPhone SE 2020 - No Touch Long Jumper path](images/f/f9/IPhone_SE_2020_-_No_Touch_Long_Jumper_path.png)
 Once the jumper is installed & diode mode reading is back to normal, UV mask the jumper wire so it doesn't get accidentally damaged in the future by another technician
-    - Jumper 2: I2C1_AP_SCL**
+- **Jumper 2: I2C1_AP_SCL**
 
 Run a jumper from R6610 (next to the CPU) to C6456 (next to the charging port FPC)
 ![iPhone SE 2020 - Where to run the jumper from R6620 for I2C1_AP_SCL](images/2/25/IPhone_SE_2020_-_R6610_I2C1_AP_SCL_Jumper_Path.png)
 ![iPhone SE 2020 C6456 Jumper Location](images/a/a6/IPhone_SE_2020_C6456_Jumper_Location.png)
-    - Jumper 3: I2C1_AP_SDA**
+- **Jumper 3: I2C1_AP_SDA**
 
 Run a jumper from R6611 (next to the CPU) to C6466 (next to the charging port FPC)
 ![iPhone SE 2020 R6611 Jumper Location & path](images/5/59/IPhone_SE_2020_R6611_Jumper_Location.png)

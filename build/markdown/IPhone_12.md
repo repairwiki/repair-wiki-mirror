@@ -66,6 +66,6 @@ You can manually link to external sources for additional information that might 
 
 iPhone 12 Self Repair Store
 
-  - Repair Manual ID: RBQEVH**
+**Repair Manual ID: RBQEVH**
 
 Schematics for iPhone 12: https://www.sendspace.com/file/zaxilx

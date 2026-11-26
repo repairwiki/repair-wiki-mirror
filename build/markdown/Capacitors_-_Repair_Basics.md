@@ -34,7 +34,7 @@ A Capacitor is a fundamental electrical component found in every single electron
 
 Capacitors store and release electrical energy in the form of an electric field. They consist of two conductive plates separated by an insulating material, often referred to as a dielectric. **This means that there is almost infinite resistance between the plates.**
 
-  - You can think of a capacitor as a very tiny battery that is able to charge and discharge VERY quickly.**
+**You can think of a capacitor as a very tiny battery that is able to charge and discharge VERY quickly.**
 
 Capacitors are measured in "Farads (F)". Though farads are huge units, you'll typically find them in Nano (nF), Micro (uF), and Milli (mF).
 

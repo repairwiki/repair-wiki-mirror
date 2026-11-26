@@ -49,6 +49,6 @@ Fixing an issue where the iPhone 7 would not turn on, pulls around 20-30 mA from
   - L1804 — 1 μH, 2.1 A, 0.12 Ω
   - L3302 — 1.2 μH, 3.0 A, 0.080 Ω
 
-  - Please Note:** You cannot check for these coils if they're loose by poking them with the underfill still there. You MUST clear it all out around these coils and then poke them to see if they break off.
+**Please Note:** You cannot check for these coils if they're loose by poking them with the underfill still there. You MUST clear it all out around these coils and then poke them to see if they break off.
 
 Also, these are pressed up right against the CPU, so be careful with your hot air, because you can accidentally "float" the CPU and cause a more significant failure.

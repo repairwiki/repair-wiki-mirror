@@ -44,23 +44,23 @@ There's 2 angles you can take with this repair
 
 Now before I start, I want to mention something that may come to your mind if you don't want to solder, Yes you can use a CH341A with a clip to avoid soldering, I don't recommend this but it can be done and the steps are pretty much the same. The reason I do not recommend using a CH341A is they aren't good programmers, often they fail to flash or don't correctly dump the EFI and in rare cases can kill the EPROM, if you use a CH341A make absolutely positively sure you remove the clip, reseat it and than verify your dump, If you dump your EFI and it doesn't fully dump or is corrupt when you flash it back to the EPROM the device likely won't boot anymore, this is not the end of the world as you can hunt down EFI dumps for these machines easily online but it's a hassle and if you don't have experience this will probably get your heart racing a bit thinking you broke it.
 
-  - Step 1. Remove the EPROM and place it in or solder it to your programmer**
+**Step 1. Remove the EPROM and place it in or solder it to your programmer**
 
 U6100 right by the top side of the board by the fan is your EPROM, apply flux to the legs and tin them with leaded solder, using your hot air station, de-solder the EPROM (I run my Quick 861DW at 350°C at 60 airspeed while removing EPROMs). Now you can either solder the EPROM to the breakout board of your EPROM programmer (Pin one has an indent on the IC above it) or place it in your SOP8 adaptor. If you are using a CH341A, Get your clip in the right position and ready for the next step!
 
-  - Step 2. Dump the EFI and remove the password**
+**Step 2. Dump the EFI and remove the password**
 
 I can't give you exact instructions because every EPROM programmer has different software but you are going to need to detect the EPROM, The IC is a MACRONIX MX2SL64O6E @SOP8, it may also be a Winbond EPROM, use Auto Detect if you can or take a picture of the top of your EPROM so you know what EPROM you are dealing with. Now click read and then save the dump to your PC as a .bin file, ideally make a backup copy with the same name but include unlocked or edited in the name so you have a backup of the original incase something goes wrong. If you are using a CH341A everything is the same here just make sure you verify your dump after reseating the clip to ensure you got a correct dump.
 
-  - Step 3. Unlock the EFI**
+**Step 3. Unlock the EFI**
 
 Using a hex editor (such as HxD) open your dump with the unlocked or edited in the file name and search for $SVS, it's possible that you have 2 instances but normally you will only find one string that starts with $SVS with data in the case that you do have 2 instances, if the 2nd is pretty much empty other than "ZPP" (not English characters but you will know what I mean) than you should be good to leave the 2nd instance alone, if it has data like the first one, do the same as what I am about to say for the first instance, for both! For the first instance you should notice it's between a lot of weird looking Y's. Select from $SVS all the way down until the last character before the weird looking Y's, once selected use the Fill selection tool to fill the section with the hex value FF. It's very important that you don't erase the section, you must fill the section with FF's as you cannot change the file size! This will wipe out the section that stores the EFI password! Once done, you can save the .bin file, then go into properties on the newly unlocked file and make sure it is still 8MB and then you are ready to move onto the next step! :)
 
-  - Step 4. Write the Unlocked bin file to the EPROM**
+**Step 4. Write the Unlocked bin file to the EPROM**
 
 Go back to your EPROM programmer software and now open the unlocked file. Again I cannot give you exact instructions here but it's normally the same sequence of events for most software. Erase the EPROM, write/program and verify the new file against the EPROM and done!
 
-  - Step 5. Resolder the EPROM to the logic board**
+**Step 5. Resolder the EPROM to the logic board**
 
 Clean the old flux off the board with 100% IPA and a q-tip, once dry, wick the pads clean and apply fresh flux and tin the pads with leaded solder, now flow the EPROM back down onto the board with your hot air station and clean the area with a q-tip and 100% IPA.
 

@@ -58,7 +58,7 @@ Baseband Issue![Example image (Figure 1) -- No image yet. Help expand this page 
   - Set a 1K resistor with 1 leg on C5701_RF, then run a jumper to C5627_RF to connect the rest of the circuit.
   - Refer to this example: https://www.instagram.com/p/Br6AMEbjALH/
 - If PP_1V0_SMPS5 has a full short, with a diode mode reading is 0.000, then BBCPU is internally shorted and there's no fix. BBCPU is paired to the CPU and cannot be replaced. If you replace it, it will never get service.
-  - Please note:** If you attempt the above repairs, but it's still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
+**Please note:** If you attempt the above repairs, but it's still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
 
 If a phone with a baseband problem is restored, then the iOS software will "erase" the IMEI (baseband info) in the phone and will require the board issue to be fixed, then restored again, so the software will bring back the IMEI.
 

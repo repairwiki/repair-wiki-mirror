@@ -55,7 +55,7 @@ For this model, look for where it says "SMC PANIC - ASSERTION FAILED" ... "Senso
 If you see:
 [[File:Charge-port-iphone-air-panic.png|thumb|iPhone Air Charge Port - Panic [Fig. 4]]]
 
-    - 33554432 [0x2000000]** - it's the Wireless Charging Flex (Back Glass) [Fig 5]
+- **33554432 [0x2000000]** - it's the Wireless Charging Flex (Back Glass) [Fig 5]
   - Make sure it's plugged in & the flex is not torn
   - Check that there's no liquid damaged, or that it's defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate

@@ -49,11 +49,11 @@ As I mentioned in the A1297 C7771 guide I made, this repair requires soldering s
 
 This is basically exactly the same repair as C7771 on the A1297, it's the same issue (Cap wise, on the A1297 this issue causes the machine to not boot at all), same design failure by the same company on a logic board that is only 1-2 years apart from the other! As I mentioned in the A1297 guide, you should replace this cap with a bigger 330uf non tantalum cap that is more suited to handle the application to ensure this failure doesn't happen again! On this logic board the cap has more room around it and it's easier to access, I have never needed to move any other component to fit a bigger cap in this area!
 
-  - Step 1) Remove the cap**
+**Step 1) Remove the cap**
 
 Apply some flux to both sides of the cap, tin the pads with leaded solder to make the cap easier to remove and apply hot air (I like to keep my Quick 861DW around 350c @ 97 airspeed while removing these kind of caps). Once the solder is molten remove the cap from the board!
 
-  - Step 2) Solder on the new cap**
+**Step 2) Solder on the new cap**
 
 Wick both pads clean, on pad 2 (The side furthest from the screw hole) using your tweezers scrape into the solder mask of the board to extend the ground pad out to give more room for the new bigger cap to be able to solder down correctly! then tin the pads, apply flux and using hot air solder the new cap in place!
 

@@ -19,7 +19,7 @@ generated: true
 
 # Electric Scooter Not Charging: Safe Troubleshooting and Diagnosis
 
-  - Electric Scooter Not Charging: Safe Troubleshooting and Diagnosis**
+**Electric Scooter Not Charging: Safe Troubleshooting and Diagnosis**
 
 An electric scooter that will not charge may have a problem with its charger, charging port, battery-management system (BMS), battery pack, or external power supply. Because several different faults can produce similar symptoms, replacing the battery without first identifying the problem may lead to unnecessary expense.
 

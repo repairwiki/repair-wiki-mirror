@@ -42,7 +42,7 @@ As with all repairs, **disconnect the battery (right side) from the main board t
 
 Disconnect the screen (left side)
 
-  - Now is a good time to test your replacement screen works.**
+**Now is a good time to test your replacement screen works.**
 
 Pull up on the green tape on the battery with your hand to release it from the battery jacket.
 
@@ -52,7 +52,7 @@ Take out the battery jacket and place it on the battery once again.
 ![Figure 2](images/1/1d/Oppo_Screen_and_Battery_Connections.png)
 
 ### Remove the screen
-  - Heat the screen well** to soften the adhesive. Use a suction cup, or insert a thin metal tool or razor blade in between the screen and the housing, gently pry up to release the screen, taking care of any glass that falls out.
+**Heat the screen well** to soften the adhesive. Use a suction cup, or insert a thin metal tool or razor blade in between the screen and the housing, gently pry up to release the screen, taking care of any glass that falls out.
 
 ### Apply glue/tape to the housing
 Clean off any remaining glass or adhesive on the screen side of the housing.

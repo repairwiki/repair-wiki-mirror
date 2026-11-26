@@ -91,7 +91,7 @@ Note that voltage measurement should be performed WHILE the device is plugged in
 - Check for a short to ground on **PP3v8_AON_VDDMAIN** (normal diode mode to ground reading ≈ 0.350).
 - If a short to ground is found, replace the shorted component.
 - Check the enable signal to U5700 (Figure 8), P3V8_PWR_EN, and address any issues with U5340 (Figure 9) or surrounding components.
-    - P3V8_PWR_EN* is sourced from *CHGR_EN_MVR* from the ISL9240 (U5200) and passes through a delay switch (U5340) where it is outputted as *P3V8_PWR_EN*.
+  - *P3V8_PWR_EN* is sourced from *CHGR_EN_MVR* from the ISL9240 (U5200) and passes through a delay switch (U5340) where it is outputted as *P3V8_PWR_EN*.
   - If P3V8_PWR_EN is missing, check voltage on R5340 (CHGR_EN_MVR). If CHGR_EN_MVR is missing, replace U5200.
   - If CHGR_EN_MVR is present, but P3V8_PWR_EN is missing, potential faults could include U5340, or surrounding traces/resistors.
 - Ensure VIN (PPBUS_AON) is making it to U5700; Occasionally a via or trace can break resulting in a voltage not making it to some parts of the board. PPBUS_AON can be measured adjacent to U5700, on C5704 or C5804.

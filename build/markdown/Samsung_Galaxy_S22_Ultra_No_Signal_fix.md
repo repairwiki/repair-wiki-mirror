@@ -37,7 +37,7 @@ The problem happens mainly after a drop and these are the symptoms you will see 
 
 ![No signal icon](images/2/25/No_signal_icon.png)
 
-  - important note:** Make sure you have the following problems before proceeding to the repair. If sympoms are not same then you do not have this problem and do not proceed to this solution.
+**important note:** Make sure you have the following problems before proceeding to the repair. If sympoms are not same then you do not have this problem and do not proceed to this solution.
 
 - Check for Baseband Version if available in settings(if available then proceed)
 - Insert SIM (pin enabled) to make sure the phone recognises the sim

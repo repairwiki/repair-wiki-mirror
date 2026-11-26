@@ -101,7 +101,7 @@ After all these tests, you can replace Tristar and see if it's solved.
 
 Tristar for iPhone 7 and 7 Plus requires the version **610A3B**. Please make sure to use the correct version, as previous iPhone models use slightly different versions of Tristar.
 
-  - Please Note:** Tristar on iPhone 7 and 7 Plus is partially covered by a shield. It is highly recommended that you don't touch the shield. You should be able to pull off the chip at an angle and place the new Tristar at angle. (See video at 13:22: https://youtu.be/KAMpmxeaNys?t=802)
+**Please Note:** Tristar on iPhone 7 and 7 Plus is partially covered by a shield. It is highly recommended that you don't touch the shield. You should be able to pull off the chip at an angle and place the new Tristar at angle. (See video at 13:22: https://youtu.be/KAMpmxeaNys?t=802)
 
 Cutting the shield to get full access to Tristar will risk damaging surrounding components. Also, cutting the shield creates sharp points on the shield, which tend to stick out. This will cause the shield to cut or pierce through the charging port when you put it back into the housing, which will cause No Charging again.
 
@@ -116,7 +116,7 @@ Once you replace Tristar, you can follow the same steps from above to confirm if
 
 You'll want to compare you previous results to the new results. This tells you if the issue was solved or there's a problem still present on the board.
 
-  - Please note:** Each charging brick is slightly different, so it is recommended to get familiar with your charging brick and cable. Each cable and brick will give slightly different USB charging current readings based on the specs of the current output. You can read the charging brick itself to see the specs.
+**Please note:** Each charging brick is slightly different, so it is recommended to get familiar with your charging brick and cable. Each cable and brick will give slightly different USB charging current readings based on the specs of the current output. You can read the charging brick itself to see the specs.
 
 You can get a known good iPhone of the same model and see what the USB charging current is, then compare to the device you are repairing to see if it's about the same.
 

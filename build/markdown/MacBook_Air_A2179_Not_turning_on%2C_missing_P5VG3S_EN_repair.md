@@ -80,4 +80,4 @@ STOP! Before you begin, is your Mac on the LATEST VERSION of MacOs? If not, upda
 
 If the device fails the firmware revive or restore, the T2 chip or U7800 may be the cause of the failure.
 
-  - If all SLP and AWAKE voltages are present, and a DFU revive fails, replace U7800 empirically. If the problem persists after replacing U7800, the T2 chip is the likely cause of the fault, and a diagnosis of a failed T2 chip can be made.**
+**If all SLP and AWAKE voltages are present, and a DFU revive fails, replace U7800 empirically. If the problem persists after replacing U7800, the T2 chip is the likely cause of the fault, and a diagnosis of a failed T2 chip can be made.**

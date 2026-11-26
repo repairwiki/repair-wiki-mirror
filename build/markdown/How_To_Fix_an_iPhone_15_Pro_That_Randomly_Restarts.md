@@ -35,10 +35,10 @@ For the iPhone 15 Pro series, there are some sensors within the parts of the pho
 
 The most common for iPhone 15 Pro series are:
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
-    - Back Glass/Wireless Charging Flex** - This is the flex that wraps around the logic board & controls the power button.![iPhone 15 Pro Max - Wireless flex diagram. If it's unplugged, it will restart giving panic log error 0x400000](images/d/d2/IPhone_15_Pro_Max_-_Wireless_flex_diagram.png)
-    - Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
-    - Proximity Flex** - If the prox flex is unplugged, damaged, or defective, it can cause 3 min restart problems.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Back Glass/Wireless Charging Flex** - This is the flex that wraps around the logic board & controls the power button.![iPhone 15 Pro Max - Wireless flex diagram. If it's unplugged, it will restart giving panic log error 0x400000](images/d/d2/IPhone_15_Pro_Max_-_Wireless_flex_diagram.png)
+- **Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
+- **Proximity Flex** - If the prox flex is unplugged, damaged, or defective, it can cause 3 min restart problems.
 
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
@@ -67,27 +67,27 @@ If you see:
   - Diode mode the FPC connectors for any fault!
   - ![iPhone 15pm Prox Flex 0x200000 Panic Log](images/1/16/IPhone_15pm_Prox_Flex_0x200000.png)
 
-    - 0x300000 / 0x100000 (or 3145728 / 1048576)** - It's the Charging Port Flex
+- **0x300000 / 0x100000 (or 3145728 / 1048576)** - It's the Charging Port Flex
   - ![iPhone 15 Pro Max will restart if the charging port flex is unplugged, causing 0x300000 panic log error](images/9/92/Charging_Port_flex_diagram.png)Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any fault
-    - 0x400000 (and or 4194304)** - It's the Wireless Charging Flex on the Back Glass
+- **0x400000 (and or 4194304)** - It's the Wireless Charging Flex on the Back Glass
   - Make sure this flex is plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any fault![Panic Log Example of 0x400000, which is due to the wireless charging flex being unplugged](images/7/77/Panic_Log_Example_of_0x400000.png)
-    - 0x600000** (or 6291456)- It's 2 problems, the Proximity Flex and Wireless Charging Flex
+- **0x600000** (or 6291456)- It's 2 problems, the Proximity Flex and Wireless Charging Flex
   - Make sure both flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any fault
-    - 0x700000** (or 7340032)- It's 2 problems: Charging Port Flex and Wireless Charging Flex
+- **0x700000** (or 7340032)- It's 2 problems: Charging Port Flex and Wireless Charging Flex
   - Make sure both flex cables are plugged in
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any fault
-    - 0xa1** (or 161) - It's a battery data issue.
+- **0xa1** (or 161) - It's a battery data issue.
   - Sometimes you'll see the battery percentage fluctuate or you'll randomly get a "non-genuine" message.
   - Check the battery connector pins. Sometimes they can bend out & battery won't make good contact.
   - Diode mode the battery connector pins & compare them to known good board

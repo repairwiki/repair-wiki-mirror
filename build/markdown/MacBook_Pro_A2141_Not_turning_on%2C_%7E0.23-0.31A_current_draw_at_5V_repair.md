@@ -63,10 +63,10 @@ If corroded, TBT ROMs usually do not have to be replaced. Lift, and clean pads i
 
 #### CD3217 issue
 - If one port cycles, or has a different amp draw than the others, the offending CD3217 is likely tied to this port.
-    - LEFT SIDE BOTTOM PORT IS CONTROLLED BY U3200*
-    - LEFT SIDE TOP PORT IS CONTROLLED BY U3100*
-    - RIGHT SIDE BOTTOM PORT IS CONTROLLED BY UB300*
-    - RIGHT SIDE TOP PORT IS CONTROLLED BY UB400*
+  - *LEFT SIDE BOTTOM PORT IS CONTROLLED BY U3200*
+  - *LEFT SIDE TOP PORT IS CONTROLLED BY U3100*
+  - *RIGHT SIDE BOTTOM PORT IS CONTROLLED BY UB300*
+  - *RIGHT SIDE TOP PORT IS CONTROLLED BY UB400*
 - If liquid damage is suspected, Check PP1v5_UPC_LDO_CORE and PP3v3_UPC_LDO for shorts to ground around the CD3217 of the port that is displaying different readings than the rest.
 - #If a short to ground is identified, remove and replace the corresponding component, which may be a capacitor or the CD3217 itself.
 - #If the CD3217 is found to be faulty, replace the chip associated with the port in question.

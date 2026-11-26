@@ -28,7 +28,7 @@ generated: true
 # MacBook Pro A2289 No post, boot, or image with initial fan spin, drawing 0.2A at 20V repair
 
 ## Problem description
-- 820-01987* MacBook fan spinning initially but not posting, booting, or showing an image.
+*820-01987* MacBook fan spinning initially but not posting, booting, or showing an image.
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms
 - Drawing 0.2A at 20V as measured with a USB-C meter

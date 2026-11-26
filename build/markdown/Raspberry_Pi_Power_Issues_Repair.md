@@ -36,7 +36,7 @@ Raspberry Pi issues with powering on, not staying powered on, randomly power cyc
 
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms
-  - Power issues** like the following:
+**Power issues** like the following:
 
 - System doesn't turn on or turns off immediately after turning on
 - System runs fine for 10 minutes, then turns off and won't turn on again for some time.

@@ -60,4 +60,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 13 Pro Self Repair Store
 
-  - Repair Manual ID: RENLTC**
+**Repair Manual ID: RENLTC**

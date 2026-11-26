@@ -37,10 +37,10 @@ This may be different than the iPhone 16 Pro and 16 Pro Max. For those models, p
 
 The most common for iPhone 16 and 16 Plus are:
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
-    - Air Pressure Sensor** - This part is located at the bottom of the housing & connects to the charging port flex. If it gets physically damaged or water damaged, it can cause 3 min restarts
-    - Wireless Charging Flex** - The flex that's attached to the back glass. It must be plugged in & not damaged, otherwise it will restart every 3 minutes
-    - Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone. It is easily damaged with a drop & the back glass is breaks. Or when someone has repaired the back glass.
+- **Air Pressure Sensor** - This part is located at the bottom of the housing & connects to the charging port flex. If it gets physically damaged or water damaged, it can cause 3 min restarts
+- **Wireless Charging Flex** - The flex that's attached to the back glass. It must be plugged in & not damaged, otherwise it will restart every 3 minutes
+- **Bad Battery -** If the battery is defective or goes bad, it can cause restarting problems.
 - ![iPhone 16 1572864 Panic Log Example for Charging Port or Air Pressure Sensor fault](images/8/86/IPhone_16_1572864_panic_log.png)
 
 ## Symptoms
@@ -64,7 +64,7 @@ For this model, look for where it says "SMC PANIC - ASSERT" ... "Sensor Array" .
 
 If you see:
 
-    - 1572864 or 524288** - It's related to the Charging Port Flex
+- **1572864 or 524288** - It's related to the Charging Port Flex
   - Make sure this flex is plugged in
   - ![iPhone 16 Air Pressure Sensor. If not connected or damaged, it will cause panic log 1572864](images/6/67/I16_air_pressure_sensor.png)Check the bottom mic/**air pressure sensor** module is connected
   - Check that no flex is torn, liquid damaged, defective

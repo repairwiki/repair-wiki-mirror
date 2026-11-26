@@ -57,7 +57,7 @@ For iPhone 8 and 8 Plus, you can use the NAND of any of the following devices in
 - iPhone SE 2 (2020)
 
 ### NAND Programming Process
-  - Requirements**
+**Requirements**
 
 In order to successfully replace the NAND, you'll need the following from the original device or NAND and write it to the replacement NAND, otherwise it won't activate.
 
@@ -75,9 +75,9 @@ It's also recommended you set these to the correct values, but technically will 
 ### Tools
 You can use any NAND programmer that supports iPhone 8/8P
 
-  - JC P13** seems to be the most popular.
+**JC P13** seems to be the most popular.
 
-  - iRepair P10** is another option, that does NAND programming via the lightning port and uses the available "Purple Mode" exploit.
+**iRepair P10** is another option, that does NAND programming via the lightning port and uses the available "Purple Mode" exploit.
 
 But is only supported by iPhone 8, 8 Plus and iPhone X.
 
@@ -95,7 +95,7 @@ Sometimes, the GSX report service is not available.
 
 Without the original NAND data, you'll never be able to activate the device unfortunately.
 
-  - Using JC P13 Query Code**
+**Using JC P13 Query Code**
 
 First, you'll need to install the replacement NAND, with any generic data filled in for SN, WiFi, BT, etc..
 

@@ -54,7 +54,7 @@ The problem generally is due to a faulty capacitor that is placed on the touch b
 ### Repair Steps
 1. Split the board in half
 1. Check the capacitor C9201, if shorted it **MUST** be replaced.
-  - NOTE:** (if you don't replace this capacitor phone will still have no touch problem)![Bad Cap](images/8/80/Bad_cap_iphone_14_pro_max.png)
+**NOTE:** (if you don't replace this capacitor phone will still have no touch problem)![Bad Cap](images/8/80/Bad_cap_iphone_14_pro_max.png)
 1. Recheck for shorts
 1. In some rare cases of which short is not cleared:
 1. * You have to replace the u9200

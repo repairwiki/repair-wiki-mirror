@@ -50,13 +50,13 @@ How to fix an iPhone 8 or iPhone 8 Plus backlight.
 In most cases, no backlight is caused by blown filters on the backlight circuit.
 Most commonly it's due to these Filters
 
-  - iPhone 8**
+**iPhone 8**
 
 - R5735
 - R5733
 - R5734
 
-  - iPhone 8 Plus**
+**iPhone 8 Plus**
 
 - R5730
 - R5733
@@ -86,7 +86,7 @@ Also, sometimes, you can get lucky and visually spot the blown filter, but it's 
 
 The replacement filter should be the same value of the original. You can see the values in the schematic or boardview software like ZXW.
 
-  - Please Note:** Never use a jumper wire as a replacement for a filter. This can permanently damage the phone if a surge in current occurs and there's no filter to protect the circuit.
+**Please Note:** Never use a jumper wire as a replacement for a filter. This can permanently damage the phone if a surge in current occurs and there's no filter to protect the circuit.
 
 Once you replace the filter, check that you be able to diode mode the connector again and find that the pin that was reading OL, is now giving you a proper reading.
 

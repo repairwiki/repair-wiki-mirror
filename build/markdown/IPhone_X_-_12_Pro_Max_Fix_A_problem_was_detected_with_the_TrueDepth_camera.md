@@ -73,7 +73,7 @@ Connect the programmer that you are using to the computer and go to the repair f
 
 With the dot projector connected to the programmer, click on "Activate Repair", a small pop-up window will appear, click on activation.
 
-  - Note: There are two types of boards for these programmers, one that has a USB-C port on top and one that has two big caps, if you have the version with the USB-C port you must connect it to a fast charging power brick.**
+**Note: There are two types of boards for these programmers, one that has a USB-C port on top and one that has two big caps, if you have the version with the USB-C port you must connect it to a fast charging power brick.**
 ![JC face ID boards](images/7/7f/JC_face_ID_boards.jpg)
 After clicking on activation wait until the window shows up "Activation Complete!"
 

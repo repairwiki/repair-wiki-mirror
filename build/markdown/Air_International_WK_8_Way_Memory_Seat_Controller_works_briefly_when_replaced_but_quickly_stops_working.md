@@ -61,19 +61,19 @@ The repair on the module is very simple thankfully. Normally in this case the BT
 
 You will need to source a new BTS462TAKSA1 which are pretty readily available on eBay, AliExpress, Mouser and other online retailers and are very cheap in comparison to replacing the module, source multiple incase you have to replace this again during testing after attempting to repair your cars wiring. You will need a T10 screw driver to remove the 4 screws screwing the PCB to the plastic housing.
 
-  - 1.) Remove the Component**
+**1.) Remove the Component**
 
 Tin the legs of the component with leaded solder, apply some flux and using a hot air rework station apply around ~350-400°C and remove the component (it's on a big ground plane). In some cases this MOSFET can almost weld itself to the ground pad if it was allowed to burn up over a long period of time before being detected. In this case you may have to scratch into the ground elsewhere on the PCB to fully reconnect this MOSFET.
 
-  - 2.) Replace the Component**
+**2.) Replace the Component**
 
 Wick the old solder from the pads, using flux apply some fresh leaded solder. Using around 350°C of hot air, solder on the new MOSFET.
 
-  - 3.) Check the surrounding area's**
+**3.) Check the surrounding area's**
 
 Inspect the PCB closely and ensure no other damage. In my experience with the 2 modules I have repaired this was the only issue.
 
-  - Onto the car side of things.**
+**Onto the car side of things.**
 
 Ideally replace your car's driver seat rail, this is probably were 95% of these issues occur. In a desperate situation, you can use a lower end seat in your car by making your own adaptor to steal 12v from the passenger seat and share it with a lower end drivers seat. You will need to create a loom long enough to reach your drivers side from the passenger side seat connector. You will need 2 packs of Item No. 120300 2 Way connectors available from Supercheap Auto, a crimping tool and a soldering iron. You need 2 wires positive and negative on the drivers side you will crimp a male connector to connect to the lower end seat, on the passenger side you will need 2 ends per wire, one to crimp a male connector to reconnect the passenger seat and one female connector to connect both seats to the power connector on the passenger side floor. This will allow you to install a lower end seat while you hunt down a new seat rail.
 

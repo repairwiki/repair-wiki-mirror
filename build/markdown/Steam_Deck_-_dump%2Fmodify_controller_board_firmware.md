@@ -30,11 +30,11 @@ https://github.com/syberphunk/steamdeck-controller-collect/
 
 All tools can be found in SteamOS under
 
-- /usr/share/jupiter_controller_fw_updater*
+*/usr/share/jupiter_controller_fw_updater*
 
 They can also be found in the online repository:
 
-- https://gitlab.com/evlaV/jupiter-hw-support/-/tree/master/usr/share/jupiter_controller_fw_updater/*
+*https://gitlab.com/evlaV/jupiter-hw-support/-/tree/master/usr/share/jupiter_controller_fw_updater/*
 
 ### RFP-CLI
 To dump the controller board firmware, the Renesas Flash Programmer CLI is used in this guide.
@@ -43,11 +43,11 @@ It can be used to read/write to the MCU via USB.
 
 It can be found under
 
-- /usr/share/jupiter_controller_fw_updater/RA_bootloader_updater/linux_host_tools/rfp-linux-x64*
+*/usr/share/jupiter_controller_fw_updater/RA_bootloader_updater/linux_host_tools/rfp-linux-x64*
 
 The documentation for the rfp-cli program contains is a list with useful commands. Unfortunately, you have to download and install the Renesas flash programmer to read it.
 
-- https://www.renesas.com/en/software-tool/renesas-flash-programmer-programming-gui#downloads*
+*https://www.renesas.com/en/software-tool/renesas-flash-programmer-programming-gui#downloads*
 
 The documentation "rfp-cli.md" can be found in the "docs" folder in the install directory.
 
@@ -82,7 +82,7 @@ turns USB Power on
 ###### Using/modifying the flashing script.
 I re-wrote chunks of the script under
 
-- /usr/share/jupiter_controller_fw_updater/RA_bootloader_updater/rfp_cli_linux.sh*
+*/usr/share/jupiter_controller_fw_updater/RA_bootloader_updater/rfp_cli_linux.sh*
 
 to run my own commands.
 

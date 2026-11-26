@@ -22,7 +22,7 @@ generated: true
 
 # How to Repair iPad Pro 10.5 not charging or not detected by pc
 
-  - NOTE: USB IC (U3500)  Tristar should match for best compatibility and is compatible with iPhone 7 / 7 Plus (610A3B)**
+**NOTE: USB IC (U3500)  Tristar should match for best compatibility and is compatible with iPhone 7 / 7 Plus (610A3B)**
 
 ## Problem description
 iPad Pro 10.5” does not charge and is not detected when connected to a computer. The device may show no charging icon, no USB recognition sound on PC, and no data communication.

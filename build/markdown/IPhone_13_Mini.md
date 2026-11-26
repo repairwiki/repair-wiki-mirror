@@ -57,4 +57,4 @@ You can manually link to external sources for additional information that might 
 
 iPhone 13 Mini Self Repair Store
 
-  - Repair Manual ID: PMCEGT**
+**Repair Manual ID: PMCEGT**

@@ -98,6 +98,6 @@ An Alternative ESD Booster IC has been developed that brings back full functiona
 
 Here is a video of the rough install. https://youtu.be/rSTxVptC724
 
-  - Schematics Available at:** https://www.sendspace.com/filegroup/b6UiCqLZ0N1ysWGnaroe2Q
+**Schematics Available at:** https://www.sendspace.com/filegroup/b6UiCqLZ0N1ysWGnaroe2Q
 
 Service Guide: https://documents.cdn.ifixit.com/fUPehwLQPUYeUvbT.pdf

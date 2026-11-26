@@ -20,9 +20,9 @@ generated: true
 
 # Boardview software
 
-  - Boardview software** opens boardview files. A boardview file is the layout of a circuit board: where each part sits, where each pin is and which net it belongs to. Most repair work at board level starts by finding the part on the board and the same part on the schematic, so many viewers also open the schematic PDF next to the board.
+**Boardview software** opens boardview files. A boardview file is the layout of a circuit board: where each part sits, where each pin is and which net it belongs to. Most repair work at board level starts by finding the part on the board and the same part on the schematic, so many viewers also open the schematic PDF next to the board.
 
-- Disclosure: the editor who wrote this page works on one of the listed programs, NoPowerFix Board Viewer. See the talk page.*
+*Disclosure: the editor who wrote this page works on one of the listed programs, NoPowerFix Board Viewer. See the talk page.*
 
 ## What a boardview file is
 A boardview file stores the part positions, pin positions and net names of one board. It is not the schematic. The file format depends on the board maker and on the tool that made it. Some formats are open, some are encrypted and only open in one viewer.

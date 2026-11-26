@@ -38,7 +38,7 @@ Possible Diagnoses for a 820-01700 with 20v on the charger and 0.10-0.15a as mea
 ## Solution
 ### Diagnostic Steps
 #### Measure for a short on PP2v5_NAND_SSD0 and PP2v5_NAND_SSD1
-  - Relevant diode mode measurements:**
+**Relevant diode mode measurements:**
 
 PP2v5_NAND_SSD1: ~0.400-0.500
 

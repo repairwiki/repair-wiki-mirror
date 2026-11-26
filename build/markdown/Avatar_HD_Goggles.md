@@ -72,7 +72,7 @@ Walksnail Avatar HD fpv goggles are also sold as Fat Shark Dominator HD FSV1125
 
 https://walksnail.com/ - https://www.fatshark.com/
 
-  - About The System:**
+**About The System:**
 
 The Avatar HD Goggles are a new digital FPV goggle made by Walksnail part of CaddX FPV.
 

@@ -74,7 +74,7 @@ If you see:
   - Check that no flex is torn, liquid damaged, defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
   - Diode mode the FPC connectors for any faults
-    - 0x4000** - Battery Data Line Issue
+- **0x4000** - Battery Data Line Issue
   - Sometimes you'll see the battery percentage fluctuate or you'll randomly get a "non-genuine" message.
   - Check the battery connector pins. Sometimes they can bend out & battery won't make good contact.
   - Diode mode the battery connector pins & compare them to known good board

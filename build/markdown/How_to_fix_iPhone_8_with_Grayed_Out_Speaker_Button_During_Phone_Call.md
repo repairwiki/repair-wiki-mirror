@@ -31,7 +31,7 @@ generated: true
 ## Problem description
 Here's how to fix an iPhone 8 that has a grayed out speaker icon during phone calls.
 
-  - Please Note:** Although the symptoms are similar to the iPhone 7/7Plus Audio IC failure, the solution is different.
+**Please Note:** Although the symptoms are similar to the iPhone 7/7Plus Audio IC failure, the solution is different.
 ![Example image (Figure 1) -- No image yet. Help expand this page by uploading it!](images/3/30/Placeholder_image.jpg)
 ## Symptoms
 - When you make a call, the speaker button is grayed out & you cannot click it.

@@ -33,11 +33,11 @@ generated: true
 There are many reasons that could cause an iPhone 11  randomly restart every few minutes. For the iPhone 11, there are some sensors within the parts of the phone that are required to be plugged in & detected. Otherwise, the phone restarts on its own.
 
 The most common for iPhone 11 series are:
-    - Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart. So if you see your iPhone 11 says it's charging at 0%, that could be why it's restarting.
+- **Bad or Defective Battery** - If the phone is not showing a percentage at the top of the screen, it means the battery data isn't being read by the device, causing the device to restart. So if you see your iPhone 11 says it's charging at 0%, that could be why it's restarting.
 
-    - Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair.
-    - Damaged or Defective Power Button** - There is a secondary mic (mic2) that is on the power button flex. It is easily damaged, especially after back glass repair, causing the mic to be disconnected & the phone will restart when it's not detected.
-    - Motherboard Sandwich Separation** - If an iPhone 11 has a hard drop, it can cause the 2 layer sandwich to separate, which will disconnect the mic2 line from the power button flex, as that connect is on the bottom board. So it may need a sandwich reball to repair it.
+- **Charging Port Flex** - This is the flex towards the bottom of the phone which is slightly exposed behind the back glass. It is easily damaged with a drop & broken back glass, or by a technician during a back glass repair.
+- **Damaged or Defective Power Button** - There is a secondary mic (mic2) that is on the power button flex. It is easily damaged, especially after back glass repair, causing the mic to be disconnected & the phone will restart when it's not detected.
+- **Motherboard Sandwich Separation** - If an iPhone 11 has a hard drop, it can cause the 2 layer sandwich to separate, which will disconnect the mic2 line from the power button flex, as that connect is on the bottom board. So it may need a sandwich reball to repair it.
 ## Symptoms
 - After a back glass repair, the iPhone will restart on its own every few minutes
 - After a battery replacement, the iPhone will bootloop every 3 minutes
@@ -53,13 +53,13 @@ To find the panic log on the device, go to Settings-> Privacy-> Analytics & Impr
 Then you'll want to scan through the text for keywords that may point you to the cause.
 
 For this model, look for where it says "Missing Sensors:.."![An example of panic log files you'll find in the iPhone when it has been randomly restarting.](images/7/7d/Panic_Log_List.png)If you see:
-    - TG0B or TG0V** - It's battery related:
+- **TG0B or TG0V** - It's battery related:
   - The battery is defective or has failed
   - The battery connector itself is damaged, warped or broken
   - The battery connector data lines are missing.
     - Check the battery data pins (**I2C2_SMC_SCL_CONN** and **I2C2_SMC_SDA_CONN**) for a diode mode reading. If it's OL, check the resistors R3202 and R3201 for damage. Otherwise, the disconnection could be under the CPU & requires a CPU reball.  If you get a short, then check the caps around the connector. Otherwise, the short is within the CPU likely not fixable.
 
-    - Prs0 or Mic1** - It's the charging port flex.
+- **Prs0 or Mic1** - It's the charging port flex.
   - Make sure it's plugged in & the flex is not torn
   - Check that there's no liquid damaged, or that it's defective
   - Test with OEM or Premium. Aftermarket Flexes have a high defect rate
@@ -68,7 +68,7 @@ For this model, look for where it says "Missing Sensors:.."![An example of panic
   - Check R6822 (I2C1_AOP_SCL) and R6823 (I2C1_AOP_SDA) resistors
   - Check volume flex connection, sometimes oxidation might give problem
 
-    - Mic2** - It's related to the mic on the power button flex
+- **Mic2** - It's related to the mic on the power button flex
   - Test with a known good power button flex
   - Check for pry damage on all the small components near the connector
   - Diode mode the power button connector & see if you get an OL. If so, you may have to split the sandwich and check for mic2 lines and ripped pads.  You may need to reball the sandwich to fix it.

@@ -45,7 +45,7 @@ You'll want to first rule out a parts issue:
 - Only leave the screen, charging port and battery, then test again
 - If still not charging, test with a known good charging port, battery and screen.
 
-  - Troubleshooting & Solutions:**
+**Troubleshooting & Solutions:**
 
 1. Sometimes, the ear speaker flex, which has a flood illuminator (for Face ID) and ALS sensor (for auto brightness and true tone), will get liquid damaged
 1. * These sensors sit right by where the ear mesh is located and it's super easy for liquid to sneak into the phone and get on these sensors. The corrosion will short data lines underneath them and cause bootlooping, not charging and other random issues.

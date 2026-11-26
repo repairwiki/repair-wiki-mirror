@@ -38,7 +38,7 @@ iPhone 7 With No Image. The phone turns on but nothing shows on the screen
 - In other cases, the screen just stays fully black with no image
 
 ## Solution
-  - You'll want to check these first to confirm you have a board issue:**
+**You'll want to check these first to confirm you have a board issue:**
 - Get a known good screen. Helps validate that you have a board issue.
 - Check USB charging current. If an iPhone shows proper charging current (1A via USB or more), then mostly likely the device is alive.
 - Listen to for any sounds or vibration. Helps confirm if the phone powers on.
@@ -57,7 +57,7 @@ Often times, you'll find one these lines shorted to ground:
 - PN5V7_LCM_MESON_AVDDN_CONN
 If shorted, you'll need to inject voltage to find the shorted capacitor.
 
-  - Please note:** Inject no more than 5.7V but it is recommended to inject like 2V or 3V and see if that's enough to find the short. Injecting 5.7V will inject too much power too quickly and cause the heat to spread really fast and hard to pinpoint the shorted capacitor.
+**Please note:** Inject no more than 5.7V but it is recommended to inject like 2V or 3V and see if that's enough to find the short. Injecting 5.7V will inject too much power too quickly and cause the heat to spread really fast and hard to pinpoint the shorted capacitor.
 
 Sometimes, you'll find an OL reading at PP1V8_LCM_CONN. If so, find FL3906 and check for pry damage or blown filter. Replace if you get a diode mode reading on one side of the filter, but OL on the other. Both sides of the filter should give you the same diode mode reading.
 

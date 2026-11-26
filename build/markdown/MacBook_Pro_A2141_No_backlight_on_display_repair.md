@@ -37,7 +37,7 @@ Identifying and solving backlight issues on the 820-01700 logic board, as well a
 
 ## Solution
 ### Diagnostic Steps
-  - Diode mode readings that are important for diagnosis:**
+**Diode mode readings that are important for diagnosis:**
 
 PPVOUT_S0_LCDBKLT_F: ~1.180
 
@@ -89,4 +89,4 @@ PP5V_G3S_BKLT_A: ~4.10
 - Replace the backlight fuse with a fuse from a donor board or a compatible replacement.
   - 0603 package size, 3 amp, 32v fuse. Brand does not matter.
 
-- Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.
+*Before applying power be sure to double check for a short to ground. Check for a short to ground on backlight output and backlight input*.

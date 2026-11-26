@@ -56,13 +56,13 @@ Apple introduced T2 or T8012 in 2018 and discontinued it in 2020, fully fused in
 ## Firmware
 T2 Firmware consists of three main parts:
 
-  - LLB (low level bootloader):** stripped version of iBoot stored on SPI Flash (for some reason called SoC ROM)  on board.
+**LLB (low level bootloader):** stripped version of iBoot stored on SPI Flash (for some reason called SoC ROM)  on board.
 
 Most important parts of LLB: SMC  (Sensors, Power Contol, Battery charging), SSD / ANS2 (Apple Nand Storage 2) Firmware
 
-  - BridgeOS:** bigger version of modified watchOS. It is stored on SSD and works on higher level, providing interface to MacOS via USB.
+**BridgeOS:** bigger version of modified watchOS. It is stored on SSD and works on higher level, providing interface to MacOS via USB.
 
-  - SEP:** Secure Enclave Processor is a separate core inside of T2 which runs on its own completely separated firmware. The only aspect relevant to the repair is possible SEP Firmware corruption which yields error 9 during DFU restore in some cases.
+**SEP:** Secure Enclave Processor is a separate core inside of T2 which runs on its own completely separated firmware. The only aspect relevant to the repair is possible SEP Firmware corruption which yields error 9 during DFU restore in some cases.
 
 T2 uses same bootrom as chackm8te vulnerable-devices. Checkmate can be used to upload patched ramdisk with SSH access and it seems to be used by OnTrack internal data recovery tool. There are also development iboot builds available which might help with hard case troubleshooting.
 

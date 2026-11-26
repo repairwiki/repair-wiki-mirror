@@ -40,7 +40,7 @@ On inspection, **resistors near the CD3215 IC** are found **corroded**, interrup
 - Examine both **left and right CD3215 controllers** near the USB-C ports.
 - Look for **corrosion, green residue, or burnt resistors** in the **LDO / CC line** areas.
 
-  - 2. USB-C Meter Test**
+**2. USB-C Meter Test**
 
 - Connect charger → verify if voltage negotiates to **20 V**.
 

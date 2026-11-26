@@ -68,4 +68,4 @@ Display 2: Test mode works, replacing TPS65983 has not fixed it.
 
 Display 3: Test mode does not work, fuse "F100" faulty, not fixed yet (as of Jan 30, 2023, currently no updates).
 
-  - Display 2** **Update** (2024-01-23): Ended up replacing the entire motherboard, display now works normally. The motherboards seem hard to come by.
+**Display 2** **Update** (2024-01-23): Ended up replacing the entire motherboard, display now works normally. The motherboards seem hard to come by.

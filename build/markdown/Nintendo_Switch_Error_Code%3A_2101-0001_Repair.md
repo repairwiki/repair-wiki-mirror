@@ -32,7 +32,7 @@ This article is a stub. You can help Repair Wiki grow by expanding it
 ## Problem description
 The 2101-0001 error code for the **Nintendo Switch** can be pretty annoying, but it's usually pretty easy to diagnose and repair. This very specific error code is a critical error code related to a communication issue between the Nintendo Switch software and M92T36, the power management IC for the Switch. The very first thing to do, regardless of whether or not you see any kind of damage is to lift off the USB-C port. Replacing the port can cost about $1 on AliExpress, and since this issue is occurring, it's best to change the port regardless.
 
-  - Remember, the USB-C port on the Nintendo Switch has a hidden row of pins. BE CAREFUL! Trace repair on the Nintendo Switch port is no easy task, and damage is easy to do. To put it into context, watch this video: [https://www.youtube.com/watch?v=HGEpVUnlGUM&t=2575s Nintendo Switch USB-C Trace Repair]**
+**Remember, the USB-C port on the Nintendo Switch has a hidden row of pins. BE CAREFUL! Trace repair on the Nintendo Switch port is no easy task, and damage is easy to do. To put it into context, watch this video: [https://www.youtube.com/watch?v=HGEpVUnlGUM&t=2575s Nintendo Switch USB-C Trace Repair]**
 
 There's also a [https://www.youtube.com/watch?v=JMkf45jV3H4 very detailed repair video] you can watch if you do not want to follow this guide
 

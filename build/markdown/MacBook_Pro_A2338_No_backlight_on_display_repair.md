@@ -71,7 +71,7 @@ Detail all measurable or observable symptoms in this section.
   - RP845 or RP844 may blow if UP800 fails. Ensure you have 5v on both of the above listed lines. If low, replace the blown resistor(s) and UP800.
 - **If you have VIN (PPVIN_LCDBKLT_F), Enable (BKLT_EN), and both 5v lines (PP5v_BKLT_A and PP5v_BKLT_D), and no backlight output with the absence of a short to ground, replace the backlight driver (UP800).**
 
-- NOTE: Some 820-02020s may present with unresolvable no backlight after liquid damage, even after replacement of all corroded components. These devices will typically have no short on backlight output, have normal backlight input voltage, enable and normal PP5v_BKLT A and D voltages. These devices will also have normal diode mode readings pin by pin on UP800 when compared to known good. At this time there is no known solution for this problem. When a solution becomes available, this section will be updated.*
+*NOTE: Some 820-02020s may present with unresolvable no backlight after liquid damage, even after replacement of all corroded components. These devices will typically have no short on backlight output, have normal backlight input voltage, enable and normal PP5v_BKLT A and D voltages. These devices will also have normal diode mode readings pin by pin on UP800 when compared to known good. At this time there is no known solution for this problem. When a solution becomes available, this section will be updated.*
 
 ### Repair Steps
 #### Backlight output shorted to ground

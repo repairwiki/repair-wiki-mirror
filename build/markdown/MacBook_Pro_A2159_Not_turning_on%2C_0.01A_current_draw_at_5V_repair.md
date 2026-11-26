@@ -91,7 +91,7 @@ The most likely cause for a 820-01598 to be stuck on 5 V and low current draw (~
   - With voltage being injected, perform thermal imaging of the board.
   - If thermal imaging is not available, feel around the board to see where it is getting warm. Once the area is localized, add a small amount of isopropyl alcohol to the area to localize the shorted component.
   - Once the shorted component is localized, replace the shorted component.
-  - Most commonly, you will find one of the capacitors near the speaker connectors to be shorted to ground. (Typically C6405, C6456 , C6555 or C6556.) If this is the case, remove the capacitor. It does not have to be replaced.*
+- *Most commonly, you will find one of the capacitors near the speaker connectors to be shorted to ground. (Typically C6405, C6456 , C6555 or C6556.) If this is the case, remove the capacitor. It does not have to be replaced.*
 
 #### PPBUS_G3H Absent or low with no short
 - - If PPBUS_G3H is absent, first check that PPDCIN_G3H is making it to the Intersil/Renesas ISL9240 (U7000).
@@ -115,7 +115,7 @@ The most likely cause for a 820-01598 to be stuck on 5 V and low current draw (~
   - Low resistance to ground/short on the above LDO lines will usually be caused by a bad CD3217.
 - Occasionally, U6903 may PPBUS_G3H to ground and may blow it's VIN current limiting resistor U6900. Be sure to check voltage on both sides of U6900 if you suspect your VIN may be missing to U6903.
 
-  - If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**
+**If you found and resolved a short circuit, and still have low voltage on PP3v3_G3H_RTC, check voltage on both sides of R6934/35. These resistors can blow in response to a short circuit.**
 
 #### PP1V8_SLP_S2R low or absent
 - A short on PP1V8_SLP_S2R can cause the 820-01598 boards to be stuck at 5V with a low current draw

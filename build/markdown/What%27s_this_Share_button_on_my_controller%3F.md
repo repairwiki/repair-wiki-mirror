@@ -61,12 +61,12 @@ To learn more about the Xbox mobile app, visit: [https://support.xbox.com/en-US/
 ### Remapping
 To remap the **Share** button to a different function, you’ll need to create a profile in the Xbox Accessories app.
 
-  - Things to keep in mind:**
+**Things to keep in mind:**
 
 - Some of the toggle options may differ from console to console or not be available depending on which Xbox you’re using, as different consoles support different features.
 - If you map an action to a controller and find that feature is not supported on the console or map a setup such as an HDMI-CEC action or use the button to launch a game that is not currently installed, you’ll receive an error notification when you press the newly mapped button.
 
-  - Note** The Xbox Accessories app comes pre-installed on Xbox consoles.
+**Note** The Xbox Accessories app comes pre-installed on Xbox consoles.
 
 1. Press the **Xbox** button  to open the guide, select **My games & apps** > **See all** > **Apps**, and then choose **Xbox Accessories**.
 1. Select **Configure** under the controller you want to configure.

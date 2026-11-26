@@ -36,6 +36,6 @@ Lenovo IdeaPad Yoga 13ALC6 faces a critical issue of not powering on, accompanie
 - Sometimes charging, sometimes not
 
 ## Solution
-  - Check USB-C 5v pins**
+**Check USB-C 5v pins**
 
 The laptop might charge occasionally but will not power on. Despite most of the board seeming fine via multimeter, this is usually caused by the charging USB-C port (The secondary USB-C on the right does not provide power.) The blinking light indicates power fluctuation, fix by replacing the port.

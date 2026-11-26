@@ -25,14 +25,14 @@ A symptom of impending failure is a hissing noise coming from the device especia
 
 This repair involves replacing two low ESR 16v 680uF electrolytic capacitors.
 
-  - Equipment needed:**
+**Equipment needed:**
 - soldering iron
 - solder
 - snips to trim capacitor legs
 - philips #2 screwdriver
 - flathead screwdriver or paint can opener
 
-  - Supplies needed:**
+**Supplies needed:**
 - replacement capacitors (I used Nichicon [https://www.digikey.com/en/products/detail/nichicon/UHE1C681MPD/589265 UHE1C681MPD])
 - replacement silastic (I used Chip Quik [https://www.digikey.com/en/products/detail/chip-quik-inc/EGS10W-20G/10059589?gclsrc=aw.ds&gad_source=1&gad_campaignid=20232005509&gbraid=0AAAAADrbLlhNC2cu46g5_jXU1zrLhATmB&gclid=Cj0KCQjw1ZjOBhCmARIsADDuFTAABEoUnra0ugbv1TmxxXgIA-42TKSB_deTrtshbe2V4vPNEC9d9 EGS10W-20G])
 

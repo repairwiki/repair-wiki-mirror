@@ -50,7 +50,7 @@ This will require you to reball baseband CPU (BBCPU). This process is a bit risk
 
 Here's a video of the whole process: https://youtu.be/JP3ghPMjuR0
 
-  - Please note:** If you attempt the above repair, but it's still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
+**Please note:** If you attempt the above repair, but it's still stuck in "Searching..." or "No Service", then flash an update (**DO NOT RESTORE**). This can sometimes solve the issue. Not sure why it is needed sometimes.
 
 If a phone with a baseband problem is restored, then the iOS software will "erase" the IMEI (baseband info) in the phone and will require the board issue to be fixed, then restored again, so the software will bring back the IMEI.
 
